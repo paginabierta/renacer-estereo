@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T08:50:33Z",
+ "actualizado": "2026-11-29T17:51:39Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,37 +44,169 @@
  ],
  "noticias": [
   {
+   "titulo": "Capturan a presunto cabecilla del ELN en centro comercial de Cúcuta",
+   "resumen": "Un presunto integrante del Ejército de Liberación Nacional (ELN), señalado de coordinar actividades de apoyo a esta guerrilla en Norte de Santander, fue capturado por unidades del Gaula de la Policía Nacional en un…",
+   "imagen": "https://caracol.com.co/resizer/v2/AW2W35KSWVCVVOCN4JS4CPHR5Q.jpg?auth=93dd860db28f2b35b39461f149f3ec317fb00327a42860f321aa18ac21855ef0&smart=true&width=747&height=427",
+   "enlace": "https://caracol.com.co/2026/11/29/capturan-a-presunto-cabecilla-del-eln-en-centro-comercial-de-cucuta/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:39:35Z",
+   "id": "e81a27876119"
+  },
+  {
+   "titulo": "Fracasaron las negociaciones entre Eisenkot y Netanyahu para formar Gobierno en Israel",
+   "resumen": "Los p artidos Yashar! (“¡Recto!”) del aspirante a primer ministro de Israel, Gadi Eisenkot, y el Likud del aún mandatario en funciones, Benjamín Netanyahu, no mantendrán más reuniones para negociar, dijo a EFE una…",
+   "imagen": "https://caracol.com.co/resizer/v2/S2LVJMFA6NGSND4IF4KV4734IU.jpg?auth=764bb50afbdebc28cc4e5cb51efa3d10c2345d5b49b78a13ceb41e5c439bfdc4&smart=true&width=6000&height=4000",
+   "enlace": "https://caracol.com.co/2026/11/29/fracasaron-las-negociaciones-entre-eisenkot-y-netanyahu-para-formar-gobierno-en-israel/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:36:21Z",
+   "id": "d61d7e65a8db"
+  },
+  {
+   "titulo": "Alejandra Guzmán se lesiona la cadera en pleno show: así está su salud",
+   "resumen": "La cantante mexicana tuvo que suspender su presentación en la Arena Ciudad de México y recibió asistencia médica tras el incidente.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/GJZWPYWBZ5GM5IR62FZSYAXCTI.png?auth=1674918f94f2acbecc84052097b133adedca25291fe1e032fa2126bee96a9108&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/entretenimiento/tendencias/2026/11/29/alejandra-guzman-se-lesiona-la-cadera-en-pleno-show-asi-esta-su-salud/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T17:36:13Z",
+   "id": "258ba36fa7ea"
+  },
+  {
+   "titulo": "En una buseta trasladaron a campesino herido por explosivo de dron en Tibú, Norte de Santander",
+   "resumen": "Un campesino herido por la explosión de un dron en la vereda Orú 7 , zona rural de Tibú , tuvo que ser trasladado en una buseta de transporte público, luego de que su familia, según denuncia, no consiguiera el apoyo…",
+   "imagen": "https://caracol.com.co/resizer/v2/WJ5DTDPIIRHYZANRLDIBGNAIHM.jpeg?auth=2642bb1f774d85f81e9fe6255451220b73bb89eaf42beea83b0c59ed102b4c86&smart=true&width=1200&height=1600",
+   "enlace": "https://caracol.com.co/2026/11/29/en-una-buseta-trasladaron-a-campesino-herido-por-explosivo-de-dron-en-tibu-norte-de-santander/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:30:34Z",
+   "id": "a81b86b4ea27"
+  },
+  {
+   "titulo": "Altas temperaturas podrían aumentar avistamiento de serpientes en Cundinamarca: piden no agredirlas",
+   "resumen": "La Corporación Autónoma Regional de Cundinamarca advirtió sobre el posible incremento de la presencia de serpientes y otros reptiles en zonas residenciales en municipios del departamento por las altas temperaturas que…",
+   "imagen": "https://caracol.com.co/resizer/v2/FR7AKTLZGZASVB4ZPTMMVLWCQM.jpg?auth=07311464b55e9daef7d9abd8083d4bf70e5651dc0afc5b50f2f299467b32bc2b&smart=true&width=900&height=1600",
+   "enlace": "https://caracol.com.co/2026/11/29/altas-temperaturas-podrian-aumentar-avistamiento-de-serpientes-en-cundinamarca-piden-no-agredirlas/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:30:27Z",
+   "id": "1d89b921e780"
+  },
+  {
+   "titulo": "Pico y placa en Bucaramanga y el área: así regirá entre el 30 de noviembre y el 5 de diciembre",
+   "resumen": "Esté atento al pico y placa",
+   "imagen": "https://www.vanguardia.com/resizer/v2/CXW3M4LGENDBPARPYP3AMWYCYY.jpeg?auth=0571f03f7666465f0de7c5f64b771f0fdf5244e86eed92195a9586f04db3a289&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/29/pico-y-placa-en-bucaramanga-y-el-area-asi-regira-entre-el-30-de-noviembre-y-el-5-de-diciembre/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T17:29:41Z",
+   "id": "a2e375d08d13"
+  },
+  {
+   "titulo": "Indígenas de la Sierra potencian sus capacidades en salud mediante atención priorizada",
+   "resumen": "En cumplimiento de los compromisos establecidos con las autoridades tradicionales de la comunidad Wiwa, la Administración Departamental, a través de la Secretaría Seccional de Salud, realizó una nueva jornada…",
+   "imagen": "https://caracol.com.co/resizer/v2/SMW2A5CWIFGKREVBHHXF2YNLFM.jpeg?auth=708cc2eb5ca18edeeb7a71fc11182755b4cfa486153d0baf8f75c9dd4b55d372&smart=true&width=1280&height=960",
+   "enlace": "https://caracol.com.co/2026/11/29/indigenas-de-la-sierra-potencian-sus-capacidades-en-salud-mediante-atencion-priorizada/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:27:30Z",
+   "id": "8bbd84f0025c"
+  },
+  {
+   "titulo": "Costo logístico en Colombia equivale al 15,6 % de las ventas de las empresas: Fitac en Cartagena",
+   "resumen": "El elevado costo de movilizar mercancías se mantuvo como uno de los principales obstáculos para la competitividad de las empresas colombianas. De acuerdo con un análisis de la Federación Colombiana de Agentes Logísticos…",
+   "imagen": "https://caracol.com.co/resizer/v2/EHRYTBFYO5BGFDEC6F6OKF7YIA.jpg?auth=653efd13aebf292fd494832fe4f7e35228dbb65e220e47bfc2248b5c325ffb96&smart=true&width=1200&height=800",
+   "enlace": "https://caracol.com.co/2026/11/29/costo-logistico-en-colombia-equivale-al-156-de-las-ventas-de-las-empresas-fitac-en-cartagena/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:24:45Z",
+   "id": "5b4bcf430161"
+  },
+  {
+   "titulo": "La historia de cómo el alcalde de Sogamoso terminó casi amarrado en sala de juntas del Fenoge: ¿Cuál es el proyecto que está peleando?",
+   "resumen": "Este miércoles, el alcalde Mauricio Barón permaneció en la sala de juntas del Fenoge, hasta que se comprometieron a cumplirle.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c5b1a7cc47.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/la-historia-de-como-el-alcalde-de-sogamoso-termino-casi-amarrado-en-sala-de-juntas-del-fenoge-cual-es-el-proyecto-que-esta-peleando-3605347",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:22:34Z",
+   "id": "24ee0ecb4a4c"
+  },
+  {
    "titulo": "Elecciones en España 2026 EN VIVO 🔴 : últimas noticias, votaciones y resultados del 29N",
-   "resumen": "Este domingo 29 de noviembre, los ciudadanos españoles tienen una cita con las urnas para escoger a quienes integrarán el Congreso de los Diputados y el Senado durante el próximo periodo legislativo. La convocatoria…",
-   "imagen": "https://caracol.com.co/resizer/v2/EXDDAUE3L5EQ5GU6BO6DWAHHIM.jpeg?auth=d09b602874a8b41bd37514e0e73d03756caec2ab31a001aefcf1371ac980f734&smart=true&width=1199&height=674",
+   "resumen": "Este domingo, 29 de noviembre, los ciudadanos españoles tienen una cita con las urnas para escoger a quienes integrarán el Congreso de los Diputados y el Senado durante el próximo periodo legislativo. La convocatoria…",
+   "imagen": "https://caracol.com.co/resizer/v2/V2S5MH7SPVACPNUYJ4F27ASRMQ.jpg?auth=3c164ad331d87eb8c962b35ea4184a18baf87ace5cb78c619af781578c8da4d6&smart=true&width=6000&height=4000",
    "enlace": "https://caracol.com.co/2026/11/29/elecciones-en-espana-2026-en-vivo-ultimas-noticias-votaciones-y-resultados-del-29n/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-11-29T08:00:54Z",
+   "fecha": "2026-11-29T17:14:15Z",
    "id": "6936c48e69c0"
   },
   {
-   "titulo": "De la cárcel a la gloria: la historia de los internos que fueron campeones en Bucaramanga",
-   "resumen": "Embajadores de la Libertad: la historia del equipo de fútbol integrado por internos de la Cárcel Modelo de Bucaramanga que desafió las rejas, compitió en el fútbol santandereano y se coronó campeón en 2014.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/CFJ7PIWTJNCKDGFP4YMTCOLQQ4.jpg?auth=a264086b14249c44d1861a37226892d2491147a857d030046018966a5e61e58f&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/deportes/futbol/2026/11/29/de-la-carcel-a-la-gloria-la-historia-de-los-internos-que-fueron-campeones-en-bucaramanga/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T07:00:00Z",
-   "id": "68daaa367caa"
+   "titulo": "Cuando el sur y el suroccidente colombianos se quedaron sin luz: la historia detrás de las explosiones que apagaron cinco departamentos",
+   "resumen": "Así resistieron las familias, los hospitales y los comerciantes de Nariño, Putumayo, Caquetá, Cauca y Huila con plantas de diésel e incertidumbre.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06beca12979.r_d.751-208-1.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/cuando-el-sur-y-el-suroccidente-colombiano-se-quedaron-sin-luz-la-historia-detras-de-las-explosiones-que-apagaron-cinco-departamentos-3605325",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T17:01:32Z",
+   "id": "b2b465e682fd"
   },
   {
-   "titulo": "Así cambiará el Parque de las Mejoras Públicas de Bucaramanga tras el fallo que ordena su recuperación",
-   "resumen": "La Alcaldía de Bucaramanga explicó a Vanguardia sus planes para recuperar el parque, adecuar senderos y zonas verdes, renovar espacios culturales y reorganizar la Sociedad de Mejoras Públicas como una empresa estatal.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/B4FCHKT77VA2JPDKEQWIU55WFI.png?auth=a941c706cc211566717dba61e72fe330a33d5b4bfc1540ddcea461489311746e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/2026/11/29/asi-cambiara-el-parque-de-las-mejoras-publicas-de-bucaramanga-tras-el-fallo-que-ordena-su-recuperacion/",
+   "titulo": "Así cayó el edificio Invico de Pereira, primer gran infraestructura implosionada tras el terremoto del 10 de agosto",
+   "resumen": "Menos de 2 segundos tardó en derrumbarse el emblemático edificio Invico de Pereira, el primero en implosionarse después del terremoto.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c591ade360.png",
+   "enlace": "https://www.eltiempo.com/colombia/asi-cayo-el-edificio-invico-de-pereira-primer-gran-infraestructura-implosionada-tras-el-terremoto-del-10-de-agosto-3605336",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T16:57:04Z",
+   "id": "f617d9137045"
+  },
+  {
+   "titulo": "David Alonso sufrió una dura caída en su última carrera de Moto2 y salió en camilla",
+   "resumen": "El piloto colombiano David Alonso sufrió una dura caída en el Gran Premio de Valencia disputado este domingo.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/GKIPKKGRDRCATMRVT3VLKT2NXE.jpeg?auth=0fe4477290a03cd466c1f3d09c69c637f1dd08f598344647d1cc97d941994b8c&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/deportes/otros-deportes/2026/11/29/david-alonso-sufrio-una-dura-caida-en-su-ultima-carrera-de-moto2-y-salio-en-camilla/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-11-29T07:00:00Z",
-   "id": "e64611abe1bd"
+   "fecha": "2026-11-29T16:47:54Z",
+   "id": "99cf4842a1b8"
+  },
+  {
+   "titulo": "¿Qué es el salario solidario que propone Abelardo de la Espriella?",
+   "resumen": "La iniciativa plantea destinar una parte del incremento del salario mínimo de 2027 para facilitar el acceso de trabajadores informales a los servicios de las cajas de compensación familiar.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/4SZONWKXSZFK7P4DZHS2343DSU.jpeg?auth=4ca37e20f6ad98e80825baaa6f0611a783c96bce0d1c90b20c75ae4770f4ed16&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/economia/2026/11/29/que-es-el-salario-solidario-que-propone-abelardo-de-la-espriella/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T16:47:46Z",
+   "id": "0a78daf1e07f"
+  },
+  {
+   "titulo": "La CAS descarta declarar área protegida el bosque seco del cañón del Chicamocha",
+   "resumen": "La corporación señaló que no es viable avanzar en la declaratoria sin contar con la aceptación de la comunidad.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/IUBN3DRQHVFM3JZ5UVYAAKXKZQ.webp?auth=10106140e5c74993334a61495e87fdf7858e0041571f0396d35ffabff0a8c7c1&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2026/11/29/la-cas-descarta-declarar-area-protegida-el-bosque-seco-del-canon-del-chicamocha/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T16:44:36Z",
+   "id": "bbab8bbecf84"
   },
   {
    "titulo": "Sellan el histórico dispensario de gotas naturales de la Iglesia del Perpetuo Socorro de Bucaramanga",
@@ -84,118 +216,8 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-11-29T07:00:00Z",
+   "fecha": "2026-11-29T16:43:24Z",
    "id": "2591d3a85390"
-  },
-  {
-   "titulo": "Noruega invertirá más 100 millones de dólares en Colombia",
-   "resumen": "Tras una reunión entre el canciller Omar Bula y el ministro de Desarrollo Internacional de Noruega, Åsmund Grøver Aukrust , se anunció que el país europeo, a través de Norfund , invertirá más de USD 100 millones en…",
-   "imagen": "https://caracol.com.co/resizer/v2/U6GDFOJJAZFAPLAO7QC6TALWZI.jpeg?auth=d456335601da7cf3708a4da9437cc198385b98e1e324e3175521646d02bd5e09&smart=true&width=1280&height=853",
-   "enlace": "https://caracol.com.co/2026/11/29/noruega-invertira-mas-100-millones-de-dolares-en-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T06:52:02Z",
-   "id": "a6153d8a2f99"
-  },
-  {
-   "titulo": "Unidad Investigativa: El juicio contra un exconcejal de Piedecuesta por presunto lavado de $1.705 millones",
-   "resumen": "Avanzó el juicio contra el exconcejal de Piedecuesta, Raimundo Duarte Díaz, y los hermanos Laura y Víctor Claro Bonilla. Los tres son acusados de lavado de activos por la Fiscalía. La defensa sostiene que son inocentes…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SJJFVO7I2VGYXFGYHEQXEDFBU4.jpeg?auth=4ee8aca904999631db523fac618332561febea399b08cbe0b75f4c14567a2f72&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/el-juicio-contra-un-exconcejal-de-piedecuesta-por-presunto-lavado-de-1705-millones/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:01:00Z",
-   "id": "03f7fac26233"
-  },
-  {
-   "titulo": "Montoya sí trabaja",
-   "resumen": "Corría 1988 y los bumangueses nos preparábamos para acudir a las urnas a elegir, por primera vez, a un alcalde por voto popular, producto de la última enmienda de la Constitución Política de 1886 en el gobierno de…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/7XOE5ZIKB5B67NETFXSGOVCDN4.jpg?auth=37e51fe0a70636d6b0855fd9f60e86026e41cdd929361918d49fd902eabdd7e1&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/montoya-si-trabaja/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "5b073d2693df"
-  },
-  {
-   "titulo": "“Dígale a ese chino que se venga para la alcaldía”",
-   "resumen": "El mes de septiembre de 1988 caminaba duro y los estudiantes de la UNAB estábamos bastante inquietos porque las matrículas iban a subir para el año siguiente; gran parte de la población universitaria se quedaría sin…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SZTFGRSGHNC6LIL5TTSQGEUUIA.jpg?auth=2517543f9ffd1912b3648a8d5a3d563829bf61d5d80585f51cfea8b8856a505e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/digale-a-ese-chino-que-se-venga-para-la-alcaldia/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "43ebc11a26ab"
-  },
-  {
-   "titulo": "El agua en el centro de la diplomacia científica",
-   "resumen": "Como lo he mencionado en diferentes oportunidades, uno de los grandes desafíos que tenemos en materia de gestión del agua es nuestra capacidad de articular esfuerzos que trasciendan las fronteras…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/FBGT6DENTZFMZGEGRWAZWBFHEQ.jpg?auth=0a807c81c17d04c31f94bdf939c8534d45d203c154baf2fda2c55d03ec60cca9&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/el-agua-en-el-centro-de-la-diplomacia-cientifica/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "6de55b4229ec"
-  },
-  {
-   "titulo": "Honrar el legado de Alberto Montoya Puyana",
-   "resumen": "Hay despedidas que duelen de una manera particular. La de Alberto Montoya Puyana es una de ellas. Sin ánimo pretensioso, sino más bien con respeto y cariño, debo decir que siento que Alberto no fue solo un amigo: desde…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/H5NLOQ6XCVCTDICB75NJUUN2XM.jpg?auth=5d8276504e33c900409be3ef7d211f964698342fb02d03ffbfc0b29815063954&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/honrar-el-legado-de-alberto-montoya-puyana/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "77864b5e0f7c"
-  },
-  {
-   "titulo": "Santander necesita reconstruir su liderazgo regional y nacional",
-   "resumen": "Santander y Bucaramanga perdieron buena parte del liderazgo político que alguna vez tuvieron en el país. La corrupción, el desprestigio de la dirigencia y la falta de figuras con peso nacional han debilitado la…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/Y77HSAMVDRGCBAKRMUB7GJBV6Y.jpg?auth=9fda64626f20c1611bc18d55707d029290a765be2ce035a22502a229ab61e783&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/editorial/2026/11/29/santander-necesita-reconstruir-su-liderazgo-regional-y-nacional/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "cfab3bc703ad"
-  },
-  {
-   "titulo": "La ciudad que Alberto soñó",
-   "resumen": "«Hay que contarle a la gente por qué vale la pena», decía Montoya en julio de 2025. ¿Qué cambiaría para una familia de Piedecuesta o Girón cuando espera el bus o abre la llave? ¿Cuánto poder conservaría para decidir…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/RDFS7ZRT3ZBETIN64QTSFOM6FQ.jpeg?auth=1d447165e6a6bdac5ad78d047d383f1ecb72f3aba808e905e34f25b066db6d52&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/la-ciudad-que-alberto-sono/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "e10629ae6aeb"
-  },
-  {
-   "titulo": "Hablemos de geopolítica (X): La reunión entre Xi Jinping, Trump y Putin",
-   "resumen": "La gran noticia geopolítica de la semana es el “directorio de grandes potencias” en la ciudad de Shenzhen (China); esto es, que Xi Jinping logró sentar en la misma mesa a Trump y a Putin. Esta reunión ha preocupado a…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/RJMIAIAC55COZB5VZ23T4VTTJU.jpeg?auth=7fe3bc9023a9343126392d2248649c85649c331e7cf37961ee6b772454398cb3&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/hablemos-de-geopolitica-x-la-reunion-entre-xi-jinping-trump-y-putin/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "d61f0ff12b69"
-  },
-  {
-   "titulo": "¡Viven!",
-   "resumen": "El ideal era ganar en Palmaseca y estuvo muy cerca el leopardo de conseguirlo, pero el empate nos deja en “observación” como dirían en los hospitales porque en Bogotá Millos y América también igualaron. Otra vez un gol…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/FDFZEESDZRAOLIYGCW46A5B6BM.jpg?auth=e0b3c828e3ac1d5c3e0267da2ffb3e6fd36ad80798c5bd663d7ccf5dc0077a30&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/viven/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "ef929a4f57e9"
   },
   {
    "titulo": "Investigación: Las presuntas irregularidades detrás de los contratos con ‘Bachiller’ en Barrancabermeja",
@@ -205,52 +227,217 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
+   "fecha": "2026-11-29T16:42:32Z",
    "id": "76ff28a886a0"
   },
   {
-   "titulo": "Santander, el desafío de pensar en grande",
-   "resumen": "La partida de Alberto Montoya Puyana nos invita a reflexionar sobre la importancia de pensar en grande cuando se trata del futuro de Santander. Su trayectoria nos recuerda que el verdadero liderazgo no se limita a…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/6C7QC4KSZZBCNELOBKO3RPCDWI.jpg?auth=b2d4d981546dbef2beab982ff3990351c6db4cf9a12e5ddd436db836902c3324&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/29/santander-el-desafio-de-pensar-en-grande/",
+   "titulo": "Emergencia en Santana, Boyacá: durante paseo familiar un menor murió y continúa la búsqueda de su hermana en un río",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOW90VUxqOXRLRHhWWUZYVm5oWE51ZEJoMUVSVzJYUkFIam4tc0kyZW02bVl3QlhzYUppTkNXYld0d2JOeXZnclpkNWFZSkZjcnNlbTluMFBQb2ZjYTI1VmpibjFLU2ZPQVRZcGJDNGZacHlLc1g4SEF2OVFJMW5fN3VXb2c1VmJabWJUZGZyZXRoV1MwYXozNmNzQzhzYTFIOHNCT3hIU2g0QnJMS3dHcF9sZHVUaUVRN2E1VGl6Z0s4b01rMjJNY0NyaDRFT2VUVG9oRHctTmg5SmZ1enRzSFZuQ08taGVjTU01OXI4SdIBigJBVV95cUxPRWdUQm1XcF9IZ09RaWRLdzJMVS1TdXFENWZZcnVxUEg3MGhNMkZRT3BrUDNwSENHdlNnRDhPa3pMd05sbVBsUDcyeWRCNnBveEZzM2FLWDlHQVFaWTdnV3p6eGdHWE1ZMkxDajJKWmVpOVRKQ2ZUbWRRV0JEYmtxYWl0V2s5a3plR3hyRUs4aWhNZWF4c3RlX3ZjdEhpYUN0WDdBSlFIcFVGNFNEVU05V1g1dVlmWTBDOHdncFhmX0tIUmg5eGJ5ejNfR1Z6U1E4OVlOZ2lLTGlUbGM4dlVvNEt0dkNIY1JYdkFCVnlDd294S09EQmtjLXJSbEFtSnJnbkFRMFBpVWZxUQ?oc=5",
+   "medio": "Infobae",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-11-29T16:22:00Z",
+   "id": "561025a524dc"
+  },
+  {
+   "titulo": "Rescatan a un hombre que era extorsionado en Norte de Santander",
+   "resumen": "Un hombre que fue engañado con la supuesta prestación de un servicio de transporte terminó siendo víctima de extorsión en el sector de Los Vados, en el municipio de Los Patios, Norte de Santander. La víctima fue…",
+   "imagen": "https://caracol.com.co/resizer/v2/MA6ZGRRWKBA3TCXHNSYWX7VJTI.jpg?auth=9fc26284b2b392a1e96c3b6386947a1052c392fbf000a396ebfd673c7ba99016&smart=true&width=1200&height=900",
+   "enlace": "https://caracol.com.co/2026/11/29/rescatan-a-un-hombre-que-era-extorsionado-en-norte-de-santander/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-29T16:20:47Z",
+   "id": "43a917da8f16"
+  },
+  {
+   "titulo": "Última etapa de la Vuelta del Futuro 2026: las promesas del ciclismo colombiano recorren Santander",
+   "resumen": "Barichara recibirá a los campeones de la Vuelta del Futuro 2026. La cuarta y última etapa define a los ganadores de las diferentes categorías.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/ZYSIGTUXMBGW7LGXHWUAU56N4E.jpeg?auth=382a170176466204a8b74eca2ffe31c21540a0b1d73c91fc1a156065904d5872&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/deportes/ciclismo/2026/11/29/ultima-etapa-de-la-vuelta-del-futuro-2026-las-promesas-del-ciclismo-colombiano-recorren-santander/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "e69b99ac8e80"
+   "fecha": "2026-11-29T16:10:30Z",
+   "id": "31afdac07b4f"
   },
   {
-   "titulo": "El cerdo negro del tamal santandereano que buscan salvar",
-   "resumen": "Las razas porcinas criollas de Colombia están en riesgo de desaparecer. En Santander, productores, científicos y cocineros buscan rescatar el cerdo Congo, un animal ligado a la tradición campesina y gastronómica del…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SDJEP6DJTNH25DBIBBABBZO76M.jpeg?auth=d6f9c1d91b06a61fa84313e354122a137551c5715c5ff19af5f12c972f0d60b2&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/economia/agro/2026/11/29/el-cerdo-negro-del-tamal-santandereano-que-buscan-salvar/",
+   "titulo": "Tragedia entre Santander y Boyacá: un niño murió y su hermana está desaparecida al ser arrastrados por el río Lenguaruco",
+   "resumen": "El río parecía bajo y tranquilo. En segundos, la corriente arrastró a una madre y a sus dos hijos. La búsqueda sigue este domingo.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/MMSTT6DMQZBT3GV64YRLRHJANA.png?auth=a38ed64ee95c749f6b4abd16f0e6d51488c3df292323994f62931c27efce80fb&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/tragedia-entre-santander-y-boyaca-un-nino-murio-y-su-hermana-esta-desaparecida-al-ser-arrastrados-por-el-rio-lenguaruco/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-11-29T06:00:00Z",
-   "id": "6bdd023f4b67"
+   "fecha": "2026-11-29T16:03:01Z",
+   "id": "dd63300238f6"
   },
   {
-   "titulo": "Así era la emisora clandestina de las disidencias de Iván Mordisco que el Ejército encontró en el Cauca: estaba avaluada en $75 millones",
-   "resumen": "La estación de radiodifusión fue encontrada en zona rural del municipio de Argelia.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0bb9c18ee97.r_d.985-214-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/asi-era-la-emisora-clandestina-de-las-disidencias-de-ivan-mordisco-que-el-ejercito-encontro-en-el-cauca-estaba-avaluada-en-75-millones-3605297",
+   "titulo": "Lo agarraron de compras: cabecilla del Eln fue capturado en un centro comercial de Cúcuta",
+   "resumen": "En un reconocido centro comercial de Cúcuta fue capturado un presunto integrante del Frente Juan Fernando Porras Martínez, del Eln, conocido con los alias de Alexis o H, quien sería el encargado de liderar una red de…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/UPXQCJM575EH3KBVK4FHT2BRDY.jpg?auth=82b30c6ed336279667817bbfa8637a3869b23c074bb256e2ca769c8a48c4b138&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/lo-agarraron-de-compras-cabecilla-del-eln-fue-capturado-en-un-centro-comercial-de-cucuta/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:53:54Z",
+   "id": "abc7034fe525"
+  },
+  {
+   "titulo": "Capturan en Tuluá a líder de ciclismo extremo señalado de abusar de niños de 11 y 13 años",
+   "resumen": "Un juez ordenó cárcel para el coordinador tras la imputación de la Fiscalía por delitos contra los dos menores de edad y la incautación de su celular.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c42f19db60.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/capturan-en-tulua-a-lider-de-ciclismo-extremo-senalado-de-abusar-de-ninos-de-11-y-13-anos-3605329",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-11-29T05:51:29Z",
-   "id": "37596edd0271"
+   "fecha": "2026-11-29T15:32:55Z",
+   "id": "69a471adf394"
   },
   {
-   "titulo": "Los detalles inéditos de la quirúrgica operación de rescate del Éxito en Cartagena: así fue minuto a minuto el drama de las familias de secuestrados",
-   "resumen": "Un hombre de 51 años fue la única persona abatida durante el asalto al almacén de grandes superficies de La Castellana. Los rehenes fueron rescatados.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06b4fb40991.r_d.1024-768-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/los-detalles-ineditos-de-la-quirurgica-operacion-de-rescate-del-exito-en-cartagena-asi-fue-minuto-a-minuto-el-drama-de-las-familias-de-secuestrados-3605219",
+   "titulo": "Tembló en Colombia: dos sismos se registraron en la mañana de este domingo",
+   "resumen": "El Servicio Geológico Colombiano reportó dos movimientos telúricos durante la mañana de este domingo 29 de noviembre, con epicentro en el municipio de Chaparral, Tolima.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/UVOSLL3MKRF2BO7DVFDCF3ACNM.png?auth=887218bee9e23461f5f1505bb98199c9b5064ac4f3f377eb60ac386f7362b4f0&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/temblo-en-colombia-dos-sismos-se-registraron-en-la-manana-de-este-domingo/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:24:49Z",
+   "id": "8dd01fff4540"
+  },
+  {
+   "titulo": "Extra de Colombia: número ganador y resultados del sábado 28 de noviembre de 2026",
+   "resumen": "La Lotería Extra de Navidad sorteó este sábado 28 de noviembre de 2026 su premio mayor de $15.000 millones. Conozca el número y la serie ganadora.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/DG4UV27CZFGCTPQPY4DK66CVWE.png?auth=ffdace52b3ff94ea3afd7c826351bab64a85de787d9b1ce144660d5359ec700d&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/11/29/extra-de-colombia-numero-ganador-y-resultados-del-sabado-28-de-noviembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:20:44Z",
+   "id": "9bc4a317146c"
+  },
+  {
+   "titulo": "Operaban en la sombra, con nombres falsos y dejaron una familia marcada por el duelo: así cayó la pareja de falsos médicos en Medellín",
+   "resumen": "Falsos médicos operaban en spas clandestinos de Medellín y Bello; el CTI los capturó y les dictaron cárcel por la muerte de una paciente de 54 años.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c3f98b9c89.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/operaban-en-la-sombra-con-nombres-falsos-y-dejaron-una-familia-marcada-por-el-duelo-asi-cayo-la-pareja-de-falsos-medicos-en-medellin-3605322",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-11-29T05:01:00Z",
-   "id": "13ced27106b5"
+   "fecha": "2026-11-29T15:17:06Z",
+   "id": "1bd62c1e9573"
+  },
+  {
+   "titulo": "Unidad Investigativa: El juicio contra un exconcejal de Piedecuesta por presunto lavado de $1.705 millones",
+   "resumen": "Avanzó el juicio contra el exconcejal de Piedecuesta, Raimundo Duarte Díaz, y los hermanos Laura y Víctor Claro Bonilla. Los tres son acusados de lavado de activos por la Fiscalía. La defensa sostiene que son inocentes…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/SJJFVO7I2VGYXFGYHEQXEDFBU4.jpeg?auth=4ee8aca904999631db523fac618332561febea399b08cbe0b75f4c14567a2f72&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/el-juicio-contra-un-exconcejal-de-piedecuesta-por-presunto-lavado-de-1705-millones/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:09:03Z",
+   "id": "03f7fac26233"
+  },
+  {
+   "titulo": "El 45 % de los escoltas de la UNP serán veteranos y retirados de la Fuerza Pública, anuncia el presidente",
+   "resumen": "“Se acabó la mafia de los esquemas de protección”, afirmó el presidente Abelardo de la Espriella al anunciar cambios en la UNP y cuestionar la asignación de escoltas a personas que, según dijo, no enfrentaban amenazas…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/AMJ747ONYNCWRB57NFSPT3KW6Y.jpg?auth=ab6236326939955b16449711c774d526f8dff6b886efb8c2d366734909c520de&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/politica/2026/11/29/el-45-de-los-escoltas-de-la-unp-seran-veteranos-y-retirados-de-la-fuerza-publica-anuncia-el-presidente/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:06:19Z",
+   "id": "2cc82bccfbc9"
+  },
+  {
+   "titulo": "La moto que manejaba era requerida por hurto: fue capturado",
+   "resumen": "Un conductor de 33 años fue detenido en un control rutinario en Bucaramanga. La consulta de la placa cambió el rumbo de su recorrido.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OIQ37SSKI5FFDHKLBMFYCORWMI.jpeg?auth=dc8ba87e2504bd65a5b4fcc32177f157a01cae79566919a4e5f4baefcccb943e&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/la-moto-que-manejaba-era-requerida-por-hurto-quedo-capturado/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-29T15:04:34Z",
+   "id": "fe7bd439647b"
+  },
+  {
+   "titulo": "Pasaje de TransMilenio en 2027: Estos son los factores que definirán su nueva tarifa",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGRDWEhYcXBHeDNZRmVNd1Z2UEtCTmE1Z3QwOWFlUGpWRXlaREVlUGtObUZOejdBb3pKZ1VOU3lMdXIxYW1nc1YzM0phOGFaYjlZeUItYUZzQ28yZWdTQWp3WGJ5NkZObUI2bExDQzIzSm1hUjB0TU5UREJkQjlGaUdOaW1UVndIazRfY1RiblZ1OHBtcklZaVZEbUhkOHdWRjBSQTltUnpXd2stQWt1b1lucFU5R3FGVDFhVWw3aw?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-29T14:52:08Z",
+   "id": "d1ac319e4df5"
+  },
+  {
+   "titulo": "Un menor murió y una niña permanece desaparecida tras emergencia en el río Lenguaruco, en Santana",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWhXQnJlT3lGbHFqaDdtM3RGV3BxSV9rSndOLS12LXFSLXRoRE9hQ1NCRUpVYjg4dXVNNl9fMGI2ekJyZjhzQTUtQnVJZTlTTXdvcGw0Ti1oQU0wRTFFNF9idWZncGc5WHctNEF1eEREbE1ULU1fbTljNDJCM1Z4ZWZiZ3kwSi1SaTNBOXp6c0NnWDgta3Y5b0JTWnZGdmlibWprUjhoYnhOS1VSdER4OHFDcUVFbVpaRlh3d21fZ2E0cEpRLWJHd1BuZFpuTVpM?oc=5",
+   "medio": "Boyacá 7 Días",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-11-29T14:33:02Z",
+   "id": "4649a194cdf0"
+  },
+  {
+   "titulo": "Así son las ‘Caravanas por la Vida’, la estrategia de la Policía para combatir la delincuencia en Barranquilla y su área metropolitana",
+   "resumen": "Los operativos incluyen patrullajes, requisas y verificación de antecedentes en diferentes sectores de la ciudad y los municipios vecinos.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c2e06279b3.r_d.333-379-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/asi-son-las-caravanas-por-la-vida-la-estrategia-de-la-policia-para-combatir-la-delincuencia-en-barranquilla-y-su-area-metropolitana-3605314",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T14:30:00Z",
+   "id": "0d1608f19736"
+  },
+  {
+   "titulo": "Tres temblores sacudieron al Tolima en menos de dos horas: el SGC reportó los movimientos de este domingo 29 de noviembre",
+   "resumen": "Los eventos sísmicos tuvieron magnitudes inferiores a 4 y fueron catalogados con profundidad superficial.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c3420d7213.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/tres-temblores-sacudieron-al-tolima-en-menos-de-dos-horas-el-sgc-reporto-los-movimientos-de-este-domingo-29-de-noviembre-3605318",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T14:24:59Z",
+   "id": "948ce03c049f"
+  },
+  {
+   "titulo": "Ataque a dragoneante del Inpec en Barranquilla: sindicato denuncia falta de garantías para los trabajadores penitenciarios",
+   "resumen": "El funcionario fue baleado mientras conducía un vehículo. Es el segundo atentado contra trabajadores del Inpec en los últimos días en la ciudad.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c297e734f2.png",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/ataque-a-dragoneante-del-inpec-en-barranquilla-sindicato-denuncia-falta-de-garantias-para-los-trabajadores-penitenciarios-3605311",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-29T13:36:04Z",
+   "id": "a321db6fabf1"
+  },
+  {
+   "titulo": "Continúa la búsqueda de una menor desaparecida tras emergencia en Santana",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGdqRVdvOE9aTHpwQW55QXFLaXhtaUtyM1hKZTUyOHotS0toMGVQS0VUbUJSQnFibThFQklPN2ZuVjBONElUWGMtTnZoQzZRZ2pXUm1JSXZNd3FsaWlIQ2ZvT2NzQ2k2ODFnbHE3UVpYX0hmNk9ReHljN2hsNTlpcmV6OTdpSkRaRGlPMWsyaHZSRVViNjl0OGRuRFU5MFppQWFJMnFncVRJWWFG0gHAAUFVX3lxTE9ibVFwN1d6WTR3VzhrempaZXMyYlY1MjhzZDhsN09MNDRLT2I1Zmp6OWg3VFY3Q3hIUjBZbE4zREF5VkN1NnFWSkpYOFR5bHhyQWxNbzZUS1NIZk5JVmxtaHY2MG84OEFaWTYxQ2FLZURfdzJOQUFla2xfTFc0SnRUYnFWLWJ1R3h4RDQ2MzhseWpQckVrb0cyZE1tRVAxYlZxTEV3aHlTWkN1elhvWUdJclRZTXdlTi1sZzJkR2gwXw?oc=5",
+   "medio": "Caracol Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-11-29T12:44:43Z",
+   "id": "05ef72fa46b4"
+  },
+  {
+   "titulo": "Salsa al Parque 2026: programación, artistas y horarios para este domingo 29 de noviembre en Bogotá",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa21IZW9GS0RaNXJVOHNwNWJvWlFncDk0X21teEZ6eGdOWVRfVGt2S0tHWkNtdlF6Y3lpT1FicUZIR0xfRHZBRzR3UXQwNXFxQ2RvbnB0UkdpTUt5akk5UlRONExDQWdqYUgxQTBfYXVWbVMtZkZacllDei1NMmR1SEJUSGV6S05SRkh0c3hyX19LX3ZZYm1lV05VYWNISDhVTmtsc19lVlZHeUdycWNuZnl6c3lpMldsclNQWHVPU3VRTVFQVEZPbDlIVmhpRjRsU0E?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-29T12:01:55Z",
+   "id": "096db892d3cc"
   },
   {
    "titulo": "Nuevo subsidio para comprar vivienda nueva en Tunja: Estos son los requisitos",
@@ -264,105 +451,6 @@
    "id": "112a18280342"
   },
   {
-   "titulo": "Muelle 1888 se resiste a naufragar: el centro gastronómico de Puerto Colombia que sigue siendo la ilusión turística del Atlántico",
-   "resumen": "Pese a los meses flojos, sus restaurantes mantienen prendidos los fogones. El auge ya se empieza a sentir con la recuperación de playas y vías.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/08/13/66bbedb093a5b.r_d.1736-177-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/muelle-1888-se-resiste-a-naufragar-el-centro-gastronomico-de-puerto-colombia-que-sigue-siendo-la-ilusion-turistica-del-atlantico-3600311",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T03:56:41Z",
-   "id": "41417b2e0cce"
-  },
-  {
-   "titulo": "Alcalde de Cartagena reveló detalles del rescate de rehenes en el Éxito: 'Los asaltantes posiblemente llevaban una doble vida'",
-   "resumen": "En diálogo con EL TIEMPO, el alcalde Dumek Turbay entrega información del exitoso operativo desarrollado en las instalaciones del centro comercial.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/08/6aa04dd406463.r_d.632-310-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-cartagena-revelo-detalles-del-rescate-de-rehenes-en-el-exito-los-asaltantes-posiblemente-llevaban-una-doble-vida-3605221",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T03:55:07Z",
-   "id": "0379230bb256"
-  },
-  {
-   "titulo": "Video: así fue el momento exacto del grave accidente en la vía Tuluá-Andalucía, Valle del Cauca, que dejó tres personas atrapadas",
-   "resumen": "Las imágenes registran el choque entre varios vehículos, incluidos automotores de carga pesada.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b92595460c.r_d.286-445-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/video-asi-fue-el-momento-exacto-del-grave-accidente-en-la-via-tulua-andalucia-valle-del-cauca-que-dejo-tres-personas-atrapadas-3605282",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T03:44:47Z",
-   "id": "9a37fdb1af53"
-  },
-  {
-   "titulo": "Resultados Lotería de Boyacá, Cauca y Baloto HOY sábado 28 de noviembre números ganadores y premios",
-   "resumen": "La Lotería de Boyacá, como lo indica su lema ‘un sábado de pobre lo sacará’, se juega todos los sábados a las 10:40 de la noche , y puede verla por medio del Canal Trece o en la transmisión en vivo en Facebook Live y…",
-   "imagen": "https://caracol.com.co/resizer/v2/TNQHC6R6LNH2JFKW6TKP6ZS4DM.png?auth=c25545c1edcf587d461653c88e17750ae8656bc5a77d4e56c03522c6667ba436&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/11/29/resultados-loteria-de-boyaca-cauca-y-baloto-hoy-sabado-28-de-noviembre-numeros-ganadores-y-premios/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T03:23:53Z",
-   "id": "d10429f16e70"
-  },
-  {
-   "titulo": "Resultados Lotería de Boyacá HOY 27 de noviembre 2026: consulte números de los premios",
-   "resumen": "La Lotería de Boyacá es una de las más reconocidas en Colombia, destacada por su trayectoria y por entregar premios atractivos a sus jugadores. El sorteo de HOY se realiza a las 10:40 de la noche. Puede ver: Bayunca…",
-   "imagen": "https://caracol.com.co/resizer/v2/5HHZIOQCTJHQ5CSRD3JXPCMTBM.jpg?auth=30fd555fc6820b6046d9e980d3fd926d9164a46b5620db21b88fe6b602263412&smart=true&width=1300&height=976",
-   "enlace": "https://caracol.com.co/2026/11/29/resultados-loteria-de-boyaca-hoy-27-de-noviembre-2026-consulte-numeros-de-los-premios/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T03:17:01Z",
-   "id": "5739cebc2680"
-  },
-  {
-   "titulo": "Santa Fe y Nacional se reparten los puntos en un partidazo por el Grupo A: resumen del partido",
-   "resumen": "Independiente Santa Fe y Atlético Nacional empataron 1-1 este sábado 28 de noviembre en el estadio Nemesio Camacho El Campín, en un compromiso correspondiente a la fecha tres de los cuadrangulares semifinales de la Liga…",
-   "imagen": "https://caracol.com.co/resizer/v2/5OBF54XQGFFLVKYTAIFZ3USJ3E.jpeg?auth=552c2c14a1c59a651799095576c9966f80325d7016f1016273f03e56f87c62aa&smart=true&width=1280&height=853",
-   "enlace": "https://caracol.com.co/2026/11/28/en-vivo-santa-fe-vs-nacional-cuadrangulares-de-liga-2026-ll-transmision-y-minuto-a-minuto/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T02:58:51Z",
-   "id": "92abed1248b1"
-  },
-  {
-   "titulo": "Alcaldía trabaja de la mano con la Fiscalía para identificar al hincha que agredió a Dany Rosero",
-   "resumen": "A través de su cuenta de X, el alcalde de Bogotá, Carlos Fernando Galán, confirmó que la Administración Distrital trabaja de manera articulada con las autoridades para identificar al responsable de los actos de racismo…",
-   "imagen": "https://caracol.com.co/resizer/v2/CUO6C2SXKZBTDCHIRGADL77DXA.jpeg?auth=f7837f87e495f78a1eca52a15a7370fdb0cfdd1f0ca5cdbd6966e1df7518efa1&smart=true&width=1124&height=750",
-   "enlace": "https://caracol.com.co/2026/11/29/alcaldia-trabaja-de-la-mano-con-la-fiscalia-para-identificar-al-hincha-que-agredio-a-dany-rosero/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T02:54:12Z",
-   "id": "4d77c3187649"
-  },
-  {
-   "titulo": "Tabla de posiciones del Grupo A: Así quedó tras empate entre Santa Fe y Nacional",
-   "resumen": "Este sábado comenzó la tercera fecha del Grupo A , de los cuadrangulares semifinales del fútbol colombiano. La jornada comenzó en Bogotá y se extenderá hasta este domingo en Medellín. Santa Fe 1-1 Nacional Independiente…",
-   "imagen": "https://caracol.com.co/resizer/v2/R2R7MF2IIJBCTMQUXTV3BYIPHU.jpeg?auth=a9e2907817fc87ce549fcb57fb1eea6d58802ae6dffdd2f6df80fe09cbc0bd88&smart=true&width=1280&height=853",
-   "enlace": "https://caracol.com.co/2026/11/29/tabla-de-posiciones-del-grupo-a-asi-quedo-tras-empate-entre-santa-fe-y-nacional/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T02:49:07Z",
-   "id": "0377558cc64e"
-  },
-  {
-   "titulo": "¿Brasil o Argentina? ¿Quién lidera el palmarés de la Copa Libertadores tras el título de Palmeiras?",
-   "resumen": "Con el título conseguido por Palmeiras ante Estudiantes de la Plata en la final de la Copa Libertadores 2026, Brasil consigue una remontada histórica en el palmarés de naciones ganadoras del torneo más importante de…",
-   "imagen": "https://caracol.com.co/resizer/v2/72V6CRP2JRBKVESYTWPRZDP5ZM.png?auth=fdfcb21b0317d7fd08ee30f36e04a7da7e0cb7d4823e534932cb298293133ae5&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/11/29/brasil-o-argentina-quien-lidera-el-palmares-de-la-copa-libertadores-tras-el-titulo-de-palmeiras/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T02:38:04Z",
-   "id": "40059bf93704"
-  },
-  {
    "titulo": "Player Page",
    "resumen": "",
    "imagen": "",
@@ -372,39 +460,6 @@
    "region": "Colombia",
    "fecha": "2026-11-29T02:13:28Z",
    "id": "e66bf6683d4a"
-  },
-  {
-   "titulo": "Cortes de luz este domingo en Barranquilla y Soledad: barrios y horarios afectados por la instalación de un transformador en el 20 de Julio",
-   "resumen": "Los trabajos más largos irán de 5:00 a. m. a 5:00 p. m. Air-e también cambiará postes y hará podas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b4d9e93132.r_d.812-740-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/cortes-de-luz-este-domingo-en-barranquilla-y-soledad-barrios-y-horarios-afectados-por-la-instalacion-de-un-transformador-en-el-20-de-julio-3605236",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-28T23:01:00Z",
-   "id": "d34f5c175a7d"
-  },
-  {
-   "titulo": "Los detalles desconocidos de la toma de rehenes en el Éxito de Cartagena: 'Buscaban llevarse cuatro víctimas'",
-   "resumen": "Una mujer de la Policía fue clave en la negociación con los hombres armados que duraron 17 horas en el establecimiento.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b06d45758a60.r_d.1150-166-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/los-detalles-desconocidos-de-la-toma-de-rehenes-en-el-exito-de-cartagena-buscaban-llevarse-cuatro-victimas-3605245",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-28T22:52:50Z",
-   "id": "a4a3773e9f50"
-  },
-  {
-   "titulo": "Todo listo para Expopet Medellín 2026 en Plaza Mayor: horarios, boletería, esterilizaciones gratis y jornadas de adopción",
-   "resumen": "La feria para familias multiespecie va hasta este domingo 29 de noviembre con 400 cupos gratuitos de esterilización, adopción y apoyo emocional.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/28/6b0b4535e1539.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/todo-listo-para-expopet-medellin-2026-en-plaza-mayor-horarios-boleteria-esterilizaciones-gratis-y-jornadas-de-adopcion-3605230",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-28T21:43:23Z",
-   "id": "2938254efa7f"
   },
   {
    "titulo": "RCN Radio",
@@ -429,28 +484,6 @@
    "id": "1f720e9c718e"
   },
   {
-   "titulo": "Cortes de agua en Medellín el 29 de noviembre del 2026: Barrios afectados y horario de la suspensión",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZHg5dlNWWkJkWEZjajVvRGF2V3BudHlPZFEwbHNYWGdMbXNuYURhd1ktV1kyT1FzMGJxRFBYejhYSjR3WEJnalVnSEtHamFKeXlVdUdXbDhmd2Z0U3g3eXptTGIwUFExLU92SHFubmJLVnpnMmk0WmFJS1hTRzhLR0p0VmtCaDNrMnNSY1prd2ZnSV9oNThBTmFlNU5fZzAxT0lzQjdVeTZENkY3RVI4U1NNUU1OaDlhMEhkSGlGS2xHNHdWUk1oMWdYMjdLcGo4Z0h4dQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-11-28T18:03:34Z",
-   "id": "0eec23518f32"
-  },
-  {
-   "titulo": "Gobierno ADLE expulsa a 14 extranjeros por reiterados problemas de convivencia: el operativo se realizó en Santander",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVXZZSW50M2VtRFJwRDBPelpaSHhEVExGUjVJMjBrRzVRcHdtbzl4VVVoNGg1a1FyUEhIT3FiZXoydml6VHcxUVlZSFk1RENDRmREYTVrYkNBcTBBZzEwYTFQSHQydEVnN0d0cnUzY2NwVG92WFY4cmlEYkFPcXpUbVc3UWVOOENsaHFadXotNjNGRkh1T0RVT0RDNk9Wc3E5UXI0NkR5eHJDeC1yMGlrSzVyQVlpbDZMVjUtZk9rdGlSVTVSdVJieFlWVmxjaHRDeE5LcHhQTkxfRk9hR29XdXRwc3BjWU1iam1YbTc2bC1YN2s?oc=5",
-   "medio": "ELHERALDO.CO",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-11-28T17:12:01Z",
-   "id": "c2a2e4b8a950"
-  },
-  {
    "titulo": "Expulsan de Colombia a 14 extranjeros que sumaban 278 medidas correctivas en Santander",
    "resumen": "",
    "imagen": "",
@@ -460,17 +493,6 @@
    "region": "Santander",
    "fecha": "2026-11-28T14:21:47Z",
    "id": "d16574001ee3"
-  },
-  {
-   "titulo": "Salsa al Parque 2026: programación y artistas que se presentarán este sábado 28 de noviembre en Bogotá",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRnlKS1o1ckgwQllLc3dTYkhPWV8wQlI5MXd3OU1VRXh6TTZkdDY4NGRoR0Z5WUVBN3pXelUyb1RGZ1JvSGtaRE4tODVlQXlSSDJUOXZnQ3lxTE1ZRkp3R1ItdXdHekNwZTR4a1dIRXRDZUQwRlhUMXdheTRFVkZqSjY4eE4xWWI0dWhfUEtNTDdGNGlXN3oxcmNyMGFXWFIyeGMwc3BlSEZfNEFhUzhIZU8zQ2ptaTFRT1RsTEpXYk9hMEVQU3JvWGt3Um5zNGtaNnRoemxoWQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-11-28T14:09:56Z",
-   "id": "8528a0bf9859"
   },
   {
    "titulo": "Gobierno expulsa a 14 extranjeros señalados de riñas, porte de armas y microtráfico en Santander",
@@ -537,28 +559,6 @@
    "region": "Santander",
    "fecha": "2026-11-27T18:30:00Z",
    "id": "8efb10bc777c"
-  },
-  {
-   "titulo": "En video quedó la pelea de dos mujeres: se fueron a los golpes porque una de ellas habría divulgado fotos íntimas de la otra",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONkczRWlubFVTeVFTX0lnLUY5RGxveXVvZkloS1ZsakhVWUhTS2hMUnBEY3NEaFFZNUhTQ2dPb0FNcno0RVdBQl9RTUlCejB0Q2JVeHJGOXNlclRkMHkxSlJBUDF2RXpIbDZnMl94Y2ZubWdJSERQUmlxQUhQWmlMYS1DYWc2dWc0VUtJXzQ5LTJPZjFqX3BnOUlzNmZ1cURmQXE2UXZRajJjZkYzRC1LU0s2TThsTHE4SmFHR0Nfcld3WUNBcGgzVG9zdmlMTGw3TUE2UXFDN3BvM3dRRVBkeTFsSmpmeUo2bWd0cGc1VVBDREhNVE15bks4bXjSAZcCQVVfeXFMTlFWUVdSXzFmdUpRTkwwRzFLY01ZYzhFMWc5NmVnYktzemJ3RUZyZUNYaDJDSExTcF9YR3dLQnFkMG1kU3gyeHdrX3VWQm44d1Z5RVhmdm9fcXlVdmdndndEeFNoU3JRaHFRdy1MRkdlZTJmelY1Q2U3cU9wTXhiOUZYdzNaOWg1WUd1aFFhbE1GbFA3ZmZ0b2tWM2ViVDRPTVBJOTBwRXQ5RTVlTE9vdG9LZjBNemQ3MkcyS1FOWEd3YTUyX1ZRbk9Ub3puallTRzFHZlYyUElVeXNrQ0JRakxuTzE5WThINnVjSU1xVXlVbzRuNXd3ZUpkQTBGb0pMRTN4dUx1dlFHcHQ0ZzhqMklzazJpUVJn?oc=5",
-   "medio": "Infobae",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-11-26T13:47:00Z",
-   "id": "045146af484f"
-  },
-  {
-   "titulo": "Expulsan a 14 venezolanos de Santander tras operativos en San Gil, El Socorro y Charalá",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNalJXVDljcGFKRDJQNXRsdXp1RGNWdjRDTmh3TE52NW5YbFgxQ290WjZDa2F3VW5BbGc5bkhyMXc1b2FfQnl1UF9UMm1lb2JSUWRfSWoxRE5hUmNsSng3amJjRWJMb05RaDNaRGdhRl9KNEtIRk9JZmVIY05xV2Z2eE9DMUp5cS04Rk1ZRDNaSXZfalZOXzgzQ2FBTmpqZE5NcFdPcmN1WDhpajlBRENsaTE0S2hJamlsODE0Q01DcFY0eG9EUkR2SjFtNEVOajYzSTBv0gHgAUFVX3lxTE9nWHlEUHoxQVlZTl91ZnY4QUhvdzBxR3JPQm44WkVkUGpXZ2paVWp2NXJBaEEzVS00QWNiN3gwbzQ4WDViV2hDUlA2SmpCRlhLRWJkeUVpNVBNMWxkck5GVHpwaUgybGZ2ZWY5ZFg3RHYtbXNFekNBYVRmVjIyLXhrcWFqUy1mczRmTV9tdXJ6NWh3RURvWFBLYWpDR2NrNk9WeFh6NnpBX1RNclRBa1BMcGtsekNFTnZ0VExsbmJsSEpsMDNGeGpyUnRiX1Nzc1dZNEc5bUVaZ3FzeThjaHdl?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-11-26T12:18:23Z",
-   "id": "06b64913a5b4"
   }
  ]
 }
