@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T00:16:54Z",
+ "actualizado": "2026-11-30T08:40:59Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -37,12 +37,342 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 4,
+   "cantidad": 6,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
+  {
+   "titulo": "Policía Nacional celebró matrimonios colectivos en Cartagena",
+   "resumen": "En un ambiente lleno de amor, alegría y emotividad, la Policía Nacional realizó una ceremonia de matrimonios colectivos en la parroquia Santa María del Mar, ubicada en el barrio El Laguito de Cartagena, donde siete…",
+   "imagen": "https://caracol.com.co/resizer/v2/UYLX7YQNLRBK3HUZRC2UL5TG4E.jpeg?auth=4f6e35499b8861e59549270dda5e6f1e654710ebb65936f14e984b0d17e41b53&smart=true&width=1280&height=960",
+   "enlace": "https://caracol.com.co/2026/11/30/policia-nacional-celebro-matrimonios-colectivos-en-cartagena/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T08:17:11Z",
+   "id": "f97c06edfc6d"
+  },
+  {
+   "titulo": "Noboa gana en varias provincias de Ecuador pero el correísmo conserva ciudades principales",
+   "resumen": "Quito, 29 nov (EFE) .- Las elecciones locales de este domingo en Ecuador permitieron a l presidente Daniel Noboa entrar en varios gobiernos provinciales y municipales , pero no consiguió barrer al correísmo , que…",
+   "imagen": "https://caracol.com.co/resizer/v2/5COTO4CSWRHVHKUVHG2FTGLH7A.jpg?auth=64ee6884580bf485ad14cb36b560006b4962fde7003f05fefcfc0b5db2d4476b&smart=true&width=1024&height=683",
+   "enlace": "https://caracol.com.co/2026/11/30/noboa-gana-en-varias-provincias-de-ecuador-pero-el-correismo-conserva-ciudades-principales/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T07:35:30Z",
+   "id": "de9998ca0d4a"
+  },
+  {
+   "titulo": "Pico y placa en Bucaramanga para el lunes 30 de noviembre de 2026: conozca las placas que tienen restricción y los horarios",
+   "resumen": "Los vehículos con matrículas terminadas en 5 y 6 no podrán circular durante 14 horas, según la programación del último trimestre del año.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/03/27/67e54afbb0f94.png",
+   "enlace": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-lunes-30-de-noviembre-de-2026-conozca-las-placas-que-tienen-restriccion-y-los-horarios-3604914",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T07:30:00Z",
+   "id": "9662a504c7c7"
+  },
+  {
+   "titulo": "Pico y placa en Pereira para el lunes 30 de noviembre de 2026: estos carros y motos no pueden circular durante 14 horas",
+   "resumen": "La medida estará vigente entre las 6:00 a. m. y las 8:00 p. m. Consulte las terminaciones de placas y las condiciones de circulación.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/02/13/67ae9f4e6cbec.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-lunes-30-de-noviembre-de-2026-estos-carros-y-motos-no-pueden-circular-durante-14-horas-3604910",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T07:30:00Z",
+   "id": "288e10d9b3bc"
+  },
+  {
+   "titulo": "¡Evite multas! Pico y placa en Cali para el lunes 30 de noviembre de 2026: consulte qué carros no pueden circular",
+   "resumen": "La restricción estará vigente durante 13 horas. Conozca las terminaciones de placas, los horarios y las excepciones establecidas para esta jornada.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/31/6659de57180ec.r_d.475-237-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/evite-multas-pico-y-placa-en-cali-para-el-lunes-30-de-noviembre-de-2026-consulte-que-carros-no-pueden-circular-3604891",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T07:30:00Z",
+   "id": "392858e29fd6"
+  },
+  {
+   "titulo": "Pico y placa en Medellín para el lunes 30 de noviembre de 2026: conozca las restricciones y los horarios para carros, motos y taxis",
+   "resumen": "La medida estará vigente durante 15 horas para vehículos particulares y motocicletas. El servicio público individual tendrá una rotación diferente.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/09/19/650997ec903fb.png",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-30-de-noviembre-de-2026-conozca-las-restricciones-y-los-horarios-para-carros-motos-y-taxis-3604885",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T07:30:00Z",
+   "id": "a7b9786ca215"
+  },
+  {
+   "titulo": "¡Amor perro!",
+   "resumen": "Hay perros cachetudos, esos que tienen de todo: son superalimentados, reciben cuidados extremos y hasta tienen estilista. Otros reciben apelativos humanos, como los perros de Manuelita Sáenz en Paita, que llevaban los…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/6G5WXLCCOJBSVHKIJAX37XEJ6I.jpg?auth=ec05634707b49d52f5785d3ac8726d1f32707b1ec42dd1c583b5d711eb03b364&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/30/amor-perro/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "d679000b642c"
+  },
+  {
+   "titulo": "Aunque jures mil veces que no quieres mirarme",
+   "resumen": "Se supo que el esporádico inquilino de la “Caja de Nariño” ordenó quitar el retrato de Gustavo Petro porque no quiere tener que mirarlo. Supongo que no lo obligarán a recular, como sí le tocó hacer por irse contra el…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/53H5VP6KVZC4NPKWGY7IQ6U35E.jpg?auth=45afcab67d63e50b995fd3b5c6043bf1a64a3e0f02ae27cdb36d63db959f575f&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/30/aunque-jures-mil-veces-que-no-quieres-mirarme/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "9882729ed478"
+  },
+  {
+   "titulo": "Escrita con el borrador del lápiz",
+   "resumen": "En Rocabulario, Juan Manuel Roca afirma que la historia de Colombia está escrita «más que por la punta del lápiz, por el lado de la goma». La metáfora obliga a examinar qué desaparece de los relatos que perduran y…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/B6SGQB2KCBH5JMWMJG45KXRXEI.jpg?auth=712f70d6c216c62309dfa160972fcb2093d25f36164abf856a5613c12f7a7959&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/30/escrita-con-el-borrador-del-lapiz/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "91c944cc9ed8"
+  },
+  {
+   "titulo": "¿Descolgaron el cuadro de Petro?",
+   "resumen": "Caricatura de Yeyo del 30 de noviembre de 2026",
+   "imagen": "https://www.vanguardia.com/resizer/v2/MJNKTQYEDZCA3AIQUC3JIIIW3Q.jpg?auth=6f13eff8593f32ab2f2f76d19f1d6e400065d034d1d9388fb4f28fa8dcb98a8b&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/caricaturas/2026/11/30/descolgaron-el-cuadro-de-petro/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "dc7b6725a795"
+  },
+  {
+   "titulo": "La COP 31 sin acuerdos importantes",
+   "resumen": "La 31ª Conferencia de la Organización de las Naciones Unidas ( ONU ) sobre el cambio climático se realizó entre el 9 y el 22 de noviembre de 2026 en la ciudad de Antalya, Turquía. Hubo participantes de 190 países y tuvo…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/DENOEFBCOFAYVGVF53NQD4HMWI.jpg?auth=3069bb74fbdbd58fae5e45c3cf153658cdf177f18b21b2a623f8369c8512018a&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/30/la-cop-31-sin-acuerdos-importantes/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "c8ac1b80527e"
+  },
+  {
+   "titulo": "Ser pobre es muy caro",
+   "resumen": "Uno de los mayores síntomas de la pobreza cultural de una sociedad es confundir PRECIO con VALOR. El precio se conoce el día que uno compra. El valor está en lo que esa compra le permite hacer, disfrutar o dejar de…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/DCS2K7SPIBHEHNKPPU7EHTKEHQ.jpg?auth=0dbcdc44fe344a04bc56aa290b03df2b0022f699f7c88e6d3054167eecbfa986&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/11/30/ser-pobre-es-muy-caro/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "946920d9ef54"
+  },
+  {
+   "titulo": "Una acción de cumplimiento contra la tragedia",
+   "resumen": "Urge, entonces, que los gobiernos municipales y las entidades encargadas de los asuntos geológicos y ambientales fijen programas, proyectos y presupuestos de mediano y largo plazo que pongan freno, ojalá definitivo, al…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/Y77HSAMVDRGCBAKRMUB7GJBV6Y.jpg?auth=9fda64626f20c1611bc18d55707d029290a765be2ce035a22502a229ab61e783&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/editorial/2026/11/30/una-accion-de-cumplimiento-contra-la-tragedia/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T06:00:00Z",
+   "id": "3b05c8edebe2"
+  },
+  {
+   "titulo": "Xi Jinping invita al líder de Corea del Norte, Kim Jong Un, a una visita de Estado a China",
+   "resumen": "Pekín/Seúl, 30 nov (EFE).- El líder de Corea del Norte, Kim Jong-un, realizará una visita de Estado a China por invitación del presidente chino, Xi Jinping , anunciaron este lunes un portavoz del Partido Comunista de…",
+   "imagen": "https://caracol.com.co/resizer/v2/JJNQRCTEPFCJFL4EQFGCMILMQY.png?auth=e844d418c0a19974619e324634a1129c76f736c8c52c5a2477795fcccf7938fa&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/11/30/xi-jinping-invita-al-lider-de-corea-del-norte-kim-jong-un-a-una-visita-de-estado-a-china/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T05:23:45Z",
+   "id": "7ae5a4dcb287"
+  },
+  {
+   "titulo": "Nuevos detalles sobre la doble vida de Jailer Muñetón, señalado secuestrador y abatido en la toma de rehenes en el Éxito de Cartagena: $18 millones",
+   "resumen": "El alcalde, Dumek Turbay, aseguró que, durante las horas de la toma se hicieron millonarias transferencias.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/25/6b076f50254e9.r_d.600-267-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/nuevos-detalles-sobre-la-doble-vida-de-jailer-muneton-senalado-secuestrador-y-abatido-en-la-toma-de-rehenes-en-el-exito-de-cartagena-18-millones-3605404",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T04:36:24Z",
+   "id": "0b8a9f3a75e8"
+  },
+  {
+   "titulo": "El correísmo lidera con amplia ventaja el escrutinio para las alcaldías de Quito, Cuenca y Manta",
+   "resumen": "El correísmo apunta a mantener el poder al menos en la capital Quito y en la sureña ciudad de Cuenca , de acuerdo a los primeros resultados oficiales de las elecciones locales celebradas este domingo en Ecuador, pese a…",
+   "imagen": "https://caracol.com.co/resizer/v2/FDEJJZ7IC5E37AMTKFYXC56BFU.jpeg?auth=2f889ae1794eb74614e44ee9dabf99e772d85a8ed790f7c4a4f836d6ca14528b&smart=true&width=799&height=523",
+   "enlace": "https://caracol.com.co/2026/11/30/el-correismo-lidera-con-amplia-ventaja-el-escrutinio-para-las-alcaldias-de-quito-cuenca-y-manta/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T04:24:31Z",
+   "id": "4b3d87ba9c67"
+  },
+  {
+   "titulo": "Terremoto de magnitud 7,4 sacudió Alaska: emiten alerta de tsunami y evalúan riesgos en Estados Unidos",
+   "resumen": "Un terremoto de magnitud 7,4 se registró este domingo 29 de noviembre en las islas Aleutianas, Alaska.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/PJ2QBLWXLBHTREUWAUY2FCPPSI.jpg?auth=81ea8a95c12c7d2bcfb84f496e6facc14345c628c3ac65699f73147d310d46d7&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/mundo/2026/11/29/terremoto-de-magnitud-74-sacudio-alaska-emiten-alerta-de-tsunami-y-evaluan-riesgos-en-estados-unidos/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T04:00:24Z",
+   "id": "8aaadde5e69b"
+  },
+  {
+   "titulo": "El doloroso relato de la mamá de Kevin Acosta, el niño que murió sin sus medicamentos: 'Sentí que todo mi mundo se derrumbaba'",
+   "resumen": "Catherine Pico recuerda a su hijo de 7 años, quien murió cinco días después de caerse de su bicicleta.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/30/6abd0c68e169c.r_d.209-288-0.webp",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-doloroso-relato-de-la-mama-de-kevin-acosta-el-nino-que-murio-sin-sus-medicamentos-senti-que-todo-mi-mundo-se-derrumbaba-3605443",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T03:52:22Z",
+   "id": "078f6d1cbb0b"
+  },
+  {
+   "titulo": "Newsroom RCN Radio | Noticias en vivo y última hora",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9SRk9HTl91RkpGLU5BZ084Snl6b3VVdEZsTkRIel9EdHVMem9EV0RXWGcwd0p0Ym8zYmQ4WmYyZ2FBd25D?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-30T03:51:18Z",
+   "id": "9f3b3d900d2c"
+  },
+  {
+   "titulo": "Cortes de agua en Bogotá este lunes 30 de noviembre del 2026: barrios afectados y horarios de suspensión",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFU1MWdfZ3hQQmloV3lQczBTdEdRbW1nTzgwSTJOY3JWV3FQRGtiUUtfSmctS1lvVHpNX3ZJNzlmZWtWZ0xVX2ozZFVEVkhTU3lKUU02TnE2Yi12MVpLZVgza2lBY2hqMm0wSmJ6Q2VMajY2QXpTbXpfVXl5ZjAyRjhRNENmTDRhNXk5dFpCVUZ6RHpLM3BkTTBDSzNLcHVjdU4xbWhrYWF2T0VMaHZpa2dPS0RLRGE5SlJWM095WmM4aEk2N0hPMV82VjdLU1dLU3NxWjNxdkpFUQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-30T03:04:58Z",
+   "id": "808b76dda873"
+  },
+  {
+   "titulo": "Continúan protestas del personal asistencial del Hospital San José de Popayán por salarios atrasados",
+   "resumen": "Continúan las protestas de trabajadores del Hospital Universitario San José de Popayán por la crisis financiera del principal centro médico del Cauca. Con marchas y plantones, los trabajadores del área asistencial…",
+   "imagen": "https://caracol.com.co/resizer/v2/MS734MROEBEWBBKREYZCMXRVXE.jpeg?auth=ecad70e7e31cf8cfb60faefe9a9bab70ca876d59d74b2380e28dd196bb349355&smart=true&width=1599&height=899",
+   "enlace": "https://caracol.com.co/2026/11/30/continuan-protestas-del-personal-asistencial-del-hospital-san-jose-de-popayan-por-salarios-atrasados/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T03:04:33Z",
+   "id": "07d61a615535"
+  },
+  {
+   "titulo": "Amaranto tras triunfo del DIM ante Once Caldas: “No jugamos bien, pero en finales se vale ganar así”",
+   "resumen": "Independiente Medellín consiguió una victoria fundamental en sus aspiraciones de llegar a la final de la Liga Colombiana. El equipo dirigido por Luis Amaranto Perea derrotó 1-0 a Once Caldas en el estadio Atanasio…",
+   "imagen": "https://caracol.com.co/resizer/v2/PW3IMTNRBVDEBDSUWQ4YA6GXOI.png?auth=7b1249a80e09412d5208fd043c56edd496afbc91a7f175f8bc815309dd6ee2aa&smart=true&width=858&height=468",
+   "enlace": "https://caracol.com.co/2026/11/30/amaranto-tras-triunfo-del-dim-ante-once-caldas-no-jugamos-bien-pero-en-finales-se-vale-ganar-asi/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T02:52:02Z",
+   "id": "e472d59cb734"
+  },
+  {
+   "titulo": "Balacera en Montelíbano: comerciante enfrenta a tres asaltantes que se colaron por el portón eléctrico de su casa",
+   "resumen": "El hecho dejó dos presuntos delincuentes heridos y bajo custodia de la Policía. El propietario de la vivienda también resultó lesionado.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0cdea22135f.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/balacera-en-montelibano-comerciante-enfrenta-a-tres-asaltantes-que-se-colaron-por-el-porton-electrico-de-su-casa-3605431",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-11-30T02:34:03Z",
+   "id": "8448e690be06"
+  },
+  {
+   "titulo": "Panelo Valencia tras derrota de Once Caldas: “En los tres partidos, ningún equipo nos ha superado”",
+   "resumen": "Once Caldas terminó la primera vuelta de los cuadrangulares con un solo punto logrado de 9 posibles. Tras una racha positiva de 12 juegos sin caer, llegaron las derrotas frente a Santa Fe en Bogotá y ante Medellín en…",
+   "imagen": "https://caracol.com.co/resizer/v2/4U3TFMLX7NCA5JJRVPCOHQ3ETE.jpg?auth=28f196031c777597312d9678a27feaedd0a4dc024e9f1e7d2b3113d75c1c4391&smart=true&width=1174&height=734",
+   "enlace": "https://caracol.com.co/2026/11/30/panelo-valencia-tras-derrota-de-once-caldas-en-los-tres-partidos-ningun-equipo-nos-ha-superado/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T02:25:21Z",
+   "id": "1c569581ad91"
+  },
+  {
+   "titulo": "Esto aumentarán las pensiones de colegios privados 2027: monto máximo autorizado en matrículas",
+   "resumen": "El Ministerio de Educación definió l os porcentajes máximos que podrán aplicar los colegios en las tarifas de matrícula y pensión , de acuerdo con las condiciones de cada establecimiento. La actualización quedó…",
+   "imagen": "https://caracol.com.co/resizer/v2/G34L7Q2SZFDFZDWRF74EOQL2YE.jpg?auth=7b0376e7725dd6bf7aa67b9bf4aaaf37671a71b0cd633647b7e227268dfe5ac7&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/11/30/esto-aumentaran-las-pensiones-de-colegios-privados-2027-monto-maximo-autorizado-en-matriculas/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-11-30T02:14:55Z",
+   "id": "5ee9df1d42f3"
+  },
+  {
+   "titulo": "Descanso remunerado en 2027: el beneficio laboral que pueden aprovechar algunos trabajadores en Colombia",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQUJDOWc5SlpHVFlvY3hYaUdnTDJQNnBQNDBhdkhiU3gtc1BOa01oQjdJNzJ0UC1OUjBzalVVQTF1SUdwd0dJYy1fWWJDMEN3M3ZWaVhGZmUwQ2gwWTZzN3J6MnZzckV3dUxiUnNEM2phMVNaVjA3S20xM0NEUFZhU3pjSWs4TUdxSjRVekVBcFYtRWJPRjlTTzFPNGJxMEduTzZxT3NJREV2Tjlnc0czcXREcjRLTjZBS2F6d0JRU0x1UFduY2dUeHltYUYzSzJSTVdMWnI3NHNoRmdHRzJiS2JXbWZSbnlnb0dv?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-30T02:12:48Z",
+   "id": "747f0e23a00d"
+  },
+  {
+   "titulo": "Mi Casa Milagro: Gobierno anuncia regreso de subsidios para comprar vivienda en 2027",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3A4c2FkS2pZZ2tDQWRUNW1ZbVlPdUtNdjlOZjV5UWQ1OTdTMVRFXzgyX0JZTzlSdEQ2emNTbFUyRFZ1OThjTFQ3aktTS1E4OGZ2akdvN2lCOVJQOHRaUjNyVF9PblF2NGR1M0hJVW9PRG52UVBvSWR2U1FIeHF5X01fSVFubWo3M0JaVFZEbjloT2lBaUlzeUxHVU5VWi1wWDdyODNxMWJhNUFEY2Y1cWxiTjRqUlJnT3Q1SExtWQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-11-30T01:55:42Z",
+   "id": "db42ee4bc555"
+  },
+  {
+   "titulo": "Anuncian recursos para reconstruir colegios afectados por terremoto: ¿dónde se invertirán?",
+   "resumen": "La inversión contempla tanto la reparación de la infraestructura como la dotación de los planteles. Cinco municipios ya tienen proyectos priorizados",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RJ2RBBJUQBHMBAIO2R6FMBWDM4.JPG?auth=7c2aa2ad06c8e3bd4303b688983430e9c2e159cad58b9fdbcc7eba9cb1f2488a&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/anuncian-recursos-para-reconstruir-colegios-afectados-por-terremoto-donde-se-invertiran/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T00:46:48Z",
+   "id": "c322adf0808c"
+  },
+  {
+   "titulo": "La participación en las elecciones españolas llegó casi al 80 %: la segunda más alta de su historia",
+   "resumen": "Con la victoria del conservador Partido Popular (PP), estos comicios se convirtieron en los segundos más concurridos desde el regreso de la democracia, con más de 28 millones de ciudadanos en las urnas.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/NZFFQVDKARF2DJYPJSDGICZTXE.jpg?auth=a048bf46cdc89e1c226e027ee0079b929c02ea939c07638fc6a834bf2afe15f4&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/mundo/2026/11/29/la-participacion-en-las-elecciones-espanolas-llego-casi-al-80-la-segunda-mas-alta-de-su-historia/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T00:39:31Z",
+   "id": "8cac7a0adbbd"
+  },
+  {
+   "titulo": "Alerta del Invima por producto que promete aliviar la artritis: estas son las pastillas que representa un riesgo para la salud",
+   "resumen": "La presentación de 30 tabletas incluye referencias a tratamientos para artritis, gota, artrosis y reumatismo. La alerta también incluye recomendaciones para quienes ya lo compraron.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OB6S6TQARJHSFMIF7X23LYIXQA.jpg?auth=bce64cbe51af1973bd24b7cc6e20c0f4833392b1ae50d8ac16f4aba301be285c&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/alerta-del-invima-por-producto-que-promete-aliviar-la-artritis-estas-son-las-pastillas-que-representa-un-riesgo-para-la-salud/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-11-30T00:20:10Z",
+   "id": "63d583009d8a"
+  },
   {
    "titulo": "En video: un jaguar es visto cruzando el río Atrato en Parque Nacional",
    "resumen": "Un jaguar fue captado mientras cruzaba el río Atrato, en el Parque Nacional Natural Los Katíos, en Chocó. El avistamiento recuerda la importancia de conservar los ecosistemas que habita esta especie, que también…",
@@ -53,17 +383,6 @@
    "region": "Santander",
    "fecha": "2026-11-30T00:10:50Z",
    "id": "880e52120394"
-  },
-  {
-   "titulo": "Dos hombres se robaron $100 millones de una compraventa de café en Betania, Antioquia",
-   "resumen": "Las autoridades activ.aron un plan para ubicar a dos hombres que se robaron 100 millones de pesos de una compraventa de café en el suroeste de Antioquia . Las personas huyeron en un vehículo particular color blanco…",
-   "imagen": "https://caracol.com.co/resizer/v2/S2M5MZLX3NFTJHY27FCYKPSUGU.jpg?auth=0f437ad62098438b1f6204e5053b0ab4bf36086a8617217c4914fbba416fe91c&smart=true&width=5568&height=3712",
-   "enlace": "https://caracol.com.co/2026/11/29/dos-hombres-se-robaron-100-millones-de-una-compraventa-de-cafe-en-betania-antioquia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T23:58:14Z",
-   "id": "6e80b17b41e7"
   },
   {
    "titulo": "Revés en su propio fortín: votantes del Oriente hundieron el Área Metropolitana impulsada por Uribe y Rendón",
@@ -77,39 +396,6 @@
    "id": "fd34f9925cd5"
   },
   {
-   "titulo": "Gobernador de Antioquia, impulsador del Área Metropolitana reconoce la victoria del NO en el Oriente",
-   "resumen": "Andrés Julián Rendón , quien es un impulsador de la creación de las áreas metropolitanas en Antioquia , calificó los resultados de la consulta popular de este domingo en el Oriente del departamento como un “ inapelable…",
-   "imagen": "https://caracol.com.co/resizer/v2/GS54FANKFJFBBDMZWJHLGHEGAI.jpeg?auth=fe9a18df754a1eb64e033ac2adc04027552717482fae0118bfcecd4050e6f681&smart=true&width=3500&height=2332",
-   "enlace": "https://caracol.com.co/2026/11/29/gobernador-de-antioquia-impulsador-del-area-metropolitana-reconoce-la-victoria-del-no-en-el-oriente/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T23:28:30Z",
-   "id": "36765c8ce76e"
-  },
-  {
-   "titulo": "¿Por qué se están registrando apagones en el sur de Montería? Esto respondió la empresa Afinia",
-   "resumen": "La gerente de la Territorial Córdoba Norte de Afinia, Liliana Barrios , atribuyó las constantes fallas en el servicio de energía eléctrica a una sobrecarga en la subestación Río Sinú que cuenta con dos transformadores…",
-   "imagen": "https://caracol.com.co/resizer/v2/OFRBK44XBBDZDASIUH7BKKHNKE.jpg?auth=612597a16494a520bcbb9e9ef5dc472e02a9c834be4121b0226dc379e1156bb1&smart=true&width=2127&height=1409",
-   "enlace": "https://caracol.com.co/2026/11/29/por-que-se-estan-registrando-apagones-en-el-sur-de-monteria-esto-respondio-la-empresa-afinia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T23:26:05Z",
-   "id": "fed67e828d13"
-  },
-  {
-   "titulo": "Sánchez reconoce la victoria del conservador PP: “Aceptamos el resultado sin sospechas”",
-   "resumen": "El presidente del Gobierno en funciones español y líder del PSOE, Pedro Sánchez, reconoció este domingo la victoria del conservador Partido Popular en las elecciones celebradas en España, y pidió a sus seguidores que…",
-   "imagen": "https://caracol.com.co/resizer/v2/IVQ2NLRWQ5BZNEAQ7EKNYS7XXU.jpg?auth=5dbfd10cabb3572cb54ce4dfd1ccc6efafa816bb73d66142e73ad93779c940f8&smart=true&width=5315&height=3543",
-   "enlace": "https://caracol.com.co/2026/11/29/sanchez-reconoce-la-victoria-del-conservador-pp-aceptamos-el-resultado-sin-sospechas/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T23:18:30Z",
-   "id": "6bec1e583b1c"
-  },
-  {
    "titulo": "De visita por mi barrio: La Palma se aferra a la montaña y a sus raíces",
    "resumen": "De una antigua finca tabacalera nació el barrio La Palma, un hogar que se niega a olvidar sus raíces",
    "imagen": "https://www.vanguardia.com/resizer/v2/X7RGMLDABRERRMGWB3MLWNKUZ4.jpeg?auth=bab0c0d565179ba86f0a902acf06fb1c318d4e6acdb69f67e89c52e4a953e4a1&smart=true&width=900&height=600",
@@ -119,17 +405,6 @@
    "region": "Santander",
    "fecha": "2026-11-29T23:18:26Z",
    "id": "d634c42c27ae"
-  },
-  {
-   "titulo": "Las ocho poblaciones del Oriente le dijeron no al Área Metropolitana del Valle de San Nicolás",
-   "resumen": "Este domingo s e llevó a cabo la consulta popular con la que se buscaba que los habitantes de ocho poblaciones del Valle de San Nicolás decidieran si se creaba o no el Área Metropolitana. Los resultados del preconteo…",
-   "imagen": "https://caracol.com.co/resizer/v2/7FN5TUBFJRCQPFB3AVQQRSWIKI.PNG?auth=93724a4bbfa5173e0f9661e355d61615c525f4fd5872c38e2eae82e023e8dbd1&smart=true&width=800&height=430",
-   "enlace": "https://caracol.com.co/2026/11/29/las-ocho-poblaciones-del-oriente-le-dijeron-no-al-area-metropolitana-del-valle-de-san-nicolas/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T23:06:58Z",
-   "id": "407666563067"
   },
   {
    "titulo": "Pedro Sánchez reconoce su derrota y se despide del Gobierno de España: “aceptamos el resultado sin sospechas”",
@@ -154,237 +429,6 @@
    "id": "14ee1c0acc86"
   },
   {
-   "titulo": "Pico y placa en Bucaramanga y el área: así regirá entre el 30 de noviembre y el 5 de diciembre",
-   "resumen": "Esté atento al pico y placa",
-   "imagen": "https://www.vanguardia.com/resizer/v2/CXW3M4LGENDBPARPYP3AMWYCYY.jpeg?auth=0571f03f7666465f0de7c5f64b771f0fdf5244e86eed92195a9586f04db3a289&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/29/pico-y-placa-en-bucaramanga-y-el-area-asi-regira-entre-el-30-de-noviembre-y-el-5-de-diciembre/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:51:38Z",
-   "id": "a2e375d08d13"
-  },
-  {
-   "titulo": "Trump se pronuncia sobre el supuesto uso de Starlink por parte de Irán en ataques a EE. UU.",
-   "resumen": "Un informe de The Washington Post reveló que Elon Musk habría descubierto que tanto Irán como el Ejército estadounidense utilizaron versiones de su tecnología satelital sin autorización para operaciones militares.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/F2YANKD4YBCJTE2INNWUPSWSCE.jpg?auth=b5db242e3299bc24b43bfbace6ee42d741c22cff18cc3fbff83c2b8f32f9f984&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/11/29/trump-se-pronuncia-sobre-el-supuesto-uso-de-starlink-por-parte-de-iran-en-ataques-a-ee-uu/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:50:53Z",
-   "id": "9e2a22af7832"
-  },
-  {
-   "titulo": "Sellan el histórico dispensario de gotas naturales de la Iglesia del Perpetuo Socorro de Bucaramanga",
-   "resumen": "Un total de 80 fórmulas secretas de un cura español tienen en problemas a un tradicional dispensario en Bucaramanga con las autoridades sanitarias. Esta es la historia detrás del cierre en la iglesia del Perpetuo…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/35LCVTHCZZFYZLB2CVPGA4C6O4.jpeg?auth=ee0b6547ab3154902891050a674b151e1134579946af2aee5d3b98eded1701e9&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/29/sellan-el-historico-dispensario-de-gotas-naturales-de-la-iglesia-del-perpetuo-socorro-de-bucaramanga/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:49:43Z",
-   "id": "2591d3a85390"
-  },
-  {
-   "titulo": "¿Su barrio está en la lista? Cortes de luz de hasta 12 horas este lunes 30 de noviembre en varios sectores de Barranquilla y el área metropolitana",
-   "resumen": "En el norte de la ciudad se cambiarán redes subterráneas y postes. En Galapa, la suspensión irá de 5:00 a. m. a 5:00 p. m.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/06/6a9df5038dcdd.r_d.990-746-1.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/su-barrio-esta-en-la-lista-cortes-de-luz-de-hasta-12-horas-este-lunes-30-de-noviembre-en-varios-sectores-de-barranquilla-y-el-area-metropolitana-3605375",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T22:40:19Z",
-   "id": "81599b207e9a"
-  },
-  {
-   "titulo": "De la Espriella celebró la victoria de la derecha en España y lanzó fuertes críticas a Pedro Sánchez",
-   "resumen": "El mandatario colombiano felicitó a Alberto Núñez Feijóo y Santiago Abascal por los resultados electorales. En su mensaje, calificó al Gobierno de Pedro Sánchez de “corrupto, cínico y ladrón”.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/PWHCT4PFURFKHKPNVYLML4SLS4.jpeg?auth=5b748ef7e6f7411c89a56485015c7e36fabee2ed97018842a74abe35af973626&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/de-la-espriella-celebro-la-victoria-de-la-derecha-en-espana-y-lanzo-fuertes-criticas-a-pedro-sanchez/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:34:12Z",
-   "id": "ef3a1a6a45d2"
-  },
-  {
-   "titulo": "Presidente de la SMPB advierte que la Alcaldía no puede desconocer la propiedad privada del parque",
-   "resumen": "Sociedad de Mejoras Públicas defiende la propiedad privada del parque ante iniciativa de la Alcaldía de Bucaramanga",
-   "imagen": "https://www.vanguardia.com/resizer/v2/RR4PQ3DPINADBHLMVZCYISQCRI.jpeg?auth=2bd4023b3c80d93cc8839076542700bbbd488fac46286de651f6096a82c5b4d1&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/11/29/presidente-de-la-smpb-advierte-que-la-alcaldia-no-puede-desconocer-la-propiedad-privada-del-parque/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:26:37Z",
-   "id": "55491b7bb889"
-  },
-  {
-   "titulo": "Capturan a coordinador de ciclismo señalado de agredir sexualmente a menores de edad",
-   "resumen": "El señalado habría aprovechado su posición como coordinador de un grupo de ciclismo extremo para presionar a dos menores de 11 y 13 años.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/DOMCOGSNWZFAPGYCCETP74JJ5I.jpg?auth=0ea5aa06c6d72916212ee927bf6828b966c9c540d85b1eabdd0eca87acd2eca7&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/capturan-a-coordinador-de-ciclismo-senalado-de-agredir-sexualmente-a-menores-de-edad/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:17:53Z",
-   "id": "c0bdf9250b38"
-  },
-  {
-   "titulo": "Pereira despidió a su emblemático edificio Invico tras el terremoto: crónica de una implosión controlada",
-   "resumen": "La implosión de esta estructura fue la primera que se realizó después del sismo que sacudió al país en agosto.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c9cec31d71.r_d.1495-200-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/pereira-despidio-a-su-emblematico-edificio-invico-tras-el-terremoto-cronica-de-una-implosion-controlada-3605382",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T22:14:20Z",
-   "id": "bb86c0cb2e17"
-  },
-  {
-   "titulo": "Trump celebra la derrota de Sánchez en España: “hizo un trabajo horrible. Se lo merece”",
-   "resumen": "El Partido Popular (PP), liderado por Alberto Núñez Feijóo, ganó las elecciones generales este domingo.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/WQEG72KIUREH5GA5BZLUPCG5WQ.jpg?auth=8d911381db29e5bb5227721a1b3709f854449b498bc0a75f54665df0c4994bd5&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/11/29/trump-celebra-la-derrota-de-sanchez-en-espana-hizo-un-trabajo-horrible-se-lo-merece/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:07:38Z",
-   "id": "2ef76723b130"
-  },
-  {
-   "titulo": "De la Espriella felicitó a Feijóo y Abascal: “ha derrotado a la izquierda corrupta de Sánchez”",
-   "resumen": "El presidente Abelardo De La Espriella felicitó a Alberto Núñez Feijóo y a Santiago Abascal, así como a sus respectivos partidos, por ganar las elecciones en España. “España ha derrotado en las urnas a la izquierda…",
-   "imagen": "https://caracol.com.co/resizer/v2/DDKOH7SZU5AWXNN2CN2AQQJ5PM.jpeg?auth=3732d4ab22ab9052c7eb24619d4331dff0b30812932ac3f1df34ed06ca30cbe8&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/11/29/de-la-espriella-felicito-a-feijoo-y-abascal-ha-derrotado-a-la-izquierda-corrupta-de-sanchez/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T22:04:46Z",
-   "id": "7f8eac805a47"
-  },
-  {
-   "titulo": "Unidad Investigativa: El juicio contra un exconcejal de Piedecuesta por presunto lavado de $1.705 millones",
-   "resumen": "Avanzó el juicio contra el exconcejal de Piedecuesta, Raimundo Duarte Díaz, y los hermanos Laura y Víctor Claro Bonilla. Los tres son acusados de lavado de activos por la Fiscalía. La defensa sostiene que son inocentes…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SJJFVO7I2VGYXFGYHEQXEDFBU4.jpeg?auth=4ee8aca904999631db523fac618332561febea399b08cbe0b75f4c14567a2f72&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/11/29/el-juicio-contra-un-exconcejal-de-piedecuesta-por-presunto-lavado-de-1705-millones/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:02:08Z",
-   "id": "03f7fac26233"
-  },
-  {
-   "titulo": "Elecciones en España: Partido Popular gana las elecciones y podrá gobernar con la ultraderecha de Vox",
-   "resumen": "El escrutinio confirmó una ventaja suficiente para que las dos fuerzas políticas sumen más de la mitad de los escaños del Congreso",
-   "imagen": "https://www.vanguardia.com/resizer/v2/YFT35VAHBRE4PC3YZ5M3JULXEI.jpg?auth=0b2d8c887b9f8563245478b3765757bf2632545f3a2aeb315f86024b63b31ebd&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/11/29/elecciones-en-espana-partido-popular-gana-las-elecciones-y-podra-gobernar-con-la-ultraderecha-de-vox/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T22:01:31Z",
-   "id": "456faa0a68a4"
-  },
-  {
-   "titulo": "¿Qué está pasando con la entrega de medicamentos? Supersalud revela cifras de reclamaciones",
-   "resumen": "La entrega de medicamentos y las barreras de acceso a los servicios de salud siguen bajo seguimiento. La Supersalud reveló cuántas reclamaciones se han presentado y qué resultados ha encontrado al verificar la atención…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/KALY46WRENCTTPOGBOTPTERH2I.jpg?auth=e50893fc2edfc829e7d044dcdeba328cb6d0b6187e830f08ffd627bd5c9d710c&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/11/29/que-esta-pasando-con-la-entrega-de-medicamentos-supersalud-revela-cifras-de-reclamaciones/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T21:53:42Z",
-   "id": "2a2dea15e16a"
-  },
-  {
-   "titulo": "Registraduría reveló los nombres más curiosos de bebés registrados en Colombia durante 2026",
-   "resumen": "Matt Damon, Neymar Jr. y hasta personajes de Dragon Ball aparecen entre los nombres registrados para recién nacidos en Colombia. La lista también incluye combinaciones de hasta seis nombres.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/DEQYLQNWPVBVDPO66VKYUDLWOU.jpg?auth=4d43434cb458a9079c9bb3b317ac87526a92b02965be32f1e3a6fde723f04513&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/tendencias/2026/11/29/registraduria-revelo-los-nombres-mas-curiosos-de-bebes-registrados-en-colombia-durante-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-11-29T21:53:37Z",
-   "id": "7fab58b42686"
-  },
-  {
-   "titulo": "Movilidad en Cali: la avenida Cañasgordas entra en su recta final con el 79 % de avance y nuevos tramos ya en servicio",
-   "resumen": "La megaobra reducirá hasta en 30 minutos los tiempos de viaje para más de 360.000 habitantes del sur del Valle con nueva ciclorruta y dos puentes.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c82c654fef.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/movilidad-en-cali-la-avenida-canasgordas-entra-en-su-recta-final-con-el-79-de-avance-y-nuevos-tramos-ya-en-servicio-3605368",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T21:16:25Z",
-   "id": "2a197b1598b0"
-  },
-  {
-   "titulo": "PP ganó las elecciones en España: Feijóo podría gobernar con mayoría absoluta junto a Vox",
-   "resumen": "El PP de Alberto Núñez Feijóo ha ganado con amplia ventaja las elecciones de este domingo y podrá formar gobierno con Vox con una holgada mayoría absoluta en el Congreso, poniendo fin a la era de Pedro Sánchez en el…",
-   "imagen": "https://caracol.com.co/resizer/v2/MW57LI5EDFGLNFRGFM7N7LNX2I.jpeg?auth=f69b9b24d1ff0e2944cdc1c1bf8c97d6896b1e88bfbfec3b08ac08bbf7e13793&smart=true&width=1200&height=865",
-   "enlace": "https://caracol.com.co/2026/11/29/elecciones-espana-2027-con-el-50-escrutado-pp-y-vox-suman-mayoria-con-185-escanos/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T21:03:29Z",
-   "id": "3070cfd5c468"
-  },
-  {
-   "titulo": "Combates entre ilegales dejan cuatro muertos y varias casas destruidas entre Bolívar y Antioquia",
-   "resumen": "Desde el pasado jueves 26 de noviembr e, las comunidades de la región del Guamocó están denunciando hechos de violencia que han afectado a varias familias. Esta situación ha dejado cuatro personas asesinadas y varias…",
-   "imagen": "https://caracol.com.co/resizer/v2/KDD7LW74PBERZIIN5RV63DVNQY.jpg?auth=be0c8c5a8ed2a9bdb4e64be5d1b0f2f48c03c6d19f9ae20422d9f2cb3c3ab752&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/11/29/combates-entre-ilegales-dejan-cuatro-muertos-y-cinco-casas-destruidas-entre-bolivar-y-antioquia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-11-29T20:19:05Z",
-   "id": "01243bcb90c2"
-  },
-  {
-   "titulo": "Barranquilla alista el alumbrado navideño del Gran Malecón y el Malecón de Rebolo, con ocho árboles luminosos de 14 metros de altura",
-   "resumen": "Montan ángeles, pesebres y figuras en los dos corredores del río. El árbol de la Ventana al Mundo, de 66 metros, ya abrió la temporada en el país.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c8411323f0.webp",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-alista-el-alumbrado-navideno-del-gran-malecon-y-el-malecon-de-rebolo-con-ocho-arboles-luminosos-de-14-metros-de-altura-3605367",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T20:11:57Z",
-   "id": "b46697ed7221"
-  },
-  {
-   "titulo": "Entre lágrimas y reclamos de justicia, Jericó despidió al empresario mexicano Juan Pablo Olivares, asesinado en Antioquia",
-   "resumen": "Habitantes del Suroeste antioqueño acompañaron las exequias del inversionista gastronómico y hotelero tras el ataque armado ocurrido en su finca.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/11/29/6b0c735fd3e99.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/entre-lagrimas-y-reclamos-de-justicia-jerico-despidio-al-empresario-mexicano-juan-pablo-olivares-asesinado-en-antioquia-3605360",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T18:52:21Z",
-   "id": "34e996531561"
-  },
-  {
-   "titulo": "Invico, el edificio que marcó la historia de Pereira y que tuvo que ser demolido tras el terremoto: ¿por qué no pudo salvarse?",
-   "resumen": "Durante el sismo, las columnas del piso 12 cedieron y los tres niveles superiores se desplomaron sobre los demás niveles.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c705e8d2f2.r_d.392-121-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/invico-el-edificio-que-marco-la-historia-de-pereira-y-que-tuvo-que-ser-demolido-tras-el-terremoto-por-que-no-pudo-salvarse-3605359",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T18:37:44Z",
-   "id": "a6e813c4b006"
-  },
-  {
-   "titulo": "Distribuidores de combustible en Nariño están en protesta: amenazan con un nuevo desabastecimiento de gasolina",
-   "resumen": "Estaciones de servicio dejarán de reponer inventarios por nuevo plan de abastecimiento y piden al Gobierno un periodo de transición hasta enero.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c653530605.r_d.1299-1071-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/distribuidores-de-combustible-en-narino-estan-en-protesta-amenazan-con-un-nuevo-desabastecimiento-de-gasolina-3605350",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-11-29T18:06:36Z",
-   "id": "d5151781bbea"
-  },
-  {
    "titulo": "Emergencia en Santana, Boyacá: durante paseo familiar un menor murió y continúa la búsqueda de su hermana en un río",
    "resumen": "",
    "imagen": "",
@@ -405,6 +449,17 @@
    "region": "Colombia",
    "fecha": "2026-11-29T14:52:08Z",
    "id": "d1ac319e4df5"
+  },
+  {
+   "titulo": "Un menor murió y una niña permanece desaparecida tras emergencia en el río Lenguaruco, en Santana",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVWhXQnJlT3lGbHFqaDdtM3RGV3BxSV9rSndOLS12LXFSLXRoRE9hQ1NCRUpVYjg4dXVNNl9fMGI2ekJyZjhzQTUtQnVJZTlTTXdvcGw0Ti1oQU0wRTFFNF9idWZncGc5WHctNEF1eEREbE1ULU1fbTljNDJCM1Z4ZWZiZ3kwSi1SaTNBOXp6c0NnWDgta3Y5b0JTWnZGdmlibWprUjhoYnhOS1VSdER4OHFDcUVFbVpaRlh3d21fZ2E0cEpRLWJHd1BuZFpuTVpM?oc=5",
+   "medio": "Boyacá 7 Días",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-11-29T14:33:14Z",
+   "id": "4649a194cdf0"
   },
   {
    "titulo": "Continúa la búsqueda de una menor desaparecida tras emergencia en Santana",
@@ -429,37 +484,15 @@
    "id": "096db892d3cc"
   },
   {
-   "titulo": "Nuevo subsidio para comprar vivienda nueva en Tunja: Estos son los requisitos",
+   "titulo": "Expulsan de Colombia a 14 extranjeros que sumaban 278 medidas correctivas en Santander",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX091SjVELUJ1bXJvb0xrcGhPNkRpZXBrQndwaWN1OTlnLWVzUlhrOS1pTVN5Q0RXeW1CMHJMN0hoVnQ3X2RhWWxRaVN2VHhVVVl6b3pmV05OZHkwUGtVa0pZV1RqSEhIQU9zcktZckstWWExeDBmbzBIN2l6TnFXUjVac3NBZ2tJVUhGRE51TEpPTFMzcTE3bWNZNnZ2NW9RWVp4MnBvX05WZnBMUDBabjBBdnloQQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-11-29T04:49:39Z",
-   "id": "112a18280342"
-  },
-  {
-   "titulo": "Player Page",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWXdIY05QUzBMQ19IM0puV3EtRVg4UHJGaGhMbTVVSTRZd0xobTZ2SzhXSElRM3VSME5wSVg0bGM3Z0Z3dk9NamdPTlloUklfcW1MMmJzaUI1QmdfcVhxaFJFY25EcEJpU09xdV9TV19DSlhmeXN6VGl6Q0RxekV6ZTlkeVlZM0cyeW5xWkZjdw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-11-29T02:13:28Z",
-   "id": "e66bf6683d4a"
-  },
-  {
-   "titulo": "Gobierno ADLE expulsa a 14 extranjeros por reiterados problemas de convivencia: el operativo se realizó en Santander",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVXZZSW50M2VtRFJwRDBPelpaSHhEVExGUjVJMjBrRzVRcHdtbzl4VVVoNGg1a1FyUEhIT3FiZXoydml6VHcxUVlZSFk1RENDRmREYTVrYkNBcTBBZzEwYTFQSHQydEVnN0d0cnUzY2NwVG92WFY4cmlEYkFPcXpUbVc3UWVOOENsaHFadXotNjNGRkh1T0RVT0RDNk9Wc3E5UXI0NkR5eHJDeC1yMGlrSzVyQVlpbDZMVjUtZk9rdGlSVTVSdVJieFlWVmxjaHRDeE5LcHhQTkxfRk9hR29XdXRwc3BjWU1iam1YbTc2bC1YN2s?oc=5",
-   "medio": "ELHERALDO.CO",
+   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdndhMzlyaGk3VTdLaXFqTEFqbzE5MUdqc3BjNGdTVm85ZDZQOVJwTzVfUEdtdUtQUUVHMTBUQ1dwZ0ZKbkJsUWJFcTFIUnVkZmd6cjhnVjlGTUFpd3l6eGd2czk5LWJGV1lJS1BWVllsZF9tWVYxM3hhbFpVVmxMMHBZNWhiZGRCYXBscmJQTVRMaWJheFVlZGV0SHVPc2NFendEeHFLSWtRdw?oc=5",
+   "medio": "LA RAZÓN.CO",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-11-28T17:12:01Z",
-   "id": "c2a2e4b8a950"
+   "fecha": "2026-11-28T14:21:47Z",
+   "id": "d16574001ee3"
   },
   {
    "titulo": "Gobierno expulsa a 14 extranjeros señalados de riñas, porte de armas y microtráfico en Santander",
@@ -482,17 +515,6 @@
    "region": "Santander",
    "fecha": "2026-11-28T13:50:21Z",
    "id": "e128e2ea6706"
-  },
-  {
-   "titulo": "Temperaturas de hasta 40 grados ponen en alerta a Santander: incendios forestales y escasez de agua",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONVBSS0JZQkx5c1Z0cy01VkJLQmUxTWZ0V2RoTFROZlM3RzY5eDJZUkx4YkR3Wms1UHlIUUwxOEs3WTNTUkdTYi1GQzRUSENzdF9Ga195YUlFZUo1MFdNRmZVOVoxclRsTUhSRF96OVVFQ1o2enR2VXZjN0VSM21TQ0Z5N2xKaXR4NXBNWXg0Y1VVM0RPYm15ZGViR0V2UkVSRmxlejl2NGxxWU9TVVJBMER3VDJkdnV2S1hwMjFiU0d3TUN3b1JFRWZsQXlkcHVUODV0TWZ3RDVDc2dySHFfQmVha9IB8AFBVV95cUxNdm5UbEJDQWIwNDVRWWxhdkJxSFpNc3NyeEZTNXlLOHhKNlY5eG1NTnQ1X0tEYXk2X3ZoQjZsc3Zlb1dVNnpKQjh3b2xlYlZ6TXFCTVRmOUozOFpHT1RfOXNtMk5wcjN5OG1teE43VThtemlPZGRkX2RPQ0ExdzZGOVZtUE0yS3BSZEYzRUQ1WWF1bzNKUGduRHB0TUlYX1NGbkNHNG9zZnhJU1lCQjA2Uk95MUdBcUh5ci1YNC1FTnBnV3hPcVhYMXJsUmtZbTRqRGc0bG9wdWJQa0NHX21pbnpKYU8wZjJqU2o4SDh5UkU?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-11-28T12:46:04Z",
-   "id": "85ee1e4c6d57"
   },
   {
    "titulo": "¡Atención conductores! Tres días de cierres viales en Santander por competencia ciclística: estos son los recorridos",
