@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T00:05:29Z",
+ "actualizado": "2026-12-06T07:33:23Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,48 +44,268 @@
  ],
  "noticias": [
   {
-   "titulo": "Autoridades frustran atentado terrorista en Ocaña",
-   "resumen": "Tropas del Batallón de Despliegue Rápido N.°7 de la Fuerza de Despliegue Rápido N.°3, con el apoyo del Batallón de Infantería Liviana N.°15 “General Francisco de Paula Santander” de la Brigada30, frustraron una acción…",
-   "imagen": "https://caracol.com.co/resizer/v2/D4DI5OQJDRGT7NN3LYKE6J52WE.png?auth=a3dd1b760d1d977bea152f401781393952b18b4e4432677f76a0605421375eba&smart=true&width=1350&height=900",
-   "enlace": "https://caracol.com.co/2026/12/05/autoridades-frustran-atentado-terrorista-en-ocana/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:53:01Z",
-   "id": "29628ee715b4"
-  },
-  {
-   "titulo": "“Sebastián Villa necesita una segunda oportunidad, pidió disculpas y cambió”: Hamilton Ricard",
-   "resumen": "Hamilton Ricard habló en El VBAR sobre la situación deportiva que atraviesa Sebastián Villa , figura del multicampeón Boca Juniors, y las posibilidades de que pueda volver a ser considerado en la Selección Colombia de…",
-   "imagen": "https://caracol.com.co/resizer/v2/LUFV4YZAXRG3RGBPMEWJWYDQWY.png?auth=fd53d0e074f6317e36c1e21fc26b1724081e937c58deaacd5bda4fc7999f7d0b&smart=true&width=768&height=576",
-   "enlace": "https://caracol.com.co/2026/12/05/sebastian-villa-necesita-una-segunda-oportunidad-pidio-disculpas-y-cambio-hamilton-ricard/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:49:39Z",
-   "id": "0d49eb0e6e09"
-  },
-  {
-   "titulo": "Fue capturado el sucesor de ‘Bendito Menor’ en La Guajira",
-   "resumen": "Un operativo en zona rural de La Guajira sacó de circulación al hombre que habría tomado el mando tras la caída de 'Bendito Menor'. (131 caracteres)",
-   "imagen": "https://www.vanguardia.com/resizer/v2/APABHPFQVRCCVEDPAI6KYFXCKA.png?auth=aa0653a46f1ed575b4115c77d2ae0d74db1512588ba654ae81f4bf284ad701f3&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/05/fue-capturado-el-sucesor-de-bendito-menor-en-la-guajira/",
+   "titulo": "Unidad Investigativa: Acusan a excandidato al Concejo de Barrancabermeja de extorsionar a empresario que no quiso aportar a su campaña",
+   "resumen": "El proceso contra el excandidato al Concejo de Barrancabermeja, Juan Carlos Quiroga, señalado de publicar mensajes en contra de un empresario, quien se negó a aportarle $60 millones a su campaña, pone sobre la mesa los…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/TGH3R65DKRDMTJXLDJVZQR4JYI.png?auth=bdeea6d2023f4dd97b48f3358070585b71e91710fe8af2a266e16e788338ba15&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/contenido-registrados/2026/12/06/acusan-a-excandidato-al-concejo-de-barrancabermeja-de-extorsionar-a-empresario-que-no-quiso-aportar-a-su-campana/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-05T23:46:59Z",
-   "id": "8a9e73f31746"
+   "fecha": "2026-12-06T07:00:00Z",
+   "id": "b330c87a113b"
   },
   {
-   "titulo": "Petro asegura que en 2034 podría volver a ser presidente: “si el pueblo quiere”",
-   "resumen": "A través de su cuenta de X, el expresidente Gustavo Petro, jefe político del Pacto Histórico, se refirió una vez más a los señalamientos en su contra por el presunto caso de los “sexocontratos”. Puntualmente, el exjefe…",
-   "imagen": "https://caracol.com.co/resizer/v2/IF5FTKYMCVEKVKLZUYQYRMSJS4.jpeg?auth=87bf856442c94bc7e8e6038c2ead4eddb852c157d1e2f343557ca4e50883b64a&smart=true&width=1600&height=1066",
-   "enlace": "https://caracol.com.co/2026/12/05/petro-asegura-que-en-2034-podria-volver-a-ser-presidente-si-el-pueblo-quiere/",
+   "titulo": "Dragoneante del Inpec fue atacado a disparos en Barranquilla: hallaron panfleto con amenazas contra funcionarios y sus familias",
+   "resumen": "Jesús Villate Muñoz, adscrito a la cárcel El Bosque, resultó herido por esquirlas de vidrio luego de que sicarios dispararan contra su vehículo.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/06/6b14f6dccf693.r_d.1160-104-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/dragoneante-del-inpec-fue-atacado-a-disparos-en-barranquilla-hallaron-panfleto-con-amenazas-contra-funcionarios-y-sus-familias-3607371",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-06T06:00:19Z",
+   "id": "6bed93fae7dd"
+  },
+  {
+   "titulo": "¿Alborada en Bucaramanga?",
+   "resumen": "“Uy… hace años se hace, la quema de este martes fue poquita, lo que pasa es que usted vive en una burbuja”, me respondió un buen amigo cuando le comenté sobre la impresión que me causó, en las primeras horas de la…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/7XOE5ZIKB5B67NETFXSGOVCDN4.jpg?auth=37e51fe0a70636d6b0855fd9f60e86026e41cdd929361918d49fd902eabdd7e1&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/alborada-en-bucaramanga/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "7f582ac6512b"
+  },
+  {
+   "titulo": "Hablan las palabras",
+   "resumen": "Primero: una confesión. Me gustan los diccionarios, y la idea de que las palabras tiene significados, orígenes, secretos… Por eso, cada año, cuando los principales diccionarios de mundo eligen la palabra del año, suelo…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/Q6OGGSBBBBC6VGPZLJY7WSTEZQ.jpg?auth=4797338749bb784b3578653aa41f94971980bebd7324feb11feabfc189f582de&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/hablan-las-palabras/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "558cb6d0bc1a"
+  },
+  {
+   "titulo": "Izquierda europea y la inmigración musulmana",
+   "resumen": "Para nadie es un secreto que la izquierda europea pasa por sus peores días y que los partidos nacionalistas y de extrema derecha son los que están ganando espacios electorales en todos los niveles. Esto se debe a muchas…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RJMIAIAC55COZB5VZ23T4VTTJU.jpeg?auth=7fe3bc9023a9343126392d2248649c85649c331e7cf37961ee6b772454398cb3&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/izquierda-europea-y-la-inmigracion-musulmana/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "5d70d9aab3e8"
+  },
+  {
+   "titulo": "¿Eliminar todas las malezas de los cultivos?",
+   "resumen": "El uso indiscriminado de herbicidas para eliminar las malezas puede tener consecuencias que van más allá de los cultivos. Estas plantas, conocidas también como arvenses, cumplen funciones en el suelo, sirven de refugio…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/MC4MA5REM5CMTLSCHHCFU5GBSQ.jpg?auth=00ffe455d429685891da36f32201e2ab6f22d7ff357c3a5445e1b29c827df6ca&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/economia/agro/2026/12/06/eliminar-todas-las-malezas-de-los-cultivos/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "b3e54cd1714c"
+  },
+  {
+   "titulo": "¿A quién traiciona un exmilitar que combate una guerra ajena?",
+   "resumen": "Las guerras en el exterior son una posibilidad laboral para los excombatientes colombianos. Cuando salen de las filas se les bajan los niveles de ingresos, se deteriora su salud mental, pero tienen opciones en otros…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OJ43RROGNNHD5KUBHUHKCC3WHA.jpg?auth=d15a72fc3f308ebb58c248828fe25f48e2edd20718488c362391a2146cc46a90&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/contenido-registrados/2026/12/06/a-quien-traiciona-un-exmilitar-que-combate-una-guerra-ajena/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "e9c15a2275c2"
+  },
+  {
+   "titulo": "¡Vanguardia se transforma! Así será la nueva manera de informarse en Santander",
+   "resumen": "Desde hoy, su transformación integra siete ecosistemas informativos que combinan periodismo de calidad, tecnología, radio digital, inteligencia artificial, videos y una renovada experiencia digital.",
+   "imagen": "",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/06/vanguardia-se-transforma-asi-sera-la-nueva-manera-de-informarse-en-santander/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "dcbcda291ad8"
+  },
+  {
+   "titulo": "¡Estudien, vagos!",
+   "resumen": "En las últimas semanas, el país ha conocido múltiples denuncias sobre títulos universitarios falsos y hojas de vida con información que no corresponde a la realidad, tanto en sectores vinculados al Pacto Histórico como…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/X3VUM57Z2VATRHCAEJO52HW33Y.jpg?auth=530ad8d7b92ed8a111fef65a30192dd62cd54aafbc3dbafbe82e9e38dcb41600&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/estudien-vagos/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "9ca4b2ba4b07"
+  },
+  {
+   "titulo": "Tres grandes retos",
+   "resumen": "El pasado jueves se llevó a cabo la Junta Directiva Ampliada de ProSantander. Aprovecho esta ocasión para felicitar a todas las personas que han hecho parte de esta organización durante estos 40 años de aportes al…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/2KWPUVPOWNFZ5AJOYWTUOJGFGQ.jpg?auth=88e6c8a0690e61663577a25b15ac78b8f69abdcb9762ddce34782bdf79a8d169&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/tres-grandes-retos/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "c7cb4e51f430"
+  },
+  {
+   "titulo": "Llegar a la novena decembrina",
+   "resumen": "Un sábado de diciembre, una familia de Piedecuesta compra regalos en Cabecera, saluda a la abuela en Floridablanca y termina la noche en la novena de unos amigos en Girón. En una tarde cruza cuatro municipios sin…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RDFS7ZRT3ZBETIN64QTSFOM6FQ.jpeg?auth=1d447165e6a6bdac5ad78d047d383f1ecb72f3aba808e905e34f25b066db6d52&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/llegar-a-la-novena-decembrina/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "f205db38cd8e"
+  },
+  {
+   "titulo": "Guayos y zapatillas con esparadrapo",
+   "resumen": "Mi amiga, vecina y gerente de la Quinta Centro Comercial, Isabel Cristina Forero, me citó con carácter urgente a su oficina cuando expiraba el mes de septiembre del año en curso. Me explicó que necesitaba nuestra ayuda…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/SZTFGRSGHNC6LIL5TTSQGEUUIA.jpg?auth=2517543f9ffd1912b3648a8d5a3d563829bf61d5d80585f51cfea8b8856a505e&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/guayos-y-zapatillas-con-esparadrapo/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "6840dee8c0f2"
+  },
+  {
+   "titulo": "Empresarios que construyen región",
+   "resumen": "",
+   "imagen": "https://www.vanguardia.com/resizer/v2/6C7QC4KSZZBCNELOBKO3RPCDWI.jpg?auth=b2d4d981546dbef2beab982ff3990351c6db4cf9a12e5ddd436db836902c3324&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/empresarios-que-construyen-region/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "97deb7f07562"
+  },
+  {
+   "titulo": "El país de los intocables",
+   "resumen": "En Colombia, los sacrificios siempre se les exigen a los mismos. La clase media, los trabajadores y los empresarios tienen que apretarse el cinturón para tapar los huecos fiscales que dejan los gobiernos, porque nadie…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/USHC7TS23NED7MTMJWHKFC532U.jpg?auth=b4ee955693e6f3edf4c5c97d737c28ddc209097136c7ee824aa049330c8927f0&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/06/el-pais-de-los-intocables/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T06:00:00Z",
+   "id": "0934b80fbbe2"
+  },
+  {
+   "titulo": "Humo y alerta en Bogotá por tres incendios simultáneos registrados en las últimas horas",
+   "resumen": "Una densa nube de humo y el olor a quemado marcaron la tarde de este sábado en distintos sectores de Bogotá y sus alrededores tras registrarse emergencias por fuego en tres puntos clave, con operativos de bomberos y…",
+   "imagen": "https://caracol.com.co/resizer/v2/IMZJVHPCYBDTLNOO5WUGOST4XE.jpeg?auth=99f66832e41a65213fdd3db8302617809c56832c38c6ebae897b3e432c7a831a&smart=true&width=1600&height=900",
+   "enlace": "https://caracol.com.co/2026/12/06/humo-y-alerta-en-bogota-por-tres-incendios-simultaneos-registrados-en-las-ultimas-horas/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-05T23:45:42Z",
-   "id": "f54be70d2108"
+   "fecha": "2026-12-06T03:55:47Z",
+   "id": "363ae60ed285"
+  },
+  {
+   "titulo": "Cortes de luz en Bogotá y Tocancipá este domingo 6 de diciembre del 2026: Barrios y horarios",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVm1odzVCeTkxaS1sUThKaUNVX0kxcWlYS1FoSzRPeWxDVThYSkpYSFRuNWFseWRoX3NkS0VBakdjZ2NGVm1jMGlPbldzb3VaZnZWSHM2ODNKcGFwUk05UE14d1RyeGxidWJiZFhkQUFsc1JFRlp1SW9mdllmMU5MbHlfVWQxcWVOTHJDeUxMTjNYU0xYRVJUS0REaUEtdlEtU3FtMGhNamNXbVVQZlpKaVlCOHlfS3BQODhQd2g5eEpIXzQ5M2x2Njdn?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-06T03:54:23Z",
+   "id": "4900c086ae95"
+  },
+  {
+   "titulo": "Lotería del Cauca: resultados del sorteo del sábado 5 de diciembre de 2026",
+   "resumen": "Acá le contamos el número ganador de la Lotería del Cauca y sus premios secos del sábado 5 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/W7ERH3ABJRHNRETJJ7MAVXMG2Y.png?auth=e7c7c1a4fcebb623891acecd583112499faa173d0cc78159cba48768f8db3ab2&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/05/loteria-del-cauca-resultados-del-sorteo-del-sabado-5-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-06T03:51:00Z",
+   "id": "90eae83e7549"
+  },
+  {
+   "titulo": "Adjudican nuevo puente entre Fundación y Aracataca: inversión supera los $43.000 millones",
+   "resumen": "La conexión vial entre Fundación y Aracataca tendrá una nueva infraestructura. La gobernadora del Magdalena, Margarita Guerra, anunció la adjudicación del contrato para construir un moderno puente sobre el río…",
+   "imagen": "https://caracol.com.co/resizer/v2/JKJ2U55XUBF5HNGP5DVNJUQCK4.jpeg?auth=898768a8bc8bbb41a88068eb79d0070311af2f45f750dda6a80f4de9dc712cd7&smart=true&width=1280&height=960",
+   "enlace": "https://caracol.com.co/2026/12/06/adjudican-nuevo-puente-entre-fundacion-y-aracataca-inversion-supera-los-43000-millones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-06T03:35:18Z",
+   "id": "63528d9ab57e"
+  },
+  {
+   "titulo": "Recorridos en bicicleta por La Candelaria: Rutas para descubrir la historia del centro de Bogotá",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTlNlM3REa0RfY2pTaVFyQm56Y09YaXZiWDVzNHhVLTY1RC1PR0RsNlBwSm40Vmk3M3ZNZ18zLUc4OUl3X1hkZktuVHlqekM4NmZwZHhqZS1mZnFQOWZGb3V1cm9IeGtpcTFmY19EejNQUkh5cG5JNGVCSUdOZHc4ZTlkM1pkS09udV9YZzRvZlQtcTZwRTd2WFhsYWJiWTJCaWJzeWRSc0F0cFlvUEQtWjFYclUtOGR5dnA5WnhfR0pJcmtsLXAxM1A5M2ttOEE?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-06T03:05:52Z",
+   "id": "6253fc2b689a"
+  },
+  {
+   "titulo": "Tabla de reclasificación: los cupos internacionales tras el triunfo de Bucaramanga y empate del Cali",
+   "resumen": "La quinta fecha de los cuadrangulares finales de la Liga Colombiana 2026-2 inició con la actividad del Grupo B, en donde Atlético Bucaramanga dio el golpe sobre la mesa al vencer por 1-0 a Millonarios en el Américo…",
+   "imagen": "https://caracol.com.co/resizer/v2/IFIGG6GC3ZC3XCO7L4QKFE5U3Y.jpeg?auth=fac7a39008c888ea679b90778ad4e3b8101e7263c37d22e8fe47da31ba5f35f3&smart=true&width=4160&height=2828",
+   "enlace": "https://caracol.com.co/2026/12/06/tabla-de-reclasificacion-asi-quedaron-los-cupos-internacionales-con-el-triunfo-del-bucaramanga/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-06T02:51:20Z",
+   "id": "bb80c4e633dd"
+  },
+  {
+   "titulo": "América empata y Bucaramanga gana: tabla de posiciones del Grupo B en cuadrangulares Liga Colombiana",
+   "resumen": "La quinta fecha de los cuadrangulares finales de la Liga Colombiana 2026-2 comenzó con el Grupo B, que tuvo en simultáneo: Deportivo Cali vs. América en el Estadio de Palmaseca y Atlético Bucaramanga vs. Millonarios en…",
+   "imagen": "https://caracol.com.co/resizer/v2/DTDULOLPANHRXJZWYUT66MNVSU.jpeg?auth=75b57b472595a746bd28a959d5add77a1f8eba41a679fdcebbf1c1a1571105b2&smart=true&width=864&height=648",
+   "enlace": "https://caracol.com.co/2026/12/06/bucaramanga-vence-a-millonarios-asi-queda-la-tabla-de-posiciones-del-grupo-b-cuadrangulares-de-liga/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-06T02:19:38Z",
+   "id": "d88081bf1e5c"
+  },
+  {
+   "titulo": "Grave emergencia en Pradera, Valle del Cauca, por fuertes lluvias: calles inundadas y varios negocios afectados",
+   "resumen": "El encendido del alumbrado navideño estaba previsto para las 7:30 p. m., pero tuvo que ser cancelado y reprogramado para el 6 de diciembre.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b14b8b4df8ac.r_d.267-423-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/grave-emergencia-en-pradera-valle-del-cauca-por-fuertes-lluvias-calles-inundadas-y-varios-negocios-afectados-3607339",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-06T01:33:55Z",
+   "id": "beaf657e2b61"
+  },
+  {
+   "titulo": "Resultados Lotería de Boyacá, Cauca y Baloto HOY sábado 05 de diciembre números ganadores y premios",
+   "resumen": "La Lotería de Boyacá, como lo indica su lema ‘un sábado de pobre lo sacará’, se juega todos los sábados a las 10:40 de la noche , y puede verla por medio del Canal Trece o en la transmisión en vivo en Facebook Live y…",
+   "imagen": "https://caracol.com.co/resizer/v2/TNQHC6R6LNH2JFKW6TKP6ZS4DM.png?auth=c25545c1edcf587d461653c88e17750ae8656bc5a77d4e56c03522c6667ba436&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/06/resultados-loteria-de-boyaca-cauca-y-baloto-hoy-sabado-05-de-diciembre-numeros-ganadores-y-premios/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-06T00:30:00Z",
+   "id": "f519d1cba8d8"
+  },
+  {
+   "titulo": "Resultados Lotería de Boyacá HOY 05 de diciembre 2026: consulte los premios",
+   "resumen": "¡Atento! La Lotería de Boyacá es una de las loterías más populares de Colombia, conocida por su tradición y por ofrecer grandes premios. Se juega todos los Sábados a las 10:40 p.m. La suerte juega un papel fundamental…",
+   "imagen": "https://caracol.com.co/resizer/v2/BG4H5D66BVHBZDGU7X6E45FZTQ.jpg?auth=fe57c12a98877fed2a86ef4bcfcf7ed57581b164ddac0ffb7bc53f7ee7daf05a&smart=true&width=2000&height=1400",
+   "enlace": "https://caracol.com.co/2026/12/06/resultados-loteria-de-boyaca-hoy-05-de-diciembre-2026-consulte-los-premios/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-06T00:30:00Z",
+   "id": "489c22eea586"
   },
   {
    "titulo": "Hostigamiento contra la Policía en Tolima deja tres oficiales heridos: señalan a las disidencias de las Farc",
@@ -99,116 +319,6 @@
    "id": "a38b4f8536f4"
   },
   {
-   "titulo": "Incautan celulares y estupefacientes en un operativo policial en la cárcel El Diamante en Girardot",
-   "resumen": "La acción oficial se desarrolló en las instalaciones de la cárcel de mediana seguridad El Diamante, situada en Girardot, Cundinamarca . Para llevar a cabo la inspección participaron equipos especializados del GAULA, el…",
-   "imagen": "https://caracol.com.co/resizer/v2/HPY37NTSGNGJFO34CTZPTZOZEY.jpeg?auth=ef0438a37bd8c09a3ef81c5e5b52a699ce05bc8b1a22e94b3d95e93fa1060fff&smart=true&width=1206&height=648",
-   "enlace": "https://caracol.com.co/2026/12/05/incautan-celulares-y-estupefacientes-en-un-operativo-policial-en-la-carcel-el-diamante-en-girardot/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:36:49Z",
-   "id": "d1c6a4a83f90"
-  },
-  {
-   "titulo": "Quemados con pólvora en Colombia: van 27 menores en los primeros días de diciembre",
-   "resumen": "Dos niñas heridas en Cúcuta reabrieron la alarma por una temporada que apenas arranca y que ya suma decenas de menores lesionados.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/2MPRHQA7F5EU7BQSRQ4L4ELE3U.jpeg?auth=3818a9d880ee5cd9d2bc432d7e50368906c2d4f8fe502cb0b68241c5ddbaf2d4&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/05/quemados-con-polvora-en-colombia-van-27-menores-en-los-primeros-dias-de-diciembre/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:34:20Z",
-   "id": "b1945136bd8e"
-  },
-  {
-   "titulo": "Ataque sicarial dejó dos personas muertas dentro de un vehículo en República de Chile",
-   "resumen": "El hecho violento ocurrió durante la tarde de este sábado 5 de diciembre en el barrio República de Chile , en Cartagena, donde dos personas perdieron la vida tras ser atacadas con arma de fuego mientras se encontraban…",
-   "imagen": "https://caracol.com.co/resizer/v2/5JEEN5ZFGFBYTL6SOBNQQ3H6IM.jpg?auth=c709ac00d6218d16d32f852757eed9b8d498bfcdfa801654ef42e16d5cc249bb&smart=true&width=1050&height=700",
-   "enlace": "https://caracol.com.co/2026/12/05/ataque-sicarial-dejo-dos-personas-muertas-dentro-de-un-vehiculo-en-republica-de-chile/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:29:23Z",
-   "id": "9345b889090f"
-  },
-  {
-   "titulo": "Conciertos gratis y alumbrado: así será la Navidad en Bucaramanga",
-   "resumen": "Conciertos gratis, la campaña Navidamor, el Festival 1622 y un alumbrado de $4.000 millones: así será la Navidad en Bucaramanga.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/VGZ2XOVAXJGIDDGM3AP4X5QEWM.jpeg?auth=c29bb881a21ffa29208fab39bc2fec39a1f17abdf64ed0dbfee97d4412256140&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/02/conciertos-gratis-y-alumbrado-asi-sera-la-navidad-en-bucaramanga/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:24:34Z",
-   "id": "d5afe20926d4"
-  },
-  {
-   "titulo": "Incautaron 885 kilos de cocaína en el puerto de Cartagena con destino a España",
-   "resumen": "Un cargamento de 885 kilogramos de clorhidrato de cocaína fue incautado en el puerto de Cartagena durante un operativo de la Dirección de Antinarcóticos de la Policía Nacional, como parte de una acción coordinada contra…",
-   "imagen": "https://caracol.com.co/resizer/v2/WR7777ORQFFDFBM6MCVGXZR5MU.jpeg?auth=837f95de02c21300a08273e83edce7444cabcd49ba2de9c2673f010a5942c06f&smart=true&width=1290&height=720",
-   "enlace": "https://caracol.com.co/2026/12/05/incautaron-885-kilos-de-cocaina-en-el-puerto-de-cartagena-con-destino-a-espana/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:23:19Z",
-   "id": "03421dd29b49"
-  },
-  {
-   "titulo": "Gonzalo Mancilla, el santandereano que representará a Colombia en el Mundial de Tostadores de Café",
-   "resumen": "Gonzalo Mancilla Díaz obtuvo el primer lugar en el Campeonato Colombiano de Tostadores de Café y representará a Colombia en Estados Unidos. Su trayectoria comenzó en una finca cafetera de la Mesa de los Santos.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/HLJBAESG45B7NA7AKF5U5WNH64.jpg?auth=593813a6e7f6e5b8c9972314ba9150ec6ec354f5a1ffe97636aaf4d3cabdf871&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/04/la-historia-del-primer-santandereano-que-representara-a-colombia-en-el-mundial-de-tostadores-de-cafe/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:22:04Z",
-   "id": "110d0c168ae4"
-  },
-  {
-   "titulo": "Minería en Santurbán: Operación Éxodo descubrió red eléctrica clandestina y 18 transformadores ilegales",
-   "resumen": "En las ‘entrañas’ de Santurbán, Santander, las autoridades hallaron toda una red clandestina, en socavones y cavernas, por medio de la cual se generaba la electricidad equivalente al consumo diario de 1.000 viviendas.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/T4OL4S5CBVG2VFTBCNAMKQ4RGQ.jpeg?auth=bb72623b0a411ba9370577385c7bda90c45094b0e5a9f7fa545415dedad2f59e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/region/2026/12/04/mineria-en-santurban-operacion-exodo-descubrio-red-electrica-clandestina-y-18-transformadores-ilegales/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:21:48Z",
-   "id": "eab7ba882ccf"
-  },
-  {
-   "titulo": "Vacaciones en diciembre: ¿puede la empresa negarlas? Esto establece la ley laboral en Colombia",
-   "resumen": "En Colombia, la ley laboral reconoce el derecho al descanso remunerado y establece que el empleador tiene facultades para determinar la fecha de las mismas, teniendo en cuenta las necesidades del servicio. Lea también…",
-   "imagen": "https://caracol.com.co/resizer/v2/IRRCI5CLZBFPTPETBICFY743EA.jpg?auth=f491188c3dd0cea899ca501d6f8b456af3e63c178e08059bbd30d9c7ec609284&smart=true&width=6456&height=4304",
-   "enlace": "https://caracol.com.co/2026/12/05/vacaciones-en-diciembre-puede-la-empresa-negarlas-esto-establece-la-ley-laboral-en-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:16:39Z",
-   "id": "d095fba478fe"
-  },
-  {
-   "titulo": "Estos son los estrenos de series más esperados de diciembre de 2026",
-   "resumen": "Harry Potter llega a HBO Max y Emily in Paris prepara su despedida. Conozca las series y documentales que se estrenan en diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/EV6NVXYAPZAYPF5VN6BCIKP7WQ.jpg?auth=38ce7a5ca7d53d3ba9d39a16acc29326a51e57f87192ec020102671ed919ef52&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/tendencias/2026/12/05/estos-son-los-estrenos-de-series-mas-esperados-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:15:17Z",
-   "id": "da46aa094bd8"
-  },
-  {
-   "titulo": "¿Cuáles países tienen los sueldos más bajos de Latinoamérica en 2026?: ¿está Colombia?",
-   "resumen": "En el contexto sudamericano, la relación entre el ingreso mínimo y lo que de verdad se necesita para mantener un equilibrio en la supervivencia de cada núcleo familiar o persona es un problema en el que llegan a influir…",
-   "imagen": "https://caracol.com.co/resizer/v2/Z46RSDCJLZFTDJVE2BXDS7IJFI.jpg?auth=893759d7fc7b7208a2d2bfee85505dcc3a8978f0b7b4bf2b2e9760c3e3c621cc&smart=true&width=9432&height=5300",
-   "enlace": "https://caracol.com.co/2026/12/05/cuales-paises-tienen-los-sueldos-mas-bajos-de-latinoamerica-en-2026-esta-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-05T23:14:56Z",
-   "id": "0e9e094f8333"
-  },
-  {
    "titulo": "Cortes de agua en Medellín este domingo 6 de diciembre del 2026: Barrios afectados y horarios",
    "resumen": "",
    "imagen": "",
@@ -220,81 +330,37 @@
    "id": "2aba88bbaf2b"
   },
   {
-   "titulo": "Tras protestas, trasladan a rectora de la Escuela Normal Superior de Bucaramanga",
-   "resumen": "A través de un acto administrativo, la Alcaldía de Bucaramanga oficializó la salida de la rectora de la Escuela Normal Superior, en medio de quejas, protestas y hasta actuaciones por parte de entes de control como la…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/NZVTWFLJOVDDRCQESXILW4V6LE.jpg?auth=25df4324f0b6344076b7cdd32b3cc4e380558dfdaa1ff1308924f02300577906&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/05/tras-quejas-y-protestas-alcaldia-de-bucaramanga-ordena-el-traslado-de-la-rectora-de-la-escuela-normal-superior/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:05:22Z",
-   "id": "c11f6f8d8070"
-  },
-  {
-   "titulo": "Atlético Bucaramanga vs. Millonarios hoy – Liga BetPlay II de 2026 Cuadrangulares Fecha 5",
-   "resumen": "El estadio Américo Montanini será escenario de un partido clave por la fecha 5 del Grupo B de los cuadrangulares semifinales.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/U7F74G2ODRHZ3NP5HJQSLDF7JU.png?auth=3ffded4fb193a59f0494f6977b9e0f71fe770e7b6431feb0beb0bf16ef6fa57d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/deportes/futbol/2026/12/05/atletico-bucaramanga-vs-millonarios-hoy-liga-betplay-ii-de-2026-cuadrangulares-fecha-5/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T23:05:06Z",
-   "id": "ab9ffd7ead69"
-  },
-  {
-   "titulo": "Un conductor y su hijo de siete años, entre los muertos por la caída de un bus a un abismo",
-   "resumen": "El bus de Transipiales cayó en El Trampolín de la Muerte, en Putumayo. Esto se sabe de las víctimas y de los heridos del accidente.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/EQAX3KTI25DFBKUDTXQRHHZRYY.png?auth=672ea74f369df2c02183d66e48b2e63df020259a4d7fbea9dd864f6fc74bbb2c&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/05/un-conductor-y-su-hijo-de-siete-anos-entre-los-muertos-por-la-caida-de-un-bus-a-un-abismo/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T22:57:37Z",
-   "id": "c472a1158c00"
-  },
-  {
-   "titulo": "Paisita 2: resultado del sorteo del sábado 5 de diciembre de 2026",
-   "resumen": "¿Ganó el Paisita 2? Consulte el número ganador de hoy sábado 5 de diciembre de 2026 y revise si la suerte lo acompañó en el segundo sorteo de la jornada.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/OGUPVNJRWNBZZABR27ZUUZ5GUI.png?auth=8c01c99c6efb8459079c361a9c0e4c6d0fa9c09e9978e379f2e9a965a747f81b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/05/paisita-2-resultado-del-sorteo-del-sabado-5-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T22:51:00Z",
-   "id": "d1cfb4ffbc9c"
-  },
-  {
-   "titulo": "Nidal Hasan: Estados Unidos ejecuta a militar por fusilamiento por primera vez en 81 años",
-   "resumen": "Estados Unidos ejecutó por fusilamiento a un militar condenado por el ataque de Fort Hood. Es la primera ejecución de este tipo desde 1945.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/TL5UFZD2YBBN3DJZUMFQTT2HHM.png?auth=063457cdb9b07ff1dab32abb12fc9141b3feb5aef862fc5a8963685f810220db&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/12/05/nidal-hasan-estados-unidos-ejecuta-a-militar-por-fusilamiento-por-primera-vez-en-81-anos/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T22:32:26Z",
-   "id": "e228d9318bfb"
-  },
-  {
-   "titulo": "Matrícula FIRME reemplazará a Matrícula Cero: qué cambia para los estudiantes de universidades públicas",
-   "resumen": "El Gobierno anunció un nuevo esquema de gratuidad para universidades públicas con criterios de mérito y permanencia. Esto se sabe y esto falta.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JOV6BQUELNGOBNXK2IYYOXDITM.jpeg?auth=b1b6eeb6900eccd0bd10fe8a283f03b09b539950759325e16df03d87dfb76f0b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/05/matricula-firme-reemplazara-a-matricula-cero-que-cambia-para-los-estudiantes-de-universidades-publicas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T22:10:34Z",
-   "id": "93e201527080"
-  },
-  {
-   "titulo": "Con una pistola y nueve cartuchos sorprendieron a un sujeto en la vía Puente Nacional-San Gil",
+   "titulo": "RCN Radio",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1hxenFpYU1OaDZ5cmVJNUFzZWQ4MXBhZk5UbUdMVTJlM25pcE9lLU8wZ3BlRnhqUXBZaDEzOGg4Tml2VWdwTWVfSTUwSkxibnFlTDIxeHdoUWRvLTdRUE1xT253OHdNdzA0NjJJakVBSEdVd3FTRUp4NFNLOWNyNUxUYlRnODEyaEViZ3JxY05SQnBwa3FRRlpKTk93b3lIQk4yQlNpREZtR012Nm5FS1liT0VOTHhRcFBkSkhMdkdGRkpKNmpaYWpLSnQ?oc=5",
-   "medio": "Ke se dice",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-05T21:55:05Z",
-   "id": "25f0e119a4ab"
+   "enlace": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9GRVFnMFptSEozaEFETjdZQzB5bTlsUkh4N2RJN1hwMl9NZjIyYnJjYVlURFJTdkZFcUFBMDFmd001Mnc?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-05T23:04:48Z",
+   "id": "480277a57d6e"
+  },
+  {
+   "titulo": "Dos policías heridos en ataque de las disidencias de las Farc en el municipio de Planadas, Tolima",
+   "resumen": "La gobernadora del Tolima, Adriana Matiz, condenó el ataque perpetrado por parte de las disidencias de las Farc contra miembros de la Policía en la tarde del sábado 5 de diciembre en la vereda El Condor, municipio de…",
+   "imagen": "https://caracol.com.co/resizer/v2/3C4YF7NCNRHDZBVBGX7CYEQBHE.jpg?auth=f08923da568c44bd282984bddc2f677b29f76bbc023d191c04d9d01ef8a6149b&smart=true&width=1800&height=1350",
+   "enlace": "https://caracol.com.co/2026/12/05/tres-policias-heridos-en-ataque-de-las-disidencias-de-las-farc-en-el-municipio-de-planadas-tolima/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-05T22:53:23Z",
+   "id": "4e97dbf52b17"
+  },
+  {
+   "titulo": "Deportivo Cali y América se reparten los puntos en Palmaseca: resumen del partido",
+   "resumen": "Deportivo Cali y América de Cali protagonizaron un vibrante clásico vallecaucano en el estadio Palmaseca en la fecha cinco de los cuadrangulares semifinales del grupo B de la liga colombiana 2026-ll. El compromiso…",
+   "imagen": "https://caracol.com.co/resizer/v2/WQMXZYXLB5FDFJBGWJXWC5OTGI.jpeg?auth=df44573b0e823afe5c1cca0688d51869e782b726628e5d6bffd09c0d9b11c485&smart=true&width=864&height=648",
+   "enlace": "https://caracol.com.co/2026/12/05/cali-vs-america-clasico-en-vivo-por-cuadrangulares-de-liga-2026-2-transmision-y-minuto-a-minuto/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-05T21:47:42Z",
+   "id": "7ff985b5bb86"
   },
   {
    "titulo": "Puente elevado de Barrancabermeja sigue sin estudio de capacidad de carga",
@@ -308,37 +374,15 @@
    "id": "735cdd94ed1a"
   },
   {
-   "titulo": "Luces de navidad, luces para el turismo: San Gil y Barichara encendieron la iluminación navideña",
-   "resumen": "San Gil y Barichara encendieron sus alumbrados navideños para atraer visitantes y fortalecer el turismo en Santander durante diciembre.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/RMTT4C3BNBEZNGKBINI2DFCVLA.jpg?auth=7275b795452e5a0cb5981b5b8b1293f55fe680a14d770a02d3bdc78406504912&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/guanenta/2026/12/05/luces-de-navidad-luces-para-el-turismo-san-gil-y-barichara-encendieron-la-iluminacion-navidena/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T21:45:39Z",
-   "id": "b0160e647029"
-  },
-  {
-   "titulo": "Procuraduría pide a tribunal seguir adelante con el proyecto del Anillo Vial Externo Metropolitano",
-   "resumen": "Actualmente está en curso una demanda de nulidad que podría afectar el financiamiento de este importante proyecto de infraestructura vial en el área metropolitana de Bucaramanga. La Procuraduría pide que dicha demanda…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/AFEVXW4RBVAEXICITURH6MZZUM.jpg?auth=fcd105d21463cf914146a05d8c62401554ab70dc83f7f2b815ad93023795712d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/05/en-santander-procuraduria-pide-a-tribunal-seguir-adelante-con-el-proyecto-del-anillo-vial-externo-metropolitano/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-05T21:21:46Z",
-   "id": "df723ca0b765"
-  },
-  {
-   "titulo": "Temblor en Chaparral, Tolima: SGC analiza posible enjambre sísmico tras más de 70 reportes",
+   "titulo": "Player Page",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDctTmh0R1llX0NIcFVwaEwzSG4wYXF0UUVUdHJ2ay1meXBrUkNYZ3hqNjBLWm9UMmdBSlByMGdDZ25ucWxpWWNId0RxUnZEcEk3ODZrZWhuakJaQ3JpTkxSRTE1MWNHTnEzVDBOQUpsdkh1RElGVFF1dVRuakZza1BRdk5rVmh5VW9oMW1hMHpwdU5ZRk4xSUV6QnBrUHIzSkpXU0ZhUU04ZXRuTU5OX0ZCeFNkX0ZNTEVhbnktbkdCUm1XcXc?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUhRYlRraU9XdmVQY0VvOGtBeWRzeFI2Ml95NGdtcjFNNXgzWFQ5U1VTQ284Z2FqNkZBYzJQX3VzYmlPbWRkeFVEbFE2d3FneWtuaDRmSTRWWVZ1S3hzNE1ETlpmUFl0RTlMUTRvYnVMb3RWeWE3YWM1UEc2RG1VVmYzUWVBNXNqbkVnQ2t2ak9Odw?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-05T21:01:11Z",
-   "id": "e55cba9b4f60"
+   "fecha": "2026-12-05T21:25:21Z",
+   "id": "e66bf6683d4a"
   },
   {
    "titulo": "Plan Navidad movilizará a más de mil policías en Bucaramanga y su área metropolitana y reforzará controles contra la pólvora",
@@ -407,26 +451,15 @@
    "id": "e854585e9b1b"
   },
   {
-   "titulo": "Condenan a tres expolicías por concusión en la URI de Valledupar y les imponen penas de hasta nueve años: exigían y recibían dinero de los detenidos",
-   "resumen": "Los condenados siguen en libertad por vencimiento de términos mientras se resuelve la apelación contra el fallo.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/05/6b14493dceb0a.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/condenan-a-tres-expolicias-por-concusion-en-la-uri-de-valledupar-y-les-imponen-penas-de-hasta-nueve-anos-exigian-y-recibian-dinero-de-los-detenidos-3607279",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-05T17:25:00Z",
-   "id": "afe8076538d2"
-  },
-  {
-   "titulo": "Ataque con dron contra subestación de Policía en Pueblo Rico, Risaralda, deja cinco uniformados heridos",
-   "resumen": "Las autoridades atribuyen preliminarmente la acción al frente Manuel Hernández 'El Boche' del Eln.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/05/6b1443a1cc6cf.r_d.259-301-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-dron-contra-subestacion-de-policia-en-pueblo-rico-risaralda-deja-cinco-uniformados-heridos-3607268",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-05T17:02:55Z",
-   "id": "ab0d181e7949"
+   "titulo": "¿Cómo están los dos menores de edad arrollados por moto en la Avenida Santander de Manizales?",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVTdOaUFkaElwbm1jOVdsajQ0YWhhNkYzXzNTMkJjbGw2S3VacU0zT1FMSlFreUtFRWZlMjNwUVMyMndMUmttVTdyS2VxMHltZ29WY0c0VlNfUFhzc2J1U0RqeEk3LW9uZ3pEXzhxVWRZdUE5SW4wbUd3c1p4clY0akFtdUtqUXRmSjE3OWR1QVR4Y1ktdmlJeWswV1lUX1M5cTE3dFIxN1RyaW1FWEk1c2RVWXFxOWE4T3JNcnVPUndMZw?oc=5",
+   "medio": "La Patria",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-05T17:02:00Z",
+   "id": "eded37f535db"
   },
   {
    "titulo": "Recomendaciones para proteger el medidor de agua y evitar daños según El Acueducto de Bogotá",
@@ -440,48 +473,26 @@
    "id": "004271fd37b5"
   },
   {
-   "titulo": "Player Page",
+   "titulo": "Noticias DEPORTES RCN 6 de diciembre de 2026",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN2hjX3ZDZGtUOThJOThrWE5BVEdzNS1feXdjdTgxQ2NycWhGMlc4N0dybFFiMFEySkxXQV9VX0hqWDF3ZzhRTzh3WExIcWlBTUxRZUt2TVh0ek1STWR6SmowRDF3aEJocTIzTS1GNXhIeDRTa0UyX3VfN05PLVJJajJTS2pyMnkwWjdYZklMSDd2WmF6TTk4X3hmQWpnYzAtY0tINkVxWEZQTmxtWjVhT0xZNm8?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDc4RDRheDA4M0pNa0o1S0lYQWYwam5OY0RodTEtcW5sdWlYWlpOeGZfdVVLZWM5b1M1MElGOGdWM2N4YkZka3BkV0otcWIyUmg0ZmxlSHFrMUZMblB5Q1hGOWYySjBvTm9qc18zN1lXT3lRY1d5alBicWV3bmlHX0NGU05iTVVpUlExTmtiOE93MzBTdUFfa21RNldLTnMyaDRnNS1NLWFTUGhINmZB?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-05T05:57:45Z",
-   "id": "e66bf6683d4a"
+   "fecha": "2026-12-05T09:00:51Z",
+   "id": "9b7cfc000d90"
   },
   {
-   "titulo": "RCN Radio",
+   "titulo": "Noticias DEPORTES RCN 4 de diciembre de 2026",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHR3QVJJSkZiRVdSbkdGeDlPZm1XeTVPUXVDN3V0Q3dQMzZ6ZmJEWEd3Z2cyR01MSklyLXFJTWlHclFreTFTRk9hZFhUUnVMc2dNYlVzaDY2TnNSNnFDNHU0UHFzZXB5MmhHX3ZDcWRMQWpBZjNJQmc5b3pqc0U0ak9GUEFKaEZBZlg1NDdWMURneFhmRHlYN2pkQlgydm5ZZnBzd2FSVkJUVGFWdlF2bA?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWEIxeC1kZHJoa05jTkF2MkNpYWhuNUZiMzBYS2F1RHNlelM5T3BCSVBJNlloR2I2T05IVE5NbXpWNkozc1Q3eS1sc0hyYjBwelNaczhKSklPTWNZVHBFSVQ1ZXhTS1RNTzBWUHZCcHRQcy1MWXlsaUdpUTVweHpra2FKXzM4Tk02?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-05T05:54:43Z",
-   "id": "480277a57d6e"
-  },
-  {
-   "titulo": "Billie Eilish, Selena Gomez y God of War: novedades de cine y televisión",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTVjREQyTnJ1WXB4NlB1dUMwSDRlNDdMX3hjbFk2TG53Yi04d1UyVUI2WmZoUC1HYS1QNThWc1hMMVRyTHJHUFpEc0VQQ3REOG1ZTU4weDVmZGR6UjBoOUdFYk5QOXBuclgzT0pONktnZXNuU29fU05iU0hJUm1sTWFOdnNBejZVWF9paGNyY3ptMW5RN1RRaUN2b2gtSF9yVTRUVEZoZ2NzUmk1aHZDU1hJMEV3VVU5VDdHMkhB?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-05T05:47:55Z",
-   "id": "248ad48574dc"
-  },
-  {
-   "titulo": "Selling Sunset, La hora del diablo y el posible regreso de la Bruja Escarlata",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDFWbXdOaFpZYXZRcXA0T0tNbGQ5ZkVjazUyWnRWV2h4cUZnNzlFLWNld001SHp4c0lXQ0IwWTVKVUdOVDZnWmV6ekZPZlVkMm9uNjNjOXJTUFNXaFVDb2xfS3NRRWtHZExqcXJUb29nbWpnYVp0U0hSbjdTNF8wbGZxb1JURnNyRnNHdHRVYjdmaXFDaDRkMFpIUDlmU2s5OTZuR3p5c2FaMVRJeUZQM05ySWctVjRzd1llTk5mb25tOHdQZFE?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-05T05:32:03Z",
-   "id": "7816b6c5ec33"
+   "fecha": "2026-12-05T08:00:01Z",
+   "id": "b14ff30f876a"
   },
   {
    "titulo": "Dura controversia jurídica por fallo que salvó la elección de Elkin Reyes como alcalde de Oiba",
@@ -495,15 +506,15 @@
    "id": "85432d902016"
   },
   {
-   "titulo": "Investigación por residuos en relleno El Cucharo",
+   "titulo": "¿Al estilo de Trump? De la Espriella ha presentado a 213 extranjeros expulsados en dos semanas | El Colombiano",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2pSdlc0cHJpOXV4bVhaRjFfTUFHUmI4X0FqS1FaVXQ2UzM2bndmQUk2VFQ5OVh4Z0xoMjYxV0VPMDdpZTVSXzZ0UUFoZkJlQWxYb09wN254OC1wWHZLVG1uNW1jcFdMWTQwWnp1YnlHZm05UzVkc09NTjBaUDNLTnRoaDh3dXlS?oc=5",
-   "medio": "HSB Noticias",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYnNBUDBfci1NV3B2YTQyQm5JTU1OcjMtZjA2SWZ4YTZSWUNQTmNTU21oalAxNExLYkJtWEF5eEVZWXFXNWNNVU9BSzUxYkwyc0FQbW8xLXpwT2x4WUwtelpXSVN4Ylk1Qi1ERTZieEhPSzZubEp5MUhJTWdlaGRDcGl1dVF1YnZKUFY1b3FULTQ3dmtDOWFDUlZmQkFQME9aRnR3b1ZpQ1I0RWZWR3U2bW1GT2dPSU9kTndoMHdrcXl1ajB2X2lTeC130gHPAUFVX3lxTE9xREl0MEdiWXFULVNGZUU3S2NldDIxTEVOQmZjcWp4cjYxSFQ0VFZHazlsSzNHNTJmemQtLUZlVlpvY1dlalN4YnNpY3FsV0gyTUVINjVxTldxakQzWXdRQVF2bHo4ZUVUbnhRdjVzdTlra2RNX3RiTmI2RkFVQTRiMVJDN0ZVbkZrMnB1MERfeDVJQVlWaWNhSmhTN1E1bUk4eTVoRTdBN2VVYUtVY0FNTmZuZkQwLTA0eFhweExCOG1CTjhRQ1lJM0FKaWFkSQ?oc=5",
+   "medio": "El Colombiano",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-03T18:25:17Z",
-   "id": "3fcedd570218"
+   "fecha": "2026-12-04T16:16:48Z",
+   "id": "08d1caeb6da1"
   },
   {
    "titulo": "Navidad en Santander: ocho municipios cambiarán los alumbrados por videomapping",
