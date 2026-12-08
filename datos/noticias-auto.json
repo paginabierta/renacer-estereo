@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:43:02Z",
+ "actualizado": "2026-12-08T20:27:25Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -36,111 +36,254 @@
   {
    "id": "rcn",
    "nombre": "RCN Radio",
-   "ok": false,
-   "cantidad": 8,
-   "enlace": "",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "cantidad": 4,
+   "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "El Parque del Agua se llena de magia: disfrute el recorrido nocturno por el Bosque de las Medusas",
-   "resumen": "La propuesta, organizada por Vanguardia, convierte al emblemático Parque del Agua en un recorrido nocturno de luces, criaturas fantásticas y escenarios pensados para disfrutar en familia.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/3C656ALNLVER7DRDGYXBUYAOSE.jpg?auth=81e2966a1de75b88f785f6d35df317a13487cb196abcd0eb0c7fb4699b1b8fcf&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/08/el-parque-del-agua-se-llena-de-magia-disfrute-el-recorrido-nocturno-por-el-bosque-de-las-medusas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T05:01:00Z",
-   "id": "4365e5b75a25"
-  },
-  {
-   "titulo": "MiLoto: qué números cayeron en el sorteo del lunes 7 de diciembre de 2026",
-   "resumen": "Consulte los resultados del sorteo de MiLoto del lunes 7 de diciembre de 2026. Revise los números ganadores y entérese si cayó el gran acumulado millonario.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/GWUTF64FWNDRJCI6HNC3PFBP6Y.png?auth=7e3da355bba1b7acfec5b3cfa9888f23831ce606e5a5c926bad573b50138696f&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/miloto-que-numeros-cayeron-en-el-sorteo-del-lunes-7-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T04:12:07Z",
-   "id": "5c0843993ffb"
-  },
-  {
-   "titulo": "Resultado de Baloto y Revancha: qué cayó hoy lunes 7 de de diciembre de 2026",
-   "resumen": "¿Busca los resultados del Baloto? Consulte los números ganadores del sorteo más reciente y conozca el multimillonario acumulado para este lunes 7 de de diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/DACO4AZK3RCA7ADKN72E23VGO4.png?auth=93e4abd12ba9389346cea3472a11487ef85d747e905755b7feb710bc8d8ff163&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/resultado-de-baloto-y-revancha-que-cayo-hoy-lunes-7-de-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T04:07:47Z",
-   "id": "c12799f55fea"
-  },
-  {
-   "titulo": "Super Astro Luna: resultado del sorteo del lunes 7 de diciembre de 2026",
-   "resumen": "¿Se volvió millonario hoy? Consulte el resultado del Super Astro Luna de este lunes 7 de diciembre de 2026 y revise si su número y signo fueron los ganadores.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/IX6IIGQQTNGNPGK53QYOB2F56I.jpg?auth=031e927d94ddbc72144edd355d2d4cd25690b394b034b579da6739ba271a45d8&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/super-astro-luna-resultado-del-sorteo-del-lunes-7-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T03:41:00Z",
-   "id": "73666111cca9"
-  },
-  {
-   "titulo": "Sinuano Noche: resultado del sorteo del lunes 7 de diciembre de 2026",
-   "resumen": "¿La suerte lo acompañó esta noche? Conozca el número ganador del Sinuano Noche de hoy lunes 7 de diciembre de 2026 y revise si su tiquete es el premiado.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JWMHYBJILNFLJKLIU6RODGTNR4.png?auth=576436054ffb2ae59833fe88a519349772124fbc089b05a6edc6aa770df6ee0d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/sinuano-noche-resultado-del-sorteo-del-lunes-7-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T03:21:00Z",
-   "id": "e58266ea338a"
-  },
-  {
-   "titulo": "Lotería del Huila: todos los resultados del sorteo del lunes 7 de diciembre de 2026",
-   "resumen": "¿Ganó el martes de su fortuna? Consulte el resultado de la Lotería del Huila de hoy lunes 7 de diciembre de 2026 y descubra si es el nuevo millonario.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/3SP2QU2HE5HXHMUVX3LB4G7IMY.png?auth=914b476c2f8959beaebee0ac4bf42b4f0ecf3c1878c090635b41cb6cc0171cac&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/loteria-del-huila-todos-los-resultados-del-sorteo-del-lunes-7-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T03:21:00Z",
-   "id": "484f69e12eec"
-  },
-  {
-   "titulo": "Lotería del Tolima: resultado del sorteo del lunes 7 de diciembre de 2026",
-   "resumen": "Consulte el resultado del último sorteo de la Lotería del Tolima del lunes 7 de diciembre de 2026. Conozca el número ganador del premio mayor y los secos.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/OOYRGHEF6NGOZDFATPAI25K6KQ.png?auth=c67cf3aa5e2045f17f130242559b6d6ea3283bba223c0592de4c738b6c661d13&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/07/loteria-del-tolima-resultado-del-sorteo-del-lunes-7-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-08T03:21:00Z",
-   "id": "6ef72dfd88b5"
-  },
-  {
-   "titulo": "Policía intensificó controles al licor adulterado y de contrabando en Bolívar",
-   "resumen": "Con la llegada de las festividades de diciembre, la Policía Nacional en Bolívar reforzó los controles en bares, discotecas, estancos y establecimientos comerciales para evitar la venta de bebidas alcohólicas adulteradas…",
-   "imagen": "https://caracol.com.co/resizer/v2/PQYK3OZRSVGX7EA4M5FJWVKESU.jpeg?auth=060c3ea6eaf5227f3242ebfd7f4f6918f84898e7cfced5d121105970bf883575&smart=true&width=1280&height=720",
-   "enlace": "https://caracol.com.co/2026/12/08/policia-intensifico-controles-al-licor-adulterado-y-de-contrabando-en-bolivar/",
+   "titulo": "Ataque armado en Nuevo Paraíso acabó con la vida de Yerson Ortiz",
+   "resumen": "La madrugada del martes 8 de diciembre terminó con un hecho de sangre en el barrio Nuevo Paraíso, en Cartagena. Allí fue asesinado con arma de fuego Yerson Ortiz Flórez, conocido entre sus allegados como ‘El Purry’…",
+   "imagen": "https://caracol.com.co/resizer/v2/FMM42YMX2VCRPBBYBBZIXMZTUY.jpg?auth=3e5eee5366e617a122a5d3c4d62d42522834c884e8aa8a20a0b38570ed46096d&smart=true&width=1200&height=540",
+   "enlace": "https://caracol.com.co/2026/12/08/ataque-armado-en-nuevo-paraiso-acabo-con-la-vida-de-yerson-ortiz/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-08T03:11:32Z",
-   "id": "5c646bbe57c2"
+   "fecha": "2026-12-08T20:25:36Z",
+   "id": "fe5875004fc8"
   },
   {
-   "titulo": "Los capturan, los desarticulan y vuelven a aparecer: la historia de los grupos criminales que nunca terminan de erradicarse en el Atlántico",
-   "resumen": "Capturas, extradiciones y allanamientos han sucedido durante años en el Atlántico, sin que eso suponga una reducción significativa del crimen.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2023/04/19/6440233065f63.r_d.689-350-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/los-capturan-los-desarticulan-y-vuelven-a-aparecer-la-historia-de-los-grupos-criminales-que-nunca-terminan-de-erradicarse-en-el-atlantico-3607782",
+   "titulo": "El académico antioqueño que tiene voto en Hollywood: así es el trabajo de Jerónimo Rivera, jurado elegido para los premios Globos de Oro",
+   "resumen": "El comunicador social, docente e investigador Jerónimo Rivera Betancur integra por tercer año consecutivo el panel de cerca de 300 votantes.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/08/6b186450d963c.png",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/el-academico-antioqueno-que-tiene-voto-en-hollywood-asi-es-el-trabajo-de-jeronimo-rivera-jurado-elegido-para-los-premios-globos-de-oro-3607896",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-08T03:01:00Z",
-   "id": "15a782fb1f9b"
+   "fecha": "2026-12-08T20:24:01Z",
+   "id": "6338b7ffb56a"
+  },
+  {
+   "titulo": "Policía incautó más de 17.000 gramos de pólvora durante la noche de Velitas en Santa Marta",
+   "resumen": "Más de 17.000 gramos de pólvora fueron incautados por la Policía Metropolitana de Santa Marta durante los controles adelantados en la noche de Velitas, como parte de las acciones para evitar la comercialización y…",
+   "imagen": "https://caracol.com.co/resizer/v2/Z3GJTSW2OBHYTDJ43ST6QOG5HE.jpeg?auth=a91259dac27d7410ceca35a5868cc941e533a55e1f7a05ead383447a796721ad&smart=true&width=1080&height=626",
+   "enlace": "https://caracol.com.co/2026/12/08/policia-incauto-mas-de-17000-gramos-de-polvora-durante-la-noche-de-velitas-en-santa-marta/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:23:27Z",
+   "id": "202b1065e3a5"
+  },
+  {
+   "titulo": "Maluma sorprendió con un show en Provenza, Medellín, para celebrar la tradicional Noche de Velitas",
+   "resumen": "El cantante colombiano Maluma sorprendió a los habitantes y visitantes de Medellín con una presentación musical inesperada en Provenza , uno de los sectores más reconocidos de la capital antioqueña por su actividad…",
+   "imagen": "https://caracol.com.co/resizer/v2/MPAVW7NQTNFGXBKRNE4M7XBV54.JPG?auth=4ca694ee33997002b33a3effb46044f5594026fc73e118545d86dbf53d7dda8f&smart=true&width=6000&height=3376",
+   "enlace": "https://caracol.com.co/2026/12/08/maluma-sorprendio-con-un-show-en-provenza-medellin-para-celebrar-la-tradicional-noche-de-velitas/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:23:27Z",
+   "id": "98e197e6ab8e"
+  },
+  {
+   "titulo": "Doctorado en Ciencias del Mar recibió acreditación de alta calidad por seis años",
+   "resumen": "La formación de investigadores especializados en el estudio de los ecosistemas marinos y costeros recibió un nuevo reconocimiento académico en Colombia. El Doctorado Interinstitucional en Ciencias del Mar obtuvo por…",
+   "imagen": "https://caracol.com.co/resizer/v2/RHLPUDF75NHT3P2UFLCWFZE5UA.jpeg?auth=d230d2e43bf525dfea994d20ec8d972e40d6038b426a40fd5d76419ef8c1cc80&smart=true&width=1600&height=900",
+   "enlace": "https://caracol.com.co/2026/12/08/doctorado-en-ciencias-del-mar-recibio-acreditacion-de-alta-calidad-por-seis-anos/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:18:06Z",
+   "id": "769b5701fb37"
+  },
+  {
+   "titulo": "Escuadrón antipólvora incautó 25 kilos de pólvora durante el Día de Velitas en Bucaramanga",
+   "resumen": "Más de 25 kilogramos de pólvora fueron incautados durante la celebración del Día de Velitas en operativos adelantados por el Escuadrón Antipólvora de la Policía Metropolitana de Bucaramanga, en coordinación con las…",
+   "imagen": "https://caracol.com.co/resizer/v2/VLNWMHQZVJDZTGUCKM2FOCKTXE.jpeg?auth=f17067003f9d81e1181826d86f931517e58d791e596a8cec63aadcc0006ac1df&smart=true&width=1040&height=694",
+   "enlace": "https://caracol.com.co/2026/12/08/escuadron-antipolvora-incauto-25-kilos-de-polvora-durante-el-dia-de-velitas-en-bucaramanga/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:14:02Z",
+   "id": "9c5cd123c32c"
+  },
+  {
+   "titulo": "JRR Cartagena se disculpó tras inconvenientes durante el cierre de su evento con Luister La Voz",
+   "resumen": "JRR Cartagena Boutique de Licores ofreció disculpas públicas a sus clientes y al artista Chakal del Sur por los inconvenientes registrados durante el cierre de su evento denominado «Remate de cabalgata», en el que se…",
+   "imagen": "https://caracol.com.co/resizer/v2/EQAVYHWZBVG4BDSH5GUBENUUII.jpeg?auth=a9a279970b1cd1f8600582f66b6b498733187454858ef9ecd86c28c7765c51e9&smart=true&width=910&height=761",
+   "enlace": "https://caracol.com.co/2026/12/08/jrr-cartagena-se-disculpo-tras-inconvenientes-durante-el-cierre-de-su-evento-con-luister-la-voz/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:12:36Z",
+   "id": "f0e70493dfec"
+  },
+  {
+   "titulo": "Nuevo marco tarifario de acueducto y alcantarillado comenzará a regir en Colombia en 2027",
+   "resumen": "Un nuevo marco tarifario para los servicios públicos de acueducto y alcantarillado comenzará a aplicarse en Colombia desde el primero de enero de 2027. La medida está dirigida a pequeños prestadores y gestores…",
+   "imagen": "https://caracol.com.co/resizer/v2/4WMCRGSBUREQJH2VJ7KBCIIRBU.jpeg?auth=3dc0d960572489532b6dd7cdda2a8e168896558484027821359bf682a6884161&smart=true&width=735&height=925",
+   "enlace": "https://caracol.com.co/2026/12/08/nuevo-marco-tarifario-de-acueducto-y-alcantarillado-comenzara-a-regir-en-colombia-en-2027/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:11:03Z",
+   "id": "61d57d2f0f9c"
+  },
+  {
+   "titulo": "Magdalena intensifica vigilancia por quemados con pólvora e intoxicaciones durante fin de año",
+   "resumen": "El Magdalena puso en marcha una jornada intensificada de vigilancia en salud pública para detectar y atender oportunamente posibles casos de personas lesionadas por pólvora e intoxicadas por consumo de licor adulterado…",
+   "imagen": "https://caracol.com.co/resizer/v2/37NYXMIZN5FNLBTMXHN3OG2WLY.jpeg?auth=51ba3529e46c31b322f883b3c6d790a74bcbf32daf1d0191d5ea5836fd47d3c9&smart=true&width=1600&height=1200",
+   "enlace": "https://caracol.com.co/2026/12/08/magdalena-intensifica-vigilancia-por-quemados-con-polvora-e-intoxicaciones-durante-fin-de-ano/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-08T20:05:31Z",
+   "id": "1d091bccf849"
+  },
+  {
+   "titulo": "¿Quién queda al mando del frente 36? Radiografía del corredor estratégico que está en disputa tras la muerte de alias Chejo",
+   "resumen": "Tras la neutralización de Óscar Javier Cuadros Zea en Anorí, la estructura de las disidencias de alias Calarcá enfrenta un reacomodo interno.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/08/22/68a8a4e0e12a9.r_d.447-615-1.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/quien-queda-al-mando-del-frente-36-radiografia-del-corredor-estrategico-que-esta-en-disputa-tras-la-muerte-de-alias-chejo-3607858",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T19:07:30Z",
+   "id": "ec0d534c7eb7"
+  },
+  {
+   "titulo": "Una niña de 4 años y una mujer de 50, entre los ocho quemados de Velitas en Antioquia: hubo 26 capturas y decomisaron más de media tonelada de pólvora",
+   "resumen": "La menor sufrió heridas en una mano con una chispita en La Estrella, mientras Antioquia llega a 20 lesionados en diciembre.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/12/20/67660b0903516.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/una-nina-de-4-anos-y-una-mujer-de-50-entre-los-ocho-quemados-de-velitas-en-antioquia-hubo-26-capturas-y-decomisaron-mas-de-media-tonelada-de-polvora-3607888",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T18:47:01Z",
+   "id": "3be101fbb1f0"
+  },
+  {
+   "titulo": "Buscan a hombre que le dio cerveza a un chigüiro en Casanare; autoridades advierten sanciones por maltrato a fauna silvestre",
+   "resumen": "Corporinoquia rechazó el hecho y anunció acciones conjuntas con la Policía Ambiental y de Carabineros para identificar al responsable.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/07/6b170221d4dcc.r_d.287-93-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/buscan-a-hombre-que-le-dio-cerveza-a-un-chigueiro-en-casanare-autoridades-advierten-sanciones-por-maltrato-a-fauna-silvestre-3607883",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T18:09:46Z",
+   "id": "52a41e4fa468"
+  },
+  {
+   "titulo": "Procuraduría inició investigación contra exfuncionarios de Santander por irregularidades en colegio de Suaita",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3lTQmZmRXJsLVpOdm9IT2pndFptV0hGVVdGZzRPd0ZqM0VVMU9seWp5OTlSSjFNQVdsSTNrYkZzbFlhRzVxN2RScWpuUTdHQ1R0U1ltUGJWdjRqM212d2VXUDlaMExUSjhybFloR3lkUzlIZmtTOG5NbEh1LU5ibUJIVnBwS1FMY09Gb2psSkpsU2hfSTdob1lkc0RrTGd3U1dJU1l2QjRvT3YtMGRaU1pLVmI?oc=5",
+   "medio": "IFM Noticias",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-08T18:09:13Z",
+   "id": "a859081ff339"
+  },
+  {
+   "titulo": "Cali suma 16 personas quemadas por pólvora en lo que va de diciembre: la Noche de las Velitas dejó seis lesionados, entre ellos cuatro menores",
+   "resumen": "De acuerdo con la Secretaría de Salud Pública Distrital, seis de los casos ocurrieron durante la noche y madrugada de Velitas.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/12/20/67660b26e8a54.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/cali-suma-16-personas-quemadas-por-polvora-en-lo-que-va-de-diciembre-la-noche-de-las-velitas-dejo-seis-lesionados-entre-ellos-cuatro-menores-3607882",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T17:56:51Z",
+   "id": "8673e2f169cc"
+  },
+  {
+   "titulo": "Barranquilla reporta 13 lesionados por pólvora en el arranque de diciembre y cuatro de las víctimas son menores: extienden llamado a la prevención",
+   "resumen": "El Distrito mantiene la alerta amarilla en la red hospitalaria hasta enero, mientras más municipios del Atlántico han optado por prohibirla.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/12/25/694de9ff3fec0.r_d.925-706-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-reporta-13-lesionados-por-polvora-en-el-arranque-de-diciembre-y-cuatro-de-las-victimas-son-menores-extienden-llamado-a-la-prevencion-3607877",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T17:15:00Z",
+   "id": "136694c35898"
+  },
+  {
+   "titulo": "Incautan 2,5 toneladas de pólvora que eran transportadas en un camión en Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSkZPVWVpYVNycHo1X1VjRUxUdWdHZmdZOG1idlpLaVBmbllvNkMwRjB2Vm1yUG1hYzNOb1JTUmNyZFp3bU04bGc1dFdubVlWYTVkQ1B2UVZXNDJEdlZQWTBhVE5DU3pqaXV0REtzbXFNTXhFbnJsRVhybElnbzViVEVIUzQ3NVY4RktOMHROWkU4NWV1b1pueDlRQkwxakNYVmdzZG50V0JQSk5NWGY3TDNvNS1CV3Mxd244M09PYXZhbVJ1aW1YRUo1UzhOZ9IB2wFBVV95cUxPV3llS1NUWmtkamJyRjNkVUdwQUVkZUh5eXFZN0d1dGRtUmk1R3BuYkQzY2ZUYkZkQmlBbDJPTkNvQ2ZlRW5xMHNKWld5RGdoNDk0bjZXWUtUMVBCNmZia2QyNGhYdEIxdGpyajBFaXFqUFptQktMNW5RZmJHaDFZMXhVTUlZUThqa203Q1Q5V1Z1Znh0N2kzTm1ST2pTTUJnVjZ0N2t0MzdpRFJYYW9UTEJidENILWJhTGRNTXNxZVg4U0RTbzV1RElWMzc3dWZ0LXBwZDFQaFlHWTA?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-08T17:12:22Z",
+   "id": "715982423131"
+  },
+  {
+   "titulo": "Tragedia en Santander: accidente de tránsito dejó tres personas muertas; Policía confirmó que conductor ileso tenía grado dos de alcohol",
+   "resumen": "El siniestro vial se produjo entre una camioneta y una motocicleta en la vía entre San Gil y Puente Nacional",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/08/6b1839b256866.r_d.600-800-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/santander/tragedia-en-santander-accidente-de-transito-dejo-tres-personas-muertas-policia-confirmo-que-conductor-ileso-tenia-grado-dos-de-alcohol-3607874",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T17:12:14Z",
+   "id": "d7d1a2200606"
+  },
+  {
+   "titulo": "Una alerta al 123 y funcionarios de la Sijin habrían frustrado ‘taquillazo’ en Barranquilla: tres implicados fueron capturados por las autoridades",
+   "resumen": "En medio del procedimiento, los uniformados recuperaron el dinero que había alcanzado a ser tomado de la entidad financiera.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/08/6b1835698f83d.png",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/una-alerta-al-123-y-funcionarios-de-la-sijin-habrian-frustrado-taquillazo-en-barranquilla-tres-implicados-fueron-capturados-por-las-autoridades-3607871",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-08T16:50:00Z",
+   "id": "61d45d748098"
+  },
+  {
+   "titulo": "Fatal choque entre camioneta y moto deja tres muertos en Santander: el carro se incendió",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN0NMcFItaDlaLTlkd2xvYlgwXzRRalVPcThPaGl3OFNxSy1YSWpNT1VFb1pZclZXVGVtN0VieVBYQUJvMlFzaGkwMFlqMGc3ZFhZOE10ZklKa05ENl85WHgwSHM1N3hSWFFhaFc2a1VvdnU3cXMwY2lZU2Z3YWpHZjQwQWU4WWowZ21EQ1h0NDc0X2JmQVZFX01BLXMzc19yNTFCN1pCNnNhdlNhSDZxN3VaVUlLb0paajNUZlJxdHJ0V2Nrd01CTjZPUDNHX2ZyVHB3TtIB4gFBVV95cUxQQVFxZmZKSDFmeDN6bFFrUGNnOXV5RkxSUmluVnlMRWFGWDlxUWRsS3RuWnZuN1QyU0JPQnplQkVCTlcxWDhVVGVnREZEY3hLNFpQVGdVYks0eVdueUkwOUhqUzJEb1QzeXpHdE9sa1pqTUJYWUp1cHFIemZCRDVjQmNTNTh0YzBGcFViMVpOZzJndVZ0bnJSdWR3b1dTTGUyc0tCak5mZzBaaFY4T1A5MTdxS2ZodHpiLXBrc19Edm1WUFJ2andzMGFQY29JbnQxaUV3ek5zQnZyRHhkamJRZkJ3?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-08T14:30:40Z",
+   "id": "8ef97618722f"
+  },
+  {
+   "titulo": "Aguinaldo Boyacense 2026: Fechas, artistas y actividades para disfrutar en Tunja",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNTZ0X05KSW5SU3BvNGw1N1RUMVhMdndHUTVld3NKZ2stMmhBNkFCRHU4Rnl4RWZtdm5jU25Va0k2R2JueEIzbDg3bzZybzNhY05FTzVCeVdtcWJOWFJLWlRCSTZvdVV3V1U3YW1pVi0zcmdaLUpaSVN4UXBHajlmeVdVelVRdEpWUGFDZ3JIQVl5cmI3eV9JSkxBd2E2N2hlYy1jclY0T3h0UTcxMUgtZGdVb2UxTWh2?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-08T14:02:20Z",
+   "id": "24536fbe47b2"
+  },
+  {
+   "titulo": "Multas por mal parqueo en Bogotá: ¿Desde cuándo una foto o video de un ciudadano podrá sancionar a conductores?",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVWxya3BMYTdCN3dXb0pKdDBzNGtYemFWcWhHMEx0MnF4cHAxQUstY0JTN21ROFltOWNxNXp2dXVCNm1JUlY4SXRwdlNILXJxVXpaSlZlNUV4V1J4UExraWNZc0dZNFlRMGVkVFJSYjdxdjBJYnV6bmtwYU0wWUtHNlpiZm5aMHlUak14WGJtcVlObVhkaktfMDhYVUZRc2dHQkEzYWZibmc2NnpObFZ0TGQ2bUFZMUhMSkt2cFlMa3FfUVhtdFFfdGJiOEZTNVBWOHRhVjNYdUQ3b3k0d2hRcw?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-08T12:02:09Z",
+   "id": "874e25f21b9e"
+  },
+  {
+   "titulo": "Player Page",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX1VYd0JlbGZoZ2tIZ2VhX0NHT0hjQ192SGJBdnhzc1lYMWZaZTVRejlYaFJMYURfQVpMempGMVE1aWZpdFNhOWkwcFF2azZySFFGYkZLdzVKREoyckJpYXRXOGlGb3VoWkhBRHpac2xlbFNReU1xbTBmdVcxbjUwcGtnZWloZS0zaHJxOHJRcFZzNWo0WjB2UFNOeFBEUGFtUFdIb21oRk5SV3pBdXM0NFlubF9JTjdpbGlqWDBsd0ZkMjA?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-08T10:27:57Z",
+   "id": "e66bf6683d4a"
   },
   {
    "titulo": "Dorado Noche: resultado del sorteo de este lunes 7 de diciembre de 2026",
@@ -152,72 +295,6 @@
    "region": "Santander",
    "fecha": "2026-12-08T03:00:00Z",
    "id": "4ec02976cc23"
-  },
-  {
-   "titulo": "Pico y placa en Bogotá: revise si su vehículo tiene restricción del 8 al 12 de diciembre",
-   "resumen": "La Secretaría Distrital de Movilidad estableció cómo funcionará el pico y placa en Bogotá durante la semana del 7 al 12 de diciembre de 2026. La programación incluye un día festivo, por lo que habrá un día adicional…",
-   "imagen": "https://caracol.com.co/resizer/v2/ODEB3SYEGZD6JDMEADLCXXQL5U.png?auth=0d50113e0011d6ce1700169747796ff607c3c6f43d8b55ab7c4e631831387982&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/08/pico-y-placa-en-bogota-revise-si-su-vehiculo-tiene-restriccion-del-8-al-12-de-diciembre/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:52:02Z",
-   "id": "74f41877fedc"
-  },
-  {
-   "titulo": "La Alcaldía de Cali y comerciantes informales firman pacto para ordenar la economía popular en el alumbrado navideño",
-   "resumen": "Más de 350 vendedores gastronómicos en el Paseo Bolívar, junto a artesanos y libreros en el Bulevar del Río, contarán con espacios oficiales.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b175c5b50e24.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/la-alcaldia-de-cali-y-comerciantes-informales-firman-pacto-para-ordenar-la-economia-popular-en-el-alumbrado-navideno-3607813",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:29:00Z",
-   "id": "0ee03487bfb9"
-  },
-  {
-   "titulo": "Las preguntas que dejan los ‘sexocontratos’ y las tensiones en Fedegán",
-   "resumen": "El caso de un exfuncionario de la Embajada en Washington que usó su cargo para entablar encuentros con mujeres, las dudas que deja el escándalo de los sexocontratos y las divisiones en Fedegán fueron los temas del…",
-   "imagen": "https://caracol.com.co/resizer/v2/QEF5C3IKRRE67KYXPCIMSV5CSY.png?auth=1f1608efcbb974da236aab6e9882290116134ca1fd7e1a591e59faa9eeee2594&smart=true&width=2000&height=1410",
-   "enlace": "https://caracol.com.co/2026/12/08/las-preguntas-que-dejan-los-sexocontratos-y-las-tensiones-en-fedegan/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:26:46Z",
-   "id": "a5c0f37fec00"
-  },
-  {
-   "titulo": "¿Cuánto subirían los arriendos en 2027? Esto podría aumentar con la inflación del 6,6%",
-   "resumen": "De acuerdo con el Departamento Administrativo Nacional de Estadística (DANE), el Índice de Precios al Consumidor (IPC) llegó al 6,6 % anual en noviembre de 2026 . Esta es la cifra más alta desde julio de 2024, y es uno…",
-   "imagen": "https://caracol.com.co/resizer/v2/WDURDQ2DHVFCRPZHPQOXLZ6UBI.png?auth=a04106dbcf0b15f3443dda8365a7882f53e1f299ea87ca09db6d7bdaa2c4ffbc&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/08/cuanto-subirian-los-arriendos-en-2027-esto-podria-aumentar-con-la-inflacion-del-66/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:13:55Z",
-   "id": "4df017695b93"
-  },
-  {
-   "titulo": "Así quedaría el salario mínimo de 2027 si se tiene en cuenta la inflación del 6,6% de noviembre",
-   "resumen": "El salario mínimo es uno de los temas más importantes al cierre de cada año, teniendo en cuenta que millones de trabajadores colombianos devengan este ingreso. Sin embargo, hasta la fecha, los gremios empresariales, las…",
-   "imagen": "https://caracol.com.co/resizer/v2/XXZOCNTQCBBHRBWS7ANUHSELWI.jpeg?auth=91d6579adfe7b2fa03561685036ac903d32b008aba128154fdc8737028eb1fdd&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/08/asi-quedaria-el-salario-minimo-de-2027-si-se-tiene-en-cuenta-la-inflacion-del-66-de-noviembre/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:02:40Z",
-   "id": "63357f45d720"
-  },
-  {
-   "titulo": "Capturan a alias ‘El Charry’ con un revólver durante la Noche de Velitas en Pasacaballos",
-   "resumen": "Una alerta ciudadana permitió la captura de un hombre de 60 años, conocido con el alias de ‘El Charry’ , señalado de realizar disparos con un arma de fuego durante las celebraciones de la Noche de Velitas, en el…",
-   "imagen": "https://caracol.com.co/resizer/v2/XGWUUQ7GEBD7VC24YZ4KLDIRZM.jpeg?auth=672b877d39d71fe01fdbee44e310d5e021268c2da5cc490a51bfd20e73e8ff6b&smart=true&width=1280&height=1054",
-   "enlace": "https://caracol.com.co/2026/12/08/capturan-a-alias-el-charry-con-un-revolver-durante-la-noche-de-velitas-en-pasacaballos/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T02:02:29Z",
-   "id": "a9de1f942961"
   },
   {
    "titulo": "Motilón Noche: resultado del sorteo del lunes 7 de diciembre de 2026",
@@ -240,17 +317,6 @@
    "region": "Santander",
    "fecha": "2026-12-08T01:24:00Z",
    "id": "c602df4b0fda"
-  },
-  {
-   "titulo": "La advertencia que hizo el Instituto Nacional de Salud para este 7 de diciembre, Día de las Velitas 2026: entregó reporte de lesionados por pólvora",
-   "resumen": "Autoridades sanitarias señalaron que casi la mitad del total afectado solo observaba, y recordaron que hace un año esta misma fiesta dejó 212 heridos.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b1754f622c3f.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/la-advertencia-que-dio-el-instituto-nacional-de-salud-para-este-7-de-diciembre-dia-de-las-velitas-2026-entrego-reporte-de-lesionados-por-polvora-3607816",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-08T01:04:42Z",
-   "id": "ae277ec61700"
   },
   {
    "titulo": "Procuraduría abre investigación a exfuncionarios de Santander por presuntas irregularidades en la construcción del Colegio Integrado Lucas Caballero en Suaita",
@@ -286,17 +352,6 @@
    "id": "1ee01a28a5c1"
   },
   {
-   "titulo": "Resultados de las loterías de Cundinamarca, Tolima, ColorLoto y Baloto Revancha HOY 07 de diciembre",
-   "resumen": "La Lotería de Cundinamarca y la Lotería del Tolima se juegan todos los lunes al mismo tiempo a las 10:30 de la noche, de allí que este día sea conocido como ‘lunes millonario’. Vea aquí: Resultados Lotería de Boyacá del…",
-   "imagen": "https://caracol.com.co/resizer/v2/YNSQYWIHANFKHADYYB5Y7EPJPU.png?auth=f4e4d859fde2c472e3b8aa49e2bdf8a78763db60bc7308fa15a9b7ac8d19ef30&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/08/resultados-de-las-loterias-de-cundinamarca-tolima-colorloto-y-baloto-revancha-hoy-07-de-diciembre/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-08T00:30:00Z",
-   "id": "bfe802272192"
-  },
-  {
    "titulo": "Eva Ferrer compareció ante la Fiscalía, pero no presentó pruebas contra Verónica Alcocer",
    "resumen": "La exasesora relató información sobre presuntos movimientos de cocaína y dinero en vuelos oficiales hacia Venezuela.",
    "imagen": "https://www.vanguardia.com/resizer/v2/GPA66YGFR5CN7BHAQ2ATZBYPN4.jpg?auth=f97baf08b23437951e56dac5e51162def99fd55133c6c4518921529646786347&smart=true&width=900&height=600",
@@ -330,15 +385,37 @@
    "id": "494d6c9b894c"
   },
   {
-   "titulo": "Autoridades atribuyen crimen de policía en Santa Marta a Los Pachencas por no pagarles extorsión: el subintendente era dueño de un puesto de frutas",
-   "resumen": "Dos hombres en motocicleta dispararon contra él y otras dos personas. La Alcaldía investiga si el ataque estuvo ligado al cobro de extorsiones.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b173dd5381eb.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/autoridades-atribuyen-crimen-de-policia-en-santa-marta-a-los-pachencas-por-no-pagarles-extorsion-el-subintendente-era-dueno-de-un-puesto-de-frutas-3607795",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-07T23:15:40Z",
-   "id": "18a95cc348ef"
+   "titulo": "Identifican a la veterinaria que murió en accidente de un Tesla en El Poblado, Medellín",
+   "resumen": "La mujer, de 33 años, era la conductora del vehículo eléctrico que perdió el control y se estrelló contra un árbol. En el accidente resultó lesionada la ocupante.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/UXOYPYNE7NHSDMSTON2APKUKXU.jpg?auth=1081d598775e842029459d31ce6b6e7d04f3b7e0b021306259814779207c3079&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/07/identifican-a-la-veterinaria-que-murio-en-accidente-de-un-tesla-en-el-poblado-medellin/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T23:50:14Z",
+   "id": "af843adc7ac8"
+  },
+  {
+   "titulo": "Cancillería abre investigación contra Julio Arboleda y Daniel García-Peña por denuncias",
+   "resumen": "Las denunciantes señalaron presuntas irregularidades con instalaciones, vehículos oficiales y elementos de la misión diplomática.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/SHGNMPZVEJHP3G2YMQJD4JDMKQ.jpg?auth=ec21fa6d6eef8da8e3b63611456cccd2eaec1ac0ab3f89d84effa1fe0d6beade&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/07/cancilleria-abre-investigacion-contra-julio-arboleda-y-daniel-garcia-pena-por-denuncias/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T23:36:27Z",
+   "id": "5b399b746e4c"
+  },
+  {
+   "titulo": "SOAT podría costar el doble si se aprueba este cambio: aumentos de hasta $343.300",
+   "resumen": "El proyecto de ley de rescate económico plantea eliminar los descuentos y las tarifas diferenciales de este seguro. De aprobarse la medida, algunos motociclistas pasarían de pagar $256.200 a $512.400.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/K6ADZJC4J5D3RDTTN6L7NTKDGQ.jpeg?auth=ac08b36326750a08d1a09464a4a75aa1ad29258a115e89c9f67901e816311485&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/economia/2026/12/07/soat-podria-costar-el-doble-si-se-aprueba-este-cambio-aumentos-de-hasta-343300/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T23:17:51Z",
+   "id": "7e8c5c078c61"
   },
   {
    "titulo": "Inflación en Colombia cerró noviembre en 6,62% : Bucaramanga sigue al alza",
@@ -352,15 +429,15 @@
    "id": "e5945945bb73"
   },
   {
-   "titulo": "Acopio masivo y venta al menudeo: las claves de la red ilegal de juegos de azar que le costó $ 15.000 millones a la salud del Valle del Cauca",
-   "resumen": "En operativos realizados en Candelaria, Jamundí y Dagua, las autoridades incautaron más de 14.000 boletas y bonos clandestinos. Hay 17 capturados.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b172ba0d0d74.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/acopio-masivo-y-venta-al-menudeo-las-claves-de-la-red-ilegal-de-juegos-de-azar-que-le-costo-15-000-millones-a-la-salud-del-valle-del-cauca-3607763",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-07T23:06:09Z",
-   "id": "14da25aa5818"
+   "titulo": "Salió de Cuadra Play y lo mataron a tiros en La Aurora",
+   "resumen": "Salió de rumba, compró comida y nunca llegó a casa. Dos hombres en moto lo alcanzaron en La Aurora; la Sijin ya sigue una hipótesis.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/BPPL6MIIBFBMPJWY3WH6NOELPI.jpg?auth=21a6777556c6984b815dd6d2347ce4604329e35b1f676de44fb49e925c4aef22&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/07/salio-de-cuadra-play-y-lo-mataron-a-tiros-en-la-aurora/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T22:37:49Z",
+   "id": "758e332c61ed"
   },
   {
    "titulo": "Bucaramanga y El Socorro, los primeros municipios de Santander con casos de personas quemados por pólvora",
@@ -374,26 +451,26 @@
    "id": "8f4ad95b9cf0"
   },
   {
-   "titulo": "Ataque sicarial contra una mujer en un reconocido restaurante de Cali agravó el año más violento para ellas en la ciudad en casi una década",
-   "resumen": "La víctima, identificada como Marlin Estella Angulo, no registraba antecedentes ni amenazas previas, según la Policía Metropolitana del distrito.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2023/08/21/64e3f240e75b0.r_d.207-228-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/sicarios-asesinaron-a-una-mujer-en-un-restaurante-de-la-capital-del-valle-y-agravaron-el-ano-mas-violento-para-las-mujeres-en-cali-en-casi-una-decada-3607768",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-07T22:35:48Z",
-   "id": "c458521ad478"
+   "titulo": "Colombia registra 101 lesionados por pólvora y 30 son menores de edad",
+   "resumen": "Casi la mitad de los afectados no manipulaba estos artefactos. Las autoridades advierten sobre los riesgos para espectadores y familias.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/4QBYPNAM5RFQ3NP6J4RZJNEV3A.jpg?auth=9a42938147cef1be2849e5f9599a9a9855fb05abcecc7ed9b45674210817a835&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/07/colombia-registra-101-lesionados-por-polvora-y-30-son-menores-de-edad/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T22:35:44Z",
+   "id": "f2a66825645b"
   },
   {
-   "titulo": "Fiscalía radicó escrito de acusación contra Miguel Quintero y tres excontratistas del AMVA",
-   "resumen": "La fiscalía anunció que radicó formalmente ante un juez el escrito de acusación contra Miguel Quintero, hermano del exalcalde de Medellín Daniel Quintero . Además de los excontratistas Á lvaro Alonso Villada García…",
-   "imagen": "https://caracol.com.co/resizer/v2/SC6W65HNSJAEBC6HZVVVHWQ4VQ.png?auth=1e438fa6c096446a4f6382ce309d290b019e013a0dcf14bf4f04f1ffc8827cbc&smart=true&width=654&height=489",
-   "enlace": "https://caracol.com.co/2026/12/07/fiscalia-radico-escrito-de-acusacion-contra-miguel-quintero-y-tres-excontratistas-del-amva/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-07T22:08:59Z",
-   "id": "2bc35629d0d9"
+   "titulo": "“Queremos a nuestra rectora”: comunidad de Los Comuneros rechaza el cambio de rectoras con la Normal Superior",
+   "resumen": "La Secretaría de Educación cambió a las rectoras de Los Comuneros y la Normal Superior. Padres y docentes de Comuneros piden frenar la decisión.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/FLMNTB5HAVCWBCWTKD7Y3O6H7M.jpg?auth=80375b1fbfc038ad2f149de06745140401460b24e327eea340f26abe4d96df4d&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/07/queremos-a-nuestra-rectora-comunidad-de-los-comuneros-rechaza-el-cambio-de-rectoras-con-la-normal-superior/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T22:23:48Z",
+   "id": "a0698900aa92"
   },
   {
    "titulo": "Procuraduría investiga posibles fallas en colegio Integrado Lucas Caballero en Suaita",
@@ -407,48 +484,15 @@
    "id": "0f8d14041b65"
   },
   {
-   "titulo": "Cartagena Cómo Vamos: cayó el turismo y se disparó el desempleo, la Ciudad Heroica registra la segunda tasa de desocupación más alta entre 23 ciudades",
-   "resumen": "En el acumulado de los últimos doce meses (noviembre de 2025 – octubre de 2026), la tasa de desempleo de Cartagena se situó en 13,8 %.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/08/12/6a7c9b4fb2ec1.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/cartagena-como-vamos-la-ciudad-heroica-registra-la-segunda-tasa-de-desempleo-mas-alta-entre-23-ciudades-del-pais-3607735",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-07T21:26:13Z",
-   "id": "18f48ce836ef"
-  },
-  {
-   "titulo": "Cundinamarca activa Plan Navidad: Estas son las medidas de movilidad para viajar durante las fiestas",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYjlMVWV1eTlxNVZQTnpTTGRMLWNWUzMyYnhtdXJmTXIwR1RoZjFWY09haDZNTTZuNU82bFhpT01Wd2gwVERfVVlmV2hVM1B2d0tHRW1lUlFRVFVTcElTMlNwWGZCZW5RSDJXT1pVM2ZrWFhxdHQ1Zk1QNkQyNVE5VDJTcWVHZE02VGpYbUxpbFdIOE01S21YRG5kX0RmaDNwc3IxSV8tS216NVNxY1A2RkotS2ZVMlJyRGJhMWwtX2VyRy1vZ2FHVFN3SEVoMUpDNUZoSg?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T21:21:25Z",
-   "id": "93367f1bb521"
-  },
-  {
-   "titulo": "Niños quemados y fauna en riesgo: el drama silencioso de la pólvora que enciende las alarmas en Cali y el Valle del Cauca",
-   "resumen": "El personero Gerardo Mendoza pidió acciones urgentes en las zonas críticas de venta ilegal.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/07/6b17167219748.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/ninos-quemados-y-fauna-en-riesgo-el-drama-silencioso-de-la-polvora-que-enciende-las-alarmas-en-cali-y-el-valle-del-cauca-3607722",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-07T20:32:52Z",
-   "id": "ea4027910886"
-  },
-  {
-   "titulo": "Cierres viales en la avenida Suba de Bogotá: fechas y tramo afectado",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTlVCenZjQjNUeFhOTDVpa3BEQ19IOG4tNlFYcmdFRDJUYkhJYXJrTzdDcWFYZUppTlVQMXgwbjY2d0dpUi1CclV2cFBleDB2Q0JyamNMX2hwUmFuSGREMm9MdjU4Y0RzUS1kaTIxbEFrUUZCRmhRRUxqQ2s1aVNFcVVKcDhGTnlYZlFRV2tmc3NqazkwbWk4VnlQbHFFS1llQ3pfVUZDWVpNdw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T17:31:38Z",
-   "id": "1676dd0a78da"
+   "titulo": "Navidad diferente en Santander: ocho municipios celebran con espectáculos de video mapping",
+   "resumen": "Ocho municipios de Santander tendrán espectáculos de video mapping en diciembre como alternativa a los alumbrados navideños. La idea es de la Essa.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/EPGOFPXMNRG75N7DYAI5D4OBBE.jpeg?auth=eb9ac405bc365eb38acd315dc1fc0bbe9d6b41b0f265d8710446b3aacc776610&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/guanenta/2026/12/07/navidad-diferente-en-santander-ocho-municipios-celebran-con-espectaculos-de-video-mapping/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-07T21:02:01Z",
+   "id": "189c7e492306"
   },
   {
    "titulo": "Santander registra los primeros dos lesionados por pólvora en diciembre: un tote y un volador causaron las quemaduras",
@@ -462,28 +506,6 @@
    "id": "0e5c0047b5d5"
   },
   {
-   "titulo": "Gobierno Nacional reduce el voltaje de la energía en Colombia: ¿Cómo afecta la medida a los hogares?",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaGdhNDRoeC1IdTRRb2pfakEwWG1lZkx1RjI1eEFUZ2lRNFk3SVhwUGlwSngzSUFqVldCdERHZlVCYWt2REdONEFLWFNwVmh6RHZzLXllb3pyenpZd1ZRTlgzUDV2R2xzMVcweXZtbVlQSlNkek9rWjhiSG5ybG0tNld1eVRySHo5YVBiZmgtYUhtTHdkMU5Ldjk0TUFZRjRnbUVJRFpFZnA0RXZHb3VsQmVTNWRON0FLZy12VGo1RUlvOGhKTW0tNEZTQ05fdTh2WXc?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T16:11:53Z",
-   "id": "52ba808b55f0"
-  },
-  {
-   "titulo": "Un hombre embriagado en Bucaramanga y otro en Socorro, los dos primeros quemados por pólvora",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWtlV1RQdUdTWjZkVkZNVFB1X2JYWmljWXN1dHNwQUVSY1R1SlFGYnV3eW5LNUE3d0pLMzllVlMxZDdaQXhVNDdzZkZlSlRJd3k0WXpaelhpV3NkVUhnOXJMc0E2QkZMdkhpeVZIR3BpdTVLRDJWRjRLek9BTGI4MGJPU2tXem9YUkN0bjlDWU5JS1YzWnh4ZHpWTHFBV2JZN2VIejFlbFZCcElfVDhmdGd5QnFleXB0d29aZ25PNmVUU01ORjhTQm1LYw?oc=5",
-   "medio": "Ke se dice",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-07T15:59:42Z",
-   "id": "f2fd3fcf1215"
-  },
-  {
    "titulo": "Investigan a tres funcionarios por irregularidades en proyecto de un colegio en Suaita, Santander",
    "resumen": "",
    "imagen": "",
@@ -495,28 +517,6 @@
    "id": "edb1a325fa91"
   },
   {
-   "titulo": "Día de Velitas en Colombia: Estas son las actividades gratis en Bogotá para disfrutar hoy",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZFlYQWZiSEh5cVpYQ1BQazdXcHFqdTZwU0wydDEybWI4end4Y1NmdkhBelotYldOOUlVdXVPbXo4RGdzYVFjV0pqU0hEbzZiam90SnJuUnFkTG5PeDdvRkJLcnRsV29zeXluVUJDcU52R1dkWHdoM3FWX1JlUF9LV08zbXJmYV83Z1JLdG5KVDN2bHNJalVYLWtoQXpPS3FyYndnMW9VazE0UFhzWEt2eUV5RzdfUmdsbVFYeTZleHJhNE16VUE?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T15:14:54Z",
-   "id": "73980ac8aec8"
-  },
-  {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55dVNwZnFoNzY1c0ZCY2liSFk2Ui1KeUFIZVgtd1psWWRJM205UWNZVVZoOGduWDZUZm0xRU5MbTY0SWZNZTloRTVibF9aeFBSaC14N1FkQTktSmFoM0FR?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T15:09:22Z",
-   "id": "480277a57d6e"
-  },
-  {
    "titulo": "Procuraduría investiga presuntas irregularidades en construcción de colegio en Santander",
    "resumen": "",
    "imagen": "",
@@ -526,61 +526,6 @@
    "region": "Santander",
    "fecha": "2026-12-07T15:00:15Z",
    "id": "907908943190"
-  },
-  {
-   "titulo": "Cortes de agua en Bogotá del 9 al 11 de diciembre de 2026: Estos son los barrios y horarios programados",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmlLYUNycnF3QkFFZ3cyanliaUVlRUY2N21ocl9EOEF0Y1l0alp5Z1ZxUVkwQUNnNUFfei1DeXdJRlNhUEZfVDQ3eU9BakREUlFSQ0UwSTFDUHQ1UjJCVzB3aXFZZXlNOWN4YlVEWTdiYnhjNTAyTXNRcnlYeklFUi1kU2JZTXBZcnoybGRUN25OdDJZZk1PTFNITFdpZm5za1hITXV1eEQxclNEZmVtdTU2ZHJlbmRvV25IM2wzcDVsVXNURHE3ZUp3S2ktMXpjdjk5UmRSaDk?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T14:12:13Z",
-   "id": "6e5060c92263"
-  },
-  {
-   "titulo": "Procuraduría investiga a tres funcionarios por presuntas corrupción en colegio de Suaita",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRkJTU2YtRjI0c0RUaVpyTVBscl9vWDBBYjhOSkRVTUd4aUxsdUlrb0piY1lJcTAyZDVWaWx5WjlmM2JnbnlOXy05ampmUVU2dmJYS2luQ3NJUEs5VzNqTGxXVFFSeThFUTdaMGttWFFhTzF6U0c5NGZ4R2tLQzRabFY2UDlxVEpES0djNmo2alVXNGR2NjJGQ0xyVWplN0lDN0hPMDVhY1RFOGs3emhySUFrTHRvZEIyQVd4RXZ2MDB0SFJSbmhNVmMtaXY5b2hkbVVVWHJB0gHjAUFVX3lxTFA3U1V2ZjBoMjdxMDY2Rzc2UXpoVUF5NFl5Rk9XWk13SmJQME5KYVk5VngyQnRmWWszZHRnMFllM1gyOWlXOEZzUy14di1UNzBIMi1UaHh3ajhVbEhsZElSV1IwTmtmd2h4a0x1OEVGQjRnVEctY1N4ckxVSUVFcUxiQ3BwSWtRempOQWlKM0NCLThpVHU4NGQwM2JmaEoyZUlVdUl3TUp2STFnTVhLeXVFWmNRcGpva2syZFFocC03dVNjUEYtYjFiTF9iWTVFa2l3M2tUTHRzQklsZmd4R1ltTEpR?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-07T13:43:11Z",
-   "id": "9a0d8eab49fb"
-  },
-  {
-   "titulo": "Confirman dos quemados por manipular pólvora en Bucaramanga y El Socorro, Santander",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZUs2N2tEVmlsZEx3a0VaWTA1bnBkS1VSYzZRa1FfZVZ6ZFJTVlBHeVRXNXE2ZEZpNmY0ZW9fdlBoMVhBbS1lN3FsTmVpR3dtX2x1enE2ZEc1VGJONWoxNklpbFgxOFhvM3F5MFdiNFVfT1BvTTljY3VkOV9lYmVHYks5SUFwZnRVOU9yYW1CQnRQeTNaR3RiWF9nMWRKTFZwOWhPemY0TGxMV0lWZm1rOGZEQXM2SmZWOE9LakFHdU85bFVNekZtaGhJNTNjZ9IB2wFBVV95cUxOajVyakFpY3dYUU9ZTWttTzQzUEcwejV0UFE5UVZuYWlSTnhGekZkUEl1Q1NlVjBtbkgxVG5oNEdtcjdldG1iSV9LWDlRMzMxdkpUdHhjWkRnX01GSkUzS242LThtOHhNZGx1OWhBeDdXaTVRaVd6b2pxdjRMMjRVd082U1FhOGNDOVBoTFZGNHJ4RkZxRUY2Zk5ZVFp6SHZ1emFqQWRsTVFwVkJISVhVVVgwMFNkeFN6TnBnMFg2b29pTjdOMjZ3VFF5Z3E2Ui1weThOVHVEYlhOeHM?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-07T11:46:13Z",
-   "id": "f4a690aa08e6"
-  },
-  {
-   "titulo": "Reforma tributaria de Abelardo de la Espriella supera su primer debate: Estos son los cambios para empresas y la cerveza",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVZwYURSanYzaVFERjlYR1hmcXpMdG1oMXo5MUNFbWlna3lKTjFONGNETWZzbXVVb00tSXczQUNpZ1FpYUljWWs1US00QXZGMURfRDgxZ2VRU2VEazB1cTlfU2FEREhDWV8tMWdWVVhMOGVRS05qSHRlNUZTS1ZZcjB2aWpjZy1VMDQtaHNOVk4wdFF2bEpZdGhxcWNPUlJzQUM1MHpvTS0zQUMzQTZTVkRCbEQxaE5VNVlxdkFfZVJQZkE5Xzhza2t2dHd6bE9ramdxY0xxcnNGSHNiLUpuejRpanZnZGtySlhoYm5Ydw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T08:26:45Z",
-   "id": "29f222f4c805"
-  },
-  {
-   "titulo": "Newsroom RCN Radio | Noticias en vivo y última hora",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9SRk9HTl91RkpGLU5BZ084Snl6b3VVdEZsTkRIel9EdHVMem9EV0RXWGcwd0p0Ym8zYmQ4WmYyZ2FBd25D?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-07T08:07:59Z",
-   "id": "9f3b3d900d2c"
   }
  ]
 }
