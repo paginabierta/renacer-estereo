@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:47:38Z",
+ "actualizado": "2026-12-19T02:11:43Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -37,55 +37,44 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 6,
+   "cantidad": 7,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "‘Ted’ salta de los cines a la televisión con una nueva serie animada en Universal+",
-   "resumen": "El irreverente oso Ted regresa en una serie animada que se estrena este 18 de diciembre en Universal+. Conozca la historia.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/LGT3CINMJJAURMA7A73QHOO2DE.jpg?auth=e2bb8feed6c081225671dbbd59e0295e242e2d71b0a09fa2100e70abe7bb96b3&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/tendencias/2026/12/18/ted-salta-de-los-cines-a-la-television-con-una-nueva-serie-animada-en-universal/",
+   "titulo": "Saade busca salir de prisión antes de su cumpleaños: familia de Nancy Mestre pide al Inpec frenar permiso y denuncia millonaria reparación pendiente",
+   "resumen": "El condenado por el asesinato de la mujer en Barranquilla habría solicitado salir el 23 de diciembre, un día antes de cumplir 64 años.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/04/11/66182116a3109.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/saade-busca-salir-de-prision-antes-de-su-cumpleanos-familia-de-nancy-mestre-pide-al-inpec-frenar-permiso-y-denuncia-millonaria-reparacion-pendiente-3610543",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-19T02:01:00Z",
+   "id": "fd20b8286f9b"
+  },
+  {
+   "titulo": "¿Cómo solicitar un cupo en los programas del ICBF? Estos son los pasos para inscribirse",
+   "resumen": "El trámite es gratuito, no necesita intermediarios y se puede realizar por internet o en las sedes de la entidad en Colombia.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/KEYSTPGJVVEC5PBPQDNPONW47Y.jpg?auth=330931b7aee8884382ef8d56a967a75c0aa0dd267d5cc2f099fff7963230805b&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/18/como-solicitar-un-cupo-en-los-programas-del-icbf-estos-son-los-pasos-para-inscribirse/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:44:03Z",
-   "id": "185a505f3997"
+   "fecha": "2026-12-19T01:54:23Z",
+   "id": "fac328ed79cf"
   },
   {
-   "titulo": "Recortes al INS: epidemiólogos alertan por riesgo en la detección de brotes y emergencias sanitarias",
-   "resumen": "La capacidad de detectar a tiempo una enfermedad, identificar dónde se está propagando y evitar que un brote se extienda depende, en buena medida, de los recursos destinados a la vigilancia en salud pública. Por eso…",
-   "imagen": "https://caracol.com.co/resizer/v2/7UY2P4SF75FDZGG7RZUNO4OQEM.jpeg?auth=d66b78fedef08d2b06578aebbc8b6461b93f59d6df48d8a74b09659788630b66&smart=true&width=4824&height=3216",
-   "enlace": "https://caracol.com.co/2026/12/18/recortes-al-ins-epidemiologos-alertan-por-riesgo-en-la-deteccion-de-brotes-y-emergencias-sanitarias/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:43:36Z",
-   "id": "121b4ae097fd"
-  },
-  {
-   "titulo": "Planetario Bogotá : Este 19 y 20 de diciembre noches increíbles en ‘Travesía en las estrellas’",
-   "resumen": "Este fin de semana podrá disfrutar de una noche en el Planetario de Bogotá , si está buscando planes en Bogotá para disfrutar en familia durante diciembre, el Planetario tiene una propuesta dirigida a los más pequeños …",
-   "imagen": "https://caracol.com.co/resizer/v2/BNRGCQ5WDFEOVJEGWKEQKKCJMM.png?auth=07ff6e98d188c40c1d657c43619d974b6d703490bfef85d90201971c985022bd&smart=true&width=3456&height=2304",
-   "enlace": "https://caracol.com.co/2026/12/18/planetario-bogota-este-19-y-20-de-diciembre-noches-increibles-en-travesia-en-las-estrellas/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:34:39Z",
-   "id": "0f25440412af"
-  },
-  {
-   "titulo": "Llantas y basuras, tragedia anunciada en barrios de las escarpas de Bucaramanga",
-   "resumen": "Un descomunal incendio en la escarpa del barrio 23 de Junio de Bucaramanga, deja en alerta a la ciudadanía por lo grave que resulta arrojar no solo residuos sino llantas.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/LKGION3JFRGRZAJMAD6HK32VMM.jpg?auth=9a7f990f625d16ea861c75b3fc6dff639ae85aac7d2a8c1f0ee9b428110320dc&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/18/llantas-y-basuras-tragedia-anunciada-en-barrios-de-las-escarpas-de-bucaramanga/",
+   "titulo": "Motilón Noche: resultado del sorteo del viernes 18 de diciembre de 2026",
+   "resumen": "¿Ganó El Motilón Noche? Consulte el número ganador del sorteo de hoy viernes 18 de diciembre de 2026 y revise si es el nuevo afortunado del chance.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OYWRTTDKVVGRHCY2WSJGMIA7PE.png?auth=99ed5b0a4c905f0b3bd75b64c4311b7d728cf32aa9f63026fb50999ca53277b8&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/18/motilon-noche-resultado-del-sorteo-del-viernes-18-de-diciembre-de-2026/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:29:40Z",
-   "id": "dd54477cfe00"
+   "fecha": "2026-12-19T01:51:00Z",
+   "id": "a4da4a4caa02"
   },
   {
    "titulo": "¿Reubicarán a las familias de Villa de San Ignacio? Gobierno Nacional visitó la zona de Paso Malo",
@@ -95,8 +84,41 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:29:13Z",
+   "fecha": "2026-12-19T01:48:34Z",
    "id": "d524c2090e71"
+  },
+  {
+   "titulo": "Pasó disparando en moto por el centro de Cúcuta: hay un capturado",
+   "resumen": "Un motociclista pasó disparando por una zona llena de vendedores y transeúntes. Su huida duró poco. Tres personas quedaron heridas.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/H67V3L2TA5ATTHMIWZZVD3BSSI.jpg?auth=d5380c6eb5af627a52844aa8928b312ce172f2f1f8cc0c854496a2f92ec1c9ad&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/18/paso-disparando-en-moto-por-el-centro-de-cucuta-hay-un-capturado/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T01:42:21Z",
+   "id": "3f131f97f089"
+  },
+  {
+   "titulo": "Sandra Ramírez reapareció en Bogotá y firmó un acta ante la JEP: ¿qué dijo?",
+   "resumen": "La exintegrante de las Farc firmó un acta ante la jurisdicción, luego de que su caso fuera remitido a la Unidad de Investigación y Acusación por presuntos hechos de violencia sexual.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/HPXPR4S23JADZPID4JJVA7Z4QI.jpg?auth=474f0090351c79d2037cfe1083ba20fff4232387b1c3700c4b4644ee229ca6d6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/18/sandra-ramirez-reaparecio-en-bogota-y-firmo-un-acta-ante-la-jep-que-dijo/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T01:37:41Z",
+   "id": "ee04394f4295"
+  },
+  {
+   "titulo": "'Cali se viste de Salsa' confirma su cartel: cinco referentes del género se presentarán el 26 de diciembre en el Diamante de Béisbol",
+   "resumen": "Eddie Santiago, Víctor Manuelle, Luis Enrique, Rey Ruiz y Grupo Niche protagonizarán el concierto, que proyecta un aforo de 17.000 asistentes.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/07/15/687671c143aa7.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/cali-se-viste-de-salsa-confirma-su-cartel-cinco-referentes-del-genero-se-presentaran-el-26-de-diciembre-en-el-diamante-de-beisbol-3610554",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-19T01:35:00Z",
+   "id": "d1bb2aaf7f09"
   },
   {
    "titulo": "Capturaron a un hombre tras la caída de una mujer de un puente en el Rincón de Girón",
@@ -106,19 +128,41 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:26:04Z",
+   "fecha": "2026-12-19T01:28:00Z",
    "id": "4b4656db1b9e"
   },
   {
-   "titulo": "Identificaron a Reinaldo Oliveros, asesinado en un ataque armado frente a una tienda en Magangué",
-   "resumen": "Un ataque con arma de fuego ocurrido en el barrio Maracaná, en Magangué , terminó con la vida de Reinaldo José Oliveros Acuña , conocido como “Rey”, durante la noche del jueves 17 de diciembre. Ingresa al grupo de…",
-   "imagen": "https://caracol.com.co/resizer/v2/FZ6PF5DTNNFEJLG2PU2UIA6X4U.jpg?auth=85d676183ede05531ecc81060898b4b969f993370abb6ca5cdb2f35a0f701557&smart=true&width=1000&height=563",
-   "enlace": "https://caracol.com.co/2026/12/18/identificaron-a-reinaldo-oliveros-asesinado-en-un-ataque-armado-frente-a-una-tienda-en-magangue/",
+   "titulo": "Cuerpo de una mujer en descomposición fue hallado en un rancho en Cúcuta",
+   "resumen": "Buscaban a un hombre conocido como el 'Costeño' y hallaron a una mujer sin vida. Las autoridades no habían llegado esa noche.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/K5UVYVKOJ5G55PDYOSSV2KZB2U.jpg?auth=db7a1298f38577c669454661a180055caadf7028d347ea3ee461d3ceddfa4610&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/18/cuerpo-de-una-mujer-en-descomposicion-fue-hallado-en-un-rancho-en-cucuta/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T01:23:48Z",
+   "id": "597e4d247957"
+  },
+  {
+   "titulo": "Juzgado suspendió decreto que prohíbe la venta de pólvora en San Gil: ¿Qué viene ahora?",
+   "resumen": "La suspensión judicial del decreto genera dudas sobre la venta de pólvora en San Gil y las medidas que adoptará la Alcaldía.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/Q7W6ON7FNVETJIFI4CH463P4BM.jpg?auth=efcd535f0760c24103c058446e04de336732c4a1a4147ada28024067e715d8c7&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/guanenta/2026/12/18/juzgado-suspendio-decreto-que-prohibe-la-venta-de-polvora-en-san-gil-que-viene-ahora/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T01:21:33Z",
+   "id": "8344f23ffb33"
+  },
+  {
+   "titulo": "Controles en TransMilenio dejan 62 capturas y más de 5.000 comparendos en una semana",
+   "resumen": "La Policía Nacional entregó un balance de los operativos de seguridad y convivencia realizados durante la última semana en el sistema TransMilenio, en el marco del plan Navidad ‘Servir es estar presentes’. Según la…",
+   "imagen": "https://caracol.com.co/resizer/v2/WZ6YOTKFZ5BBPAFQZ3JNVUZTV4.jpeg?auth=d56d5d7e2145220bfda04fabf999177cc0d276b4d4aa2fd9c5e0a997fe25116d&smart=true&width=1362&height=763",
+   "enlace": "https://caracol.com.co/2026/12/19/controles-en-transmilenio-dejan-62-capturas-y-mas-de-5000-comparendos-en-una-semana/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-18T22:25:21Z",
-   "id": "013bdfa7cb29"
+   "fecha": "2026-12-19T01:21:14Z",
+   "id": "73d3b8ec5185"
   },
   {
    "titulo": "Incautan 170 frascos de ketamina avaluados en $86 millones en Santander",
@@ -128,74 +172,184 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:25:07Z",
+   "fecha": "2026-12-19T01:18:54Z",
    "id": "53ce4e570fb6"
   },
   {
-   "titulo": "🔴 EN VIVO Movilidad en Bogotá: tráfico lento y cierre parcial en Autopista Norte por camión volcado",
-   "resumen": "En la tarde de este viernes 18 de diciembre de 2026, se reporta un alto flujo vehicular saliendo de Bogotá por la Autopista Norte, con tránsito lento desde la calle 245, debido al volcamiento de un camión en la vía…",
-   "imagen": "https://caracol.com.co/resizer/v2/SXNS3SXRMND2VK2U6DTBSZNHBM.jpg?auth=7f066dffecfc596aa9cdc46f9e5a9244a3b74d9b94999114cda3316f2d82aea3&smart=true&width=1121&height=611",
-   "enlace": "https://caracol.com.co/2026/12/18/en-vivo-movilidad-en-bogota-trafico-lento-y-cierre-parcial-en-autopista-norte-por-camion-volcado/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:24:02Z",
-   "id": "e5e498d00834"
-  },
-  {
-   "titulo": "Por intervención quirúrgica de Yahir Acuña aplazan imputación de cargos",
-   "resumen": "La defensa del alcalde de Sincelejo informó que será sometido a una intervención quirúrgica, por lo que la jueza reprogramó la diligencia",
-   "imagen": "https://www.vanguardia.com/resizer/v2/FCVNVKXRH5DY7NEMHCJVHMX7UM.jpeg?auth=c820d529ccdfb3aa00d5457923162eac1488ca97b1910b97ad99dbe6e723b8db&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/18/yahir-acuna-legalizan-su-captura-y-fiscalia-prepara-imputacion/",
+   "titulo": "Barrancabermeja registra cero quemados por pólvora y refuerza la prevención",
+   "resumen": "Barrancabermeja no registra quemados por pólvora y las autoridades intensifican campañas para prevenir lesiones en diciembre.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/AEG6Z2WZIFFZ5PZMFYYOTQ5BG4.JPG?auth=952d4c11b22c3ce995a467bd4345f1c0bf5158ae33eef43276d3f8165bcc5321&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/barrancabermeja/2026/12/18/barrancabermeja-registra-cero-quemados-por-polvora-y-refuerza-la-prevencion/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:23:54Z",
-   "id": "958490ca7bdd"
+   "fecha": "2026-12-19T01:18:12Z",
+   "id": "111826aa1c7f"
   },
   {
-   "titulo": "Se reporta cierre vial en la Autopista Norte sentido sur-norte por el volcamiento de un camión",
-   "resumen": "El volcamiento de un camión que transportaba gas líquido mantiene con cierre parcial la Autopista Norte, en sentido sur-norte, frente a la Clínica de la Universidad de La Sabana, en Chía. De acuerdo con el alcalde del…",
-   "imagen": "https://caracol.com.co/resizer/v2/65B6RKJC4ZCA7HHW7FUUHG4WVM.jpeg?auth=e3d2da82e9d3c98f42b895f6a93462ea207490a78d75b7b96e66507e931a2f67&smart=true&width=1121&height=611",
-   "enlace": "https://caracol.com.co/2026/12/18/se-reporta-cierre-vial-en-la-autopista-norte-sentido-sur-norte-por-el-volcamiento-de-un-camion/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:23:01Z",
-   "id": "c6b6c84371ed"
-  },
-  {
-   "titulo": "¿Copa América y final de Copa Libertadores en Colombia? Esto dijo el alcalde de Barranquilla",
-   "resumen": "La final de la Copa Sudamericana entre Boca Juniors y Atlético Mineiro en el renovado Metropolitano le mostró al mundo la capacidad que tiene Barranquilla para albergar eventos de tallas importantes. Sorteo de la Copa…",
-   "imagen": "https://caracol.com.co/resizer/v2/CL6A2CPSIVAJDGRRXVHAAZ5Q4E.png?auth=f942c18ae71a01549de1004cd55c5e05c383a4c9f682f4428d8c6a17f70aa572&smart=true&width=768&height=576",
-   "enlace": "https://caracol.com.co/2026/12/18/copa-america-y-final-de-copa-libertadores-en-colombia-esto-dijo-el-alcalde-de-barranquilla/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:20:23Z",
-   "id": "b664a2ae7730"
-  },
-  {
-   "titulo": "Adjudican contrato de dragado para zona portuaria de Barranquilla durante siete meses de 2027",
-   "resumen": "A pesar de los requerimientos de la Procuraduría y la Contraloría, Cormagdalena adjudicó el contrato de dragado para el canal de acceso a la zona portuaria de Barranquilla durante los primeros siete meses de 2027…",
-   "imagen": "https://caracol.com.co/resizer/v2/WNMSABCG75CNPBZGFZG667ZEOY.jpeg?auth=e51ea22ecce6a9855faa2deef82fb4adb5203e72dd6c6da6f960a3b6f21c6d5e&smart=true&width=1600&height=1066",
-   "enlace": "https://caracol.com.co/2026/12/18/adjudican-contrato-de-dragado-para-zona-portuaria-de-barranquilla-durante-siete-meses-de-2027/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T22:16:26Z",
-   "id": "d6968b5f4913"
-  },
-  {
-   "titulo": "Hallan sin vida a niño de cinco años que desapareció en la boda de sus padres",
-   "resumen": "El menor desapareció mientras sus padres preparaban su boda en Reino Unido. La Policía investiga las causas de su muerte.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/WPCNRIJWDBBSLKWTN5JYIFLBDU.jpeg?auth=494da1fa6d0e0fc0c441f8723b66ae9c02c35099ad109cf4812c68e950aaae69&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/12/18/tragedia-en-reino-unido-nino-de-cinco-anos-desaparecio-durante-la-boda-de-sus-padres/",
+   "titulo": "IDE Floridablanca reporta 100 % en seis metas deportivas de 2026",
+   "resumen": "El balance de gestión registra más de 9.525 beneficiarios en programas de actividad física y 5.138 participantes en torneos comunitarios.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RAL4VONSKJAH5GKWYSH3D3Y77Y.png?auth=3189b90fdf7e28b9f76b23d615c5e3f0f1cdfc23e51efc4c20d8a6949503afdc&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/2026/12/18/ide-floridablanca-reporta-cumplimiento-total-en-deporte-y-recreacion-durante-2026/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-18T22:14:34Z",
-   "id": "519fb26aee13"
+   "fecha": "2026-12-19T01:17:08Z",
+   "id": "63525e278df3"
+  },
+  {
+   "titulo": "Adolescente de 15 años fue asesinado frente a su casa en Magangué",
+   "resumen": "Un adolescente de 15 años perdió la vida tras ser víctima de un ataque con arma de fuego en el barrio Costa Azul , en Magangué, Bolívar, hasta donde había llegado para compartir las celebraciones de Navidad con sus…",
+   "imagen": "https://caracol.com.co/resizer/v2/MTLRMYSJTRFMNABF4AA3UUT2OU.jpg?auth=83eb02e2bd564f8b599ec58b049e778020483b30017f1aa5ff140626bedac3ec&smart=true&width=768&height=576",
+   "enlace": "https://caracol.com.co/2026/12/19/adolescente-de-15-anos-fue-asesinado-frente-a-su-casa-en-magangue/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T01:06:05Z",
+   "id": "d9194a905e7c"
+  },
+  {
+   "titulo": "Los hechos que marcaron el 2026 y los retos del 2027 en el mundo",
+   "resumen": "El último programa del año de Hora 20 estuvo dedicado a los hechos que marcaron al mundo durante el 2026 y los grandes retos que están en el horizonte para el 2027. (Lea también: Reflexiones del 2026 y desafíos del 2027…",
+   "imagen": "https://caracol.com.co/resizer/v2/WVOYDTN5URAFXAUNOSM5PPCEME.jpeg?auth=a29df7eefc58db3b4760531698e6cbfa813445c73fd05ecbe516f65609234e0b&smart=true&width=1200&height=799",
+   "enlace": "https://caracol.com.co/2026/12/19/los-hechos-que-marcaron-el-2026-y-los-retos-del-2027-en-el-mundo/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T01:00:00Z",
+   "id": "c1c3f3674ed7"
+  },
+  {
+   "titulo": "Policía recuperó tres vehículos en Cartagena y capturó a un presunto ladrón",
+   "resumen": "Tres vehículos que tenían reportes de hurto fueron recuperados por la Policía Metropolitana de Cartagena durante procedimientos realizados en distintos sectores de la ciudad. Las acciones también dejaron un hombre de 19…",
+   "imagen": "https://caracol.com.co/resizer/v2/TY6JP24E5NGSRE4WXI375HQKKI.jpeg?auth=a8b3363e98f1d2b39783e866f6345d89c6624b6cbc6954c900b7b03f7bf4e52c&smart=true&width=979&height=734",
+   "enlace": "https://caracol.com.co/2026/12/19/policia-recupero-tres-vehiculos-en-cartagena-y-capturo-a-un-presunto-ladron/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T00:55:52Z",
+   "id": "7e13d74c3ba1"
+  },
+  {
+   "titulo": "Culona Noche: número ganador del sorteo del viernes 18 de diciembre de 2026",
+   "resumen": "Conoce los resultados del último sorteo de La Culona Noche del viernes 18 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/3KMAZOIOORDWZGQKVE2HOV4JPQ.png?auth=272753e0038f59d4e2963e8d72383cf4fe6191db4b37b97eace2e55da08aa6b1&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/18/culona-noche-numero-ganador-del-sorteo-del-viernes-18-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T00:54:00Z",
+   "id": "f1c425eb7a4c"
+  },
+  {
+   "titulo": "Libros, series, conciertos y destinos: las recomendaciones de los panelistas de Hora 20",
+   "resumen": "Cine, series y documentales El abogado penalista Fabio Humar invitó a los oyentes a regresar a las salas de cine. “Hay que a poyar el cine tradicional, más allá de las plataformas como Netflix. Soy un amante del cine y…",
+   "imagen": "https://caracol.com.co/resizer/v2/WZGFSWBHI5ABBJC3NMEJNPNVIA.jpg?auth=7b9af76edd15bc126f9f1f53fac1767aebcd6df65f0974557dce8f58d19b8e23&smart=true&width=1600&height=1120",
+   "enlace": "https://caracol.com.co/2026/12/19/libros-series-conciertos-y-destinos-las-recomendaciones-de-los-panelistas-de-hora-20/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T00:49:54Z",
+   "id": "d2911ec7f7bf"
+  },
+  {
+   "titulo": "Dayro Moreno sobre Once Caldas: “Ojalá la tercera sea la vencida y la Copa se quede en Manizales”",
+   "resumen": "Once Caldas ha jugado dos finales de Copa Colombia y las dos las ha perdido. En el 2008 alcanzó la definición ante La Equidad , pero cayeron en Manizales luego del 1-0 en contra en la ida y el 3-3 en la vuelta. Copa…",
+   "imagen": "https://caracol.com.co/resizer/v2/GYGQF5TPHBBPFNNDOTA3HFXRTU.jpg?auth=5fbc6fc3e97e2b84783b183a80bc7191741bc2c6cbd5efd2965fc6e2e3c9cb3e&smart=true&width=2708&height=1750",
+   "enlace": "https://caracol.com.co/2026/12/19/dayro-moreno-sobre-once-caldas-ojala-la-tercera-sea-la-vencida-y-la-copa-se-quede-en-manizales/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T00:48:22Z",
+   "id": "3febabd7e2fc"
+  },
+  {
+   "titulo": "TransMilenio estrenará conexión directa entre la calle 80 y el Chicó: conozca los horarios",
+   "resumen": "A partir del próximo 21 de diciembre, los usuarios de TransMilenio contarán con una nueva alternativa de movilidad entre el occidente y el norte de Bogotá. Según Transmilenio, esta nueva conexión busca facilitar los…",
+   "imagen": "https://caracol.com.co/resizer/v2/VFZZ7QCHP5BNJGCQ63KY447VPQ.jpg?auth=459c276e9ef55cfaa5d71c9f758de3e90971a00ae5ab985bb8e19ce896b88057&smart=true&width=992&height=661",
+   "enlace": "https://caracol.com.co/2026/12/19/transmilenio-estrenara-conexion-directa-entre-la-calle-80-y-el-chico-conozca-los-horarios/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-19T00:47:13Z",
+   "id": "267b07485266"
+  },
+  {
+   "titulo": "Eln advierte sobre nuevos hechos violentos y pide evitar fiestas masivas en el Catatumbo",
+   "resumen": "Alias Silvana Guerrero, señalada como una de las cabecillas de esa guerrilla, hizo el llamado a las comunidades y mencionó el ataque ocurrido el pasado 9 de diciembre en El Tarra, Norte de Santander.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RYRBXCRVFJDITF6NQRIT7YSD3I.png?auth=7df3c75d924650e69c99e38fb65432808fd335f0a9cee46b65b3a02d4532edd7&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/18/eln-advierte-sobre-nuevos-hechos-violentos-y-pide-evitar-fiestas-masivas-en-el-catatumbo/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-19T00:45:54Z",
+   "id": "d81285e74067"
+  },
+  {
+   "titulo": "El alcalde de Cali presentó su balance de gestión en 2026: más de 436 kilómetros de vías recuperadas, inversión en salud y atención a damnificados",
+   "resumen": "El mandatario Alejandro Eder reconoció que aún hay retos pendientes y reiteró su compromiso de seguir trabajando por la recuperación de la ciudad.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/16/6ad2b4c11fd07.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/el-alcalde-de-cali-presento-su-balance-de-gestion-en-2026-mas-de-436-kilometros-de-vias-recuperadas-inversion-en-salud-y-atencion-a-damnificados-3610544",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-19T00:08:16Z",
+   "id": "a5adb2fdbbca"
+  },
+  {
+   "titulo": "Sandra Ramírez se presentó ante la JEP al ser requerida por caso de reclutamiento de menores",
+   "resumen": "Luego de que las víctimas y sus abogados alertaran de una posible salida del país de la ex Farc, Sandra Ramírez, luego de la que JEP remitiera su proceso a la Unidad de Investigación y Acusación que es la Fiscalía de…",
+   "imagen": "https://caracol.com.co/resizer/v2/GJZAC4MMIZEX7AH4MY5VEAEVOY.jpeg?auth=d63858d00e66dc9f766f4d586bc340597e6ca5868dc7fe3ab0ca8f479b006ff3&smart=true&width=768&height=576",
+   "enlace": "https://caracol.com.co/2026/12/18/sandra-ramirez-se-presento-ante-la-jep-al-ser-requerida-por-caso-de-reclutamiento-de-menores/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-18T23:56:11Z",
+   "id": "4fb0cdbe3457"
+  },
+  {
+   "titulo": "Chontico Noche: resultado del sorteo de hoy viernes 18 de diciembre de 2026",
+   "resumen": "Resultado del último sorteo del Chontico Noche del viernes 18 de diciembre de 2026. ¡Felicitaciones al ganador.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/E67OAP26UVG4XN6UOJKW3NQ62U.png?auth=6a3a2ac18c041e42f45d81e56ff68a02e9d871da42bb49459fed760d35b3f1c6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/18/chontico-noche-resultado-del-sorteo-de-hoy-viernes-18-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-18T23:53:00Z",
+   "id": "feab69ca3c03"
+  },
+  {
+   "titulo": "Video | La empresa criminal de una mamá: así cayó el clan familiar que facturaba más de $ 50 millones al mes con drogas y armas en comunas de Popayán",
+   "resumen": "En un operativo en la vereda El Salvador, la Policía capturó a una madre, sus tres hijos mayores de edad y un primo.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25b9eec2d0c.r_d.861-340-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/video-la-empresa-criminal-de-una-mama-asi-cayo-el-clan-familiar-que-facturaba-mas-de-50-millones-al-mes-con-drogas-y-armas-en-comunas-de-popayan-3610525",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-18T23:37:42Z",
+   "id": "8e96578f6031"
+  },
+  {
+   "titulo": "Barranquilla | Así se ve la nueva sala de prensa del Supermetro: tiene capacidad para 170 periodistas y lleva el nombre en homenaje a Fabio Poveda",
+   "resumen": "El espacio fue inaugurado este viernes 18 de diciembre en el renovado estadio Metropolitano de Barranquilla.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25b6298ce5d.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asi-se-ve-la-nueva-sala-de-prensa-del-supermetro-tiene-capacidad-para-170-periodistas-y-lleva-el-nombre-en-homenaje-a-fabio-poveda-3610520",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-18T22:30:00Z",
+   "id": "2f19ac2d0b6e"
+  },
+  {
+   "titulo": "'Era mi única compañía': la súplica de un adulto mayor que busca a su perro perdido en Sogamoso, Boyacá",
+   "resumen": "Don Miguel lleva tres semanas buscando a su mascota sin obtener respuestas y pide ayuda para reencontrarse con el animal que tanto extraña.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25b1474b636.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/era-mi-unica-compania-la-suplica-de-un-adulto-mayor-que-busca-a-su-perro-perdido-en-sogamoso-boyaca-3610515",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-18T22:28:50Z",
+   "id": "4329f0f8da1d"
   },
   {
    "titulo": "Frustran atentado y cae abatido presunto responsable del último ataque en la vía Panamericana en Cauca, atribuido a la disidencia 'Carlos Patiño'",
@@ -231,83 +385,6 @@
    "id": "7869c7d9e9e0"
   },
   {
-   "titulo": "Indulto en Venezuela: Foro Penal verifica la liberación de 238 personas",
-   "resumen": "Foro Penal confirmó 238 liberaciones en Venezuela tras el indulto anunciado por Delcy Rodríguez. La ONG advirtió que la cifra puede aumentar mientras verifica más excarcelaciones.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/423XVO3WGZBLHAU4DTO3GPQHZI.jpg?auth=e3555887bce6fa2996f29f988c8d2cdf30179c1b65be4fa9431414aaf00869ad&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/12/18/indulto-en-venezuela-foro-penal-verifica-la-liberacion-de-238-personas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T21:37:31Z",
-   "id": "24e697cc0425"
-  },
-  {
-   "titulo": "Barrancabermeja registra cero quemados por pólvora y refuerza la prevención",
-   "resumen": "Barrancabermeja no registra quemados por pólvora y las autoridades intensifican campañas para prevenir lesiones en diciembre.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/AEG6Z2WZIFFZ5PZMFYYOTQ5BG4.JPG?auth=952d4c11b22c3ce995a467bd4345f1c0bf5158ae33eef43276d3f8165bcc5321&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/barrancabermeja/2026/12/18/barrancabermeja-registra-cero-quemados-por-polvora-y-refuerza-la-prevencion/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T21:34:46Z",
-   "id": "111826aa1c7f"
-  },
-  {
-   "titulo": "Radiografía de los desaparecidos en Cali: la mayoría de menores de edad son niñas; cuatro niños varones aparecieron sin vida",
-   "resumen": "Ante las cifras de la Personería, la concejal Tania Fernández anunció gestión de recursos para poner en marcha una oficina de atención permanente.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/02/21/65d586ad78c0c.r_d.657-218-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/radiografia-de-los-desaparecidos-en-cali-la-mayoria-de-menores-de-edad-son-ninas-cuatro-ninos-varones-aparecieron-sin-vida-3610456",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-18T21:25:03Z",
-   "id": "cb3c3ec7e8cf"
-  },
-  {
-   "titulo": "La otra cara de la tragedia de los Andes 50 años después: la espera y el duelo de los familiares",
-   "resumen": "Este 18 de diciembre de 2026 llega a Netflix ‘Más allá de la sociedad’ , una serie documental de tres episodios creada por el cineasta español J.A. Bayona y dirigida por Carlos Torres. Esta nueva obra audiovisual se…",
-   "imagen": "https://caracol.com.co/resizer/v2/FBAGIP6WYJG7NK56OZWD2S4IS4.jpeg?auth=d13def337dc95dea93af673db61ec035e7ca7ee434298353c2babfe39547f63f&smart=true&width=1200&height=800",
-   "enlace": "https://caracol.com.co/2026/12/18/la-otra-cara-de-la-tragedia-de-los-andes-50-anos-despues-la-espera-y-el-duelo-de-los-familiares/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-18T21:21:43Z",
-   "id": "43aad3b31a8b"
-  },
-  {
-   "titulo": "Dos motociclistas heridos de gravedad en la vía Café Madrid",
-   "resumen": "La emergencia se registró en la mañana de este viernes en Paso Malo. Dos personas fueron llevadas a un centro asistencial.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SCSBQ2MUVVG7NDKWUHB6JFT3WM.jpeg?auth=1cad2e96edefb3cab7bf5accfae71e29bed6f726744c7fbd6f2b3d1d9f8a7f7a&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/18/dos-motociclistas-heridos-de-gravedad-en-la-via-cafe-madrid/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T21:19:29Z",
-   "id": "dc0ee617ff34"
-  },
-  {
-   "titulo": "Clínica de Barrancabermeja adeuda cinco meses de salario a trabajadores de la salud",
-   "resumen": "Trabajadores de la Clínica de Barrancabermeja denuncian cinco meses sin salario y exigen respuestas por la deuda laboral.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/4ESKUDANQZBPRPA5SYOOQPAJJA.jpeg?auth=fcd850fd8ba5c9f80d9325b253b418f5a0b448f476b67a770e9b39a6f1318055&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/barrancabermeja/2026/12/18/trabajadores-de-la-salud-denuncian-que-clinica-barrancabermeja-les-adeuda-cinco-meses-de-salario/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T21:18:58Z",
-   "id": "8335e40846e1"
-  },
-  {
-   "titulo": "Gimnasio Montañas Azules: la apuesta de la FCV para las familias de sus colaboradores",
-   "resumen": "Con 12 años de historia y una nueva sede campestre a tres minutos del Hospital Internacional de Colombia (HIC), el Gimnasio Montañas Azules consolida su apuesta educativa para las hijas e hijos de los trabajadores de la…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JMCBAYUB2JG75HOEQSFCT7ES74.jpeg?auth=4f68d299b789a49bfbbf21e5cbf494409109666556fb21aec91e4acd11d0b39b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/informes-comerciales/2026/12/18/gimnasio-montanas-azules-la-apuesta-de-la-fcv-para-las-familias-de-sus-colaboradores/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T21:10:45Z",
-   "id": "4bf2e47dc470"
-  },
-  {
    "titulo": "Banco de la República sube la tasa de interés al 12,50 %: ¿cuáles son las afectaciones para el bolsillo de los colombianos?",
    "resumen": "",
    "imagen": "",
@@ -330,26 +407,15 @@
    "id": "7cab12eafed7"
   },
   {
-   "titulo": "Lebrija en crisis por golpe de calor | Tiene racionamiento de agua: cada cuatro días tendrán el líquido por 24 horas",
-   "resumen": "Es uno de los municipios más afectados de la región. Hay 73 localidades en alerta por incendios forestales.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b2596d800391.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/santander/lebrija-en-crisis-por-golpe-de-calor-tiene-racionamiento-de-agua-cada-cuatro-dias-tendran-el-liquido-por-24-horas-3610477",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "Salario mínimo 2027 en Colombia: empresarios y centrales obreras revelan sus propuestas, ¿en cuánto quedaría este?",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2dnNTlmc05teVgzZ1h2RkhPcU5MUFIxLUdKelpWSWdLdl9lREE3aDlXenQwQVIyZDM0NW1aSUt1VU12MG1Wa3VLVDFlMmk4M1pqS3FXeXh0dzVTLW51TXRuN3hqQnhPUDF6U2xuOWhKUFloZ3k1VkZjSHRMajNYM0l2WnFSTkNJSmRrRzJ3SEs1WEtyYndvR3hDdnd5eGRVNzhoX2RGclJjRnBHU002ejlqb0NTNjMzRm9MLU1wTDhSQmpSOU0xRktFeXI1VERKUThYZ1VaVTdha3ZZWUFJSGEzMA?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-18T20:27:12Z",
-   "id": "aac166e751ed"
-  },
-  {
-   "titulo": "POMCA del río Fonce avanza hacia su adopción tras iniciar etapa de socialización",
-   "resumen": "El POMCA del río Fonce inició su etapa de socialización antes de la adopción, con participación de comunidades y autoridades.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/TONTHHD6JJBUZOJLSCDSAPDBLA.jpg?auth=45dc64bf71a432a5cb42f4721152a7aa84e493cb9176e81e8155ff1bdb93feee&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/guanenta/2026/12/18/pomca-del-rio-fonce-avanza-hacia-su-adopcion-tras-iniciar-etapa-de-socializacion/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T20:24:35Z",
-   "id": "718665b9ff02"
+   "fecha": "2026-12-18T20:24:45Z",
+   "id": "e6e053d6f561"
   },
   {
    "titulo": "Cortes de agua en Medellín este sábado 19 de diciembre del 2026: barrios afectados y horarios de suspensión",
@@ -363,39 +429,6 @@
    "id": "3858543e5d9b"
   },
   {
-   "titulo": "Girón celebrará la Navidad con novenas, música y tradición en el Parque Principal",
-   "resumen": "Del 15 al 23 de diciembre, el municipio realizará las tradicionales Novenas de Navidad con una programación que incluye celebraciones religiosas, desfiles de faroles y presentaciones de los coros infantiles de la Casa…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/LKSFXNKE5JG2FIMQOS25FOBFZY.jpeg?auth=3b1d3048eb3542e7cd2d081c823a375aefa39e3e1e6bc99656288bf6098b842f&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/giron/2026/12/18/giron-celebrara-la-navidad-con-novenas-musica-y-tradicion-en-el-parque-principal/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-18T20:03:00Z",
-   "id": "2093ac643f47"
-  },
-  {
-   "titulo": "El Canal del Dique tiene nueva fecha: Sacyr empezará en marzo de 2027 las 36 obras que buscan frenar las inundaciones en Atlántico, Bolívar y Sucre",
-   "resumen": "Incluyen dos sistemas de esclusas entre el río Magdalena y la bahía de Cartagena; la inversión rondaría los 4 billones de pesos.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/10/27/671eb4bb21aba.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/el-canal-del-dique-tiene-nueva-fecha-sacyr-empezara-en-marzo-de-2027-las-36-obras-que-buscan-frenar-las-inundaciones-en-atlantico-bolivar-y-sucre-3610463",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-18T20:01:00Z",
-   "id": "19e8305d0f44"
-  },
-  {
-   "titulo": "Doble implosión simultánea en Cali: los edificios Ana Pilar y Los Laureles caen este domingo en medio de cierres viales",
-   "resumen": "Las detonaciones controladas están programadas para las 8:00 a. m. del 20 de diciembre en el sur de la ciudad.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/09/07/6a9f6573452c6.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/doble-implosion-simultanea-en-cali-los-edificios-ana-pilar-y-los-laureles-caen-este-domingo-en-medio-de-cierres-viales-3610448",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-18T19:21:38Z",
-   "id": "e28299ff1b31"
-  },
-  {
    "titulo": "Prosperidad Social confirmó cuándo comenzará el pago doble de Colombia Mayor en Diciembre del 2026",
    "resumen": "",
    "imagen": "",
@@ -407,17 +440,6 @@
    "id": "d823715f0b37"
   },
   {
-   "titulo": "Así cambia la Vía 40 para el Carnaval de Barranquilla 2027: palcos unificados, sillas numeradas y ventas desde este 18 de diciembre",
-   "resumen": "Carnaval S.A.S. manejará unos 35.000 puestos y el público del costado oriental entrará por el Gran Malecón sin cruzar la avenida",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b25812fe9a8a.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/asi-cambia-la-via-40-para-el-carnaval-de-barranquilla-2027-palcos-unificados-sillas-numeradas-y-ventas-desde-este-18-de-diciembre-3610443",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-18T19:04:11Z",
-   "id": "c955c2f23795"
-  },
-  {
    "titulo": "Alumbrados navideños en Medellín 2026: Estos son los recorridos, lugares y horarios para visitarlos",
    "resumen": "",
    "imagen": "",
@@ -425,7 +447,7 @@
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-18T16:25:50Z",
+   "fecha": "2026-12-18T16:26:13Z",
    "id": "4fa66b50dd3d"
   },
   {
@@ -462,15 +484,15 @@
    "id": "208823c66d1a"
   },
   {
-   "titulo": "Salario mínimo 2027 en Colombia: empresarios y centrales obreras revelan sus propuestas, ¿en cuánto quedaría este?",
+   "titulo": "Tren Navideño en Boyacá 2026: precios, recorrido y horarios para disfrutar los alumbrados de esta temporada",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2dnNTlmc05teVgzZ1h2RkhPcU5MUFIxLUdKelpWSWdLdl9lREE3aDlXenQwQVIyZDM0NW1aSUt1VU12MG1Wa3VLVDFlMmk4M1pqS3FXeXh0dzVTLW51TXRuN3hqQnhPUDF6U2xuOWhKUFloZ3k1VkZjSHRMajNYM0l2WnFSTkNJSmRrRzJ3SEs1WEtyYndvR3hDdnd5eGRVNzhoX2RGclJjRnBHU002ejlqb0NTNjMzRm9MLU1wTDhSQmpSOU0xRktFeXI1VERKUThYZ1VaVTdha3ZZWUFJSGEzMA?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHhnZndZOTFES3RwQnJxTkItbmZYNFFjUWdtSVpmV0FwOGhOeG1qVHlGRUlja1RyNGs5ckUteENpV2c3bnlGM19wblc2dGtLVTNEelVRTFZ3cU1NTUo3ZlBCdnFJaUpiSWQtYUZIa181Tmxfb2RVeloxODNnUElmYWNTUlFjdGRLNzh3ZHEzanl3bUZPOUV2Y2Jwak52MGF2N3YzRW5PRDZ6QjhOVVNwbDc1eHlCTTI2eGI3OWszWG5veU1hVWZlSTk4MnFNOEEyeUs4YjN0d01FMVpt?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-18T03:04:08Z",
-   "id": "e6e053d6f561"
+   "fecha": "2026-12-18T11:29:37Z",
+   "id": "a2f538bce989"
   },
   {
    "titulo": "Santander tiene 40 municipios en alerta por riesgo de incendios forestales según el Ideam",
@@ -493,6 +515,17 @@
    "region": "Santander",
    "fecha": "2026-12-16T22:52:07Z",
    "id": "f446d7f2b87d"
+  },
+  {
+   "titulo": "Esta es la millonada que Win Sports le pidió a una alcaldía por la final vuelta de la Liga BetPlay",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQnAyMVl0UTJLOVIzSk9WamxGNXZ5MlhUbjlEV3FDUlQzTFRFcjZZcWxGZDRRNWlSaWZHY1dSZ29GMnRrN0kteWNZMnlSamlFN1Rsd2lUZ29HOVFZcTk5ZVdFeVVWYlBKQWlRaVJiQTV1cElDeEZRLXU2eVN1ekJsSjQ1a2ZUYUdsT0tobVA3VzRjdEcxZFdXa0g4bmQ3eXFhZUlRRkoxTnZIRXozVmc4aFBRNDJsUDlzT19DRw?oc=5",
+   "medio": "Colombia.com",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-16T21:55:06Z",
+   "id": "f136533fee21"
   },
   {
    "titulo": "¡No habrá pantalla! El Socorro canceló la proyección de la final por $47 millones",
@@ -537,17 +570,6 @@
    "region": "Santander",
    "fecha": "2026-12-16T14:04:25Z",
    "id": "b002e3b8bd83"
-  },
-  {
-   "titulo": "El cuerpo de Owens Santiago Porada Albarracin se encuentra en Medicina Legal",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOekMxNnlGc3djRDduTlVwdTk5THBndFhTVHZuYXRlUE15MnNxTGlXa0xTVjhBcF9sd1pOamRRWlI0a3lqQ3pNMEdQTmRtYklPc2pHbnFqTjN4Sml0b1lXOGs5VzB3VVlWZHhjdG9WZFZ4SVlFUHhKV1hCcEVhV1V3bm56eC1qRE9ZaDFDM3Zvd040U3VlSmM0Nk50Nkp5UGRUSlpFV3lwV3oxZE1pMWc?oc=5",
-   "medio": "Minuto30",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-15T23:43:41Z",
-   "id": "bb2948a2f18d"
   }
  ]
 }
