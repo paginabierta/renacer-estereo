@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T06:20:13Z",
+ "actualizado": "2026-12-20T13:19:41Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,26 +44,136 @@
  ],
  "noticias": [
   {
-   "titulo": "Varios heridos dejaron explosiones en dos corregimientos del Catatumbo, Norte de Santander",
-   "resumen": "Una nueva emergencia por cuenta de ataques con explosivos se registró en la región del Catatumbo, en Norte de Santander. Los hechos se reportaron en dos corregimientos de esta zona del departamento. En Campo Dos…",
-   "imagen": "https://caracol.com.co/resizer/v2/GHCG4RFFSBC57HEQYDC4OJ5KWA.jpeg?auth=6701fdcf9562e4b61c2c3566b1a5ca78e8b691c2800c9f478adf2cb4767d17a8&smart=true&width=720&height=1280",
-   "enlace": "https://caracol.com.co/2026/12/20/varios-heridos-dejaron-explosiones-en-dos-corregimientos-del-catatumbo-norte-de-santander/",
+   "titulo": "Se entregaron dos integrantes del Clan del Golfo, ya son 49 en jurisdicción de la Séptima División",
+   "resumen": "La Séptima División del Ejército con sede en Medellí n y con injerencia en los departamentos de Antioquia, Córdoba y Chocó reportó que otros dos integrantes del Clan del Golfo o como se autodenominan Ejército Gaitanista…",
+   "imagen": "https://caracol.com.co/resizer/v2/KL2URIYNP5EERH7QYW6YDBIETM.png?auth=aa92c1b46d8b7d6c5ed2cb7c58ecaa998abaf4487f2f7bb47162cf590dd8724a&smart=true&width=654&height=489",
+   "enlace": "https://caracol.com.co/2026/12/20/se-entregaron-dos-integrantes-del-clan-del-golfo-ya-son-49-en-jurisdiccion-de-la-septima-division/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T05:17:03Z",
-   "id": "1fbc2d6c86a4"
+   "fecha": "2026-12-20T13:10:24Z",
+   "id": "3e685c2a17f5"
   },
   {
-   "titulo": "“Le espera el infierno”: Abelardo De La Espriella lanzó advertencia a cabecilla del ELN",
-   "resumen": "El presidente Abelardo De La Espriella lanzó una fuerte advertencia a Luz Amanda Pallares, alias ‘Silvana Guerrero’, señalada como cabecilla del ELN , luego de que amenazara a las comunidades del Catatumbo, en Norte de…",
-   "imagen": "https://caracol.com.co/resizer/v2/IZF7UXSDKZG5HHTJ2ATJY7EGJI.png?auth=366f9a29b230434cfe7e71f371533a230b0bc6f1442e18cdfb9c95c81d0a34e4&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/20/le-espera-el-infierno-abelardo-de-la-espriella-lanzo-advertencia-a-cabecilla-del-eln/",
+   "titulo": "¿Sobrevivirá la democracia? Las preguntas que Colombia deberá resolver de cara a 2027",
+   "resumen": "Fernando Carrillo Flórez, vicepresidente del Grupo Prisa, lideró esta conferencia sobre los retos democráticos que enfrentará Colombia el próximo año y las condiciones necesarias para garantizar la estabilidad…",
+   "imagen": "https://caracol.com.co/resizer/v2/D6HCPOKC4VERHEHCYVNDX3K67Q.jpeg?auth=bae7a284f9226011ae1d27ff5459d471d61045fc3463059f4fcd0beb5929dd7a&smart=true&width=2048&height=1365",
+   "enlace": "https://caracol.com.co/2026/12/20/sobrevivira-la-democracia-las-preguntas-que-colombia-debera-resolver-de-cara-a-2027/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T04:30:46Z",
-   "id": "b738b66dc1c2"
+   "fecha": "2026-12-20T13:07:50Z",
+   "id": "0063aeac5b13"
+  },
+  {
+   "titulo": "El papa León XIV recibe con esperanza el anuncio de treguas navideñas entre Rusia y Ucrania",
+   "resumen": "El papa León XIV recibió con esperanza el anuncio de las treguas acordadas entre Rusia y Ucrania con motivo de las próximas fiestas navideñas y expresó su deseo de que estos períodos de pausa en los combates finalicen…",
+   "imagen": "https://caracol.com.co/resizer/v2/TD7S7RUPJFAS3BTPM47XLNBM2Y.jpeg?auth=9eeaa7580cd2d62b338b8b709bccbba1f47b08a06ebf39d84b4173db47cd67e9&smart=true&width=1280&height=844",
+   "enlace": "https://caracol.com.co/2026/12/20/el-papa-leon-xiv-recibe-con-esperanza-el-anuncio-de-treguas-navidenas-entre-rusia-y-ucrania/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T13:06:46Z",
+   "id": "e4d48bfba2f4"
+  },
+  {
+   "titulo": "Capturan a ciudadano costarricense con cargamento de ketamina en una vía de Santander",
+   "resumen": "Un cargamento de 170 frascos de ketamina, avaluado en 86 millones de pesos , fue incautado por la Policía en Santander durante un operativo de control vial en el sector del peaje de Curos , sobre la carretera que…",
+   "imagen": "https://caracol.com.co/resizer/v2/WP5ZA5UFSBFTFKJAH2VH645EEU.jpeg?auth=2503667bd90d07bc475df85a9c3e929203271a0f07d37606ce48de05a6397cbf&smart=true&width=1320&height=721",
+   "enlace": "https://caracol.com.co/2026/12/20/capturan-a-ciudadano-costarricense-con-cargamento-de-ketamina-en-una-via-de-santander/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T13:00:00Z",
+   "id": "cc7af02a67ec"
+  },
+  {
+   "titulo": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
+   "resumen": "El sismo del 10 de agosto de 7,4, el de mayor magnitud en 47 años, dejó 358 fallecidos y más de 778.000 damnificados en 16 departamentos.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26f7a0ed3eb.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-20T12:58:12Z",
+   "id": "6f01f1b08881"
+  },
+  {
+   "titulo": "“Las obras hablan por este gobierno”: Johana Aranda, alcaldesa de Ibagué",
+   "resumen": "En diálogo con Caracol Radio la alcaldesa de Ibagué, Johana Aranda, aseguró que la rendición de cuentas del segundo semestre del año fue un evento en el que se envió un mensaje poderoso en el que se le dijo a las…",
+   "imagen": "https://caracol.com.co/resizer/v2/BBZDLT7NX5AT3OCL2PM62PTRXY.jpg?auth=e58d06956b25d4777f99e52cf5ecedaf69ff47a836ca710d4fda71c6b0aef3ed&smart=true&width=1800&height=1201",
+   "enlace": "https://caracol.com.co/2026/12/20/las-obras-hablan-por-este-gobierno-johana-aranda-alcaldesa-de-ibague/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T12:51:54Z",
+   "id": "d8e90a34fd36"
+  },
+  {
+   "titulo": "Dayro Moreno continúa ampliando su récord goleador: ¿A cuántos goles está de los 400?",
+   "resumen": "Dayro Moreno volvió a dar grandes muestras de su vigencia, a sus 41 años, el atacante tolimense fue una de las grandes figuras en la conquista de la Copa Colombia de parte del Once Caldas, anotando el gol de la victoria…",
+   "imagen": "https://caracol.com.co/resizer/v2/EVJCEKZ2PZHXRFBPVYX6Y3FIOU.jpeg?auth=69ec31cb095101396a2497a4600b6aba7ff8b0d2bdaf8f36988feae42dec5113&smart=true&width=911&height=683",
+   "enlace": "https://caracol.com.co/2026/12/20/dayro-moreno-continua-ampliando-su-record-goleador-a-cuantos-goles-esta-de-los-400/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T12:47:09Z",
+   "id": "21680d0fd318"
+  },
+  {
+   "titulo": "Presidencia ratifica corrupción en Foncolombia: contratos por $84.000 millones sin licitaciones",
+   "resumen": "La Secretaria de Transparencia, Cristina Lombana anunció pruebas sobre los hechos de corrupción en FonColombia , el fondo mixto para el desarrollo integral y la gestión social de Colombia. Los hechos habían sido…",
+   "imagen": "https://caracol.com.co/resizer/v2/I4L3DLE2LZBKTLJR4S3O5LNJHA.png?auth=8009492bd0a777c8336abbc9cbad4a3e743e9f3cf26a21a9210047980741dbab&smart=true&width=700&height=398",
+   "enlace": "https://caracol.com.co/2026/12/20/presidencia-ratifica-corrupcion-en-foncolombia-contratos-por-84000-millones-sin-licitaciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T12:32:15Z",
+   "id": "7ad76d63dfa3"
+  },
+  {
+   "titulo": "Minuto a minuto del clima en Colombia y Bogotá hoy, domingo 20 de diciembre: pronóstico y temperaturas de reportes del Ideam para este fin de semana",
+   "resumen": "Para el día se prevé cielo despejado a ligeramente nublado en el centro, norte y oriente del país.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/09/6b1941fb360fa.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/minuto-a-minuto-del-clima-en-colombia-y-bogota-hoy-domingo-20-de-diciembre-pronostico-y-temperaturas-de-reportes-del-ideam-para-este-fin-de-semana-3610731",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-20T12:18:55Z",
+   "id": "445f5c79b2b0"
+  },
+  {
+   "titulo": "Fuerte accidente de tránsito de un vehículo de carga en la vía Calarcá–Cajamarca",
+   "resumen": "El accidente de tránsito ocurrió en la madrugada del domingo 20 de diciembre a la altura del kilómetro 32 en la entrada del túnel Azulejos en la vía Calarcá – Cajamarca – Ibagué; al parecer, un vehículo de carga…",
+   "imagen": "https://caracol.com.co/resizer/v2/DWWUYDGYGRBCTHTVDMTG5YYQHM.jpg?auth=6a9d863b6d8b43487311916d641842aa46fa6fe0e973cc99d528099eedb42267&smart=true&width=1800&height=1200",
+   "enlace": "https://caracol.com.co/2026/12/20/fuerte-accidente-de-transito-de-un-vehiculo-de-carga-en-la-via-calarca-cajamarca/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T11:49:41Z",
+   "id": "5b890fdecbb5"
+  },
+  {
+   "titulo": "Emergencia en el Catatumbo por ataques con drones cargados de explosivos en Tibú y El Tarra: reportan varios heridos",
+   "resumen": "Reportes preliminares señalan afectaciones a civiles y mantienen en alerta a las autoridades.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b278a0f5854a.r_d.1060-121-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/emergencia-en-el-catatumbo-por-ataques-con-drones-cargados-de-explosivos-en-tibu-y-el-tarra-reportan-varios-heridos-3610722",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-20T08:05:41Z",
+   "id": "dc4e1a84b80d"
+  },
+  {
+   "titulo": "Noches de Feria 2026: El InterContinental Cali vuelve a ser el epicentro del lujo, la salsa y la tradición decembrina",
+   "resumen": "Del 26 al 30 de diciembre, la ciudad se prepara para cuatro veladas temáticas con un cartel de lujo que reúne a leyendas de la salsa y tropical.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b277d4990802.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/noches-de-feria-2026-el-intercontinental-cali-vuelve-a-ser-el-epicentro-del-lujo-la-salsa-y-la-tradicion-decembrina-3610720",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-20T07:06:20Z",
+   "id": "180b79aace1b"
   },
   {
    "titulo": "Senado tendrá sesión extraordinaria este domingo por la reforma tributaria",
@@ -119,17 +229,6 @@
    "region": "Colombia",
    "fecha": "2026-12-20T04:05:00Z",
    "id": "442bb6c21be8"
-  },
-  {
-   "titulo": "El terremoto que fracturó medio país: cuatro meses entre dolor y esperanza",
-   "resumen": "El sismo del 10 de agosto de 7,4, el de mayor magnitud en 47 años, dejó 358 fallecidos y más de 778.000 damnificados en 16 departamentos.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26f7a0ed3eb.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-terremoto-que-fracturo-medio-pais-cuatro-meses-entre-dolor-y-esperanza-3610666",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T04:01:00Z",
-   "id": "6f01f1b08881"
   },
   {
    "titulo": "Grado de Miguel Ángel Angulo Castañeda",
@@ -242,37 +341,15 @@
    "id": "a13161620993"
   },
   {
-   "titulo": "Subsidio de desempleo de Cafam: Paso a paso para solicitarlo y casos en los que lo puede perder",
-   "resumen": "Cuando una persona se queda sin empleo es común que entre en un periodo de angustia, preocupación o miedo por la poca posibilidad que tendría para cancelar todas las deudas, recibos públicos, así como ayudar…",
-   "imagen": "https://caracol.com.co/resizer/v2/B7UQNN7YYNDJZDTJ5LYNCQ4DUI.png?auth=8b832212392edb345d95ce2a2e83dd36100be83049734c4dfd2a38a3e4781675&smart=true&width=2000&height=1410",
-   "enlace": "https://caracol.com.co/2026/12/20/subsidio-de-desempleo-de-cafam-paso-a-paso-para-solicitarlo-y-casos-en-los-que-lo-puede-perder/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
+   "titulo": "Player Page",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdnBZZWxxd1QzQXZybkI1cGtUazRtQ3ZacWhZOENrU2lYTnktNFZuQzctN0FXNE1kYkx6dmwtX0FLSkR0WVpLcG1FMGNzWFN4d1RHR3lUMUhRcXkyT0J3VGppbmtBdy1yT21LbW16dGRCblBsRHJKenNsRFRnZ0pHeGJROG5VbWNCUjNpaGNTSQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-20T02:33:00Z",
-   "id": "1ac88c1a2de7"
-  },
-  {
-   "titulo": "Arsenal vs. Manchester United por Premier League: fecha, hora y cómo ver EN VIVO en Colombia",
-   "resumen": "Duelo de dos miembros del ‘Big Six’ en la Premier League de Inglaterra . Duelo de la parte alta de la tabla contra la parte baja de la clasificación: Arsenal recibe al Manchester United en el Emirates Stadium en un…",
-   "imagen": "https://caracol.com.co/resizer/v2/FMEP2VHN45AVJNHOI4UX5TIEQE.jpg?auth=cc998ace1de696a139a925426753c639e2191cc0031f7990a35f3189e584dae8&smart=true&width=2000&height=1500",
-   "enlace": "https://caracol.com.co/2026/12/20/arsenal-vs-manchester-united-por-premier-league-fecha-hora-y-como-ver-en-vivo-en-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T02:14:00Z",
-   "id": "05dd77ef5ebd"
-  },
-  {
-   "titulo": "Ataque con drones a estación de Policía de Arenal- Bolívar deja un uniformado herido",
-   "resumen": "La estación de Policía del municipio de Arenal, en el sur de Bolívar, fue blanco de un ataque con drones que dejó como saldo un uniformado herido, según la información preliminar conocida sobre el hecho. Ingresa al…",
-   "imagen": "https://caracol.com.co/resizer/v2/GJ2XW3BCKRGZDCKQ67MN5PGEDQ.jpeg?auth=274f340da75097b9af399ac49d0f6df7c42cd9b730030fb5e838508c7bf78a97&smart=true&width=1200&height=1200",
-   "enlace": "https://caracol.com.co/2026/12/20/ataque-con-drones-a-estacion-de-policia-de-arenal-bolivar-deja-un-uniformado-herido/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T02:13:49Z",
-   "id": "969b706d4f2c"
+   "fecha": "2026-12-20T02:28:30Z",
+   "id": "e66bf6683d4a"
   },
   {
    "titulo": "El Presidente de la República pidió respeto por la Policía Nacional tras choque entre alcaldesa de San Onofre y uniformados, en carretera de Sucre",
@@ -297,39 +374,6 @@
    "id": "fe8d0a0e83f4"
   },
   {
-   "titulo": "¡Once Caldas, campeón de la Copa Colombia! emocionante victoria desde el punto penalti",
-   "resumen": "Once Caldas se quedó con el título de la Copa Colombia, tras superar al América de Cali en una emocionante definición por penales en el Estadio Palogrande . El conjunto de Manizales logró imponerse 4-3 desde los doce…",
-   "imagen": "https://caracol.com.co/resizer/v2/ATUUTFXARJHZ5G7A7TM7Z6273U.jpeg?auth=968f357fd0cb43e437dff42bef74bcee72980e69753a5e938d50604cbb813fa3&smart=true&width=4160&height=2774",
-   "enlace": "https://caracol.com.co/2026/12/19/en-vivo-once-caldas-vs-america-en-la-final-de-copa-colombia-2026-transmision-y-minuto-a-minuto/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T01:40:22Z",
-   "id": "929667fd518b"
-  },
-  {
-   "titulo": "Resultados Lotería de Boyacá, Cauca y Baloto HOY sábado 19 de diciembre números ganadores y premios",
-   "resumen": "La Lotería de Boyacá, como lo indica su lema ‘un sábado de pobre lo sacará’, se juega todos los sábados a las 10:40 de la noche , y puede verla por medio del Canal Trece o en la transmisión en vivo en Facebook Live y…",
-   "imagen": "https://caracol.com.co/resizer/v2/XGX4QHUQMZEFNK6KZJQJBYLT7E.jpg?auth=170a4965d354485fc1dd4dab09aed8651dc9611dc33acd23c3c8823223d7f885&smart=true&width=1900&height=1080",
-   "enlace": "https://caracol.com.co/2026/12/20/resultados-loteria-de-boyaca-cauca-y-baloto-hoy-sabado-19-de-diciembre-numeros-ganadores-y-premios/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T01:30:00Z",
-   "id": "3632c2ca8906"
-  },
-  {
-   "titulo": "Player Page",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcHJjOXRXc1hnMS1wZXJSdXhDZFNXT1JIemExNlN5THJKVEhDazk1UDFxM2pWRGJ4NzdpWEZWR1l0SGJkYkZGLTNVNktkNDVXODhwTUxEbEtiWHk3NWpLc1psaFNVcm9KMXVlQ3U3aWE1VmIxRnJkRVRnYTQyeGxYYXl1MkZxZWppMlljUkNkSW1maHhDSU96Z1RmYnhVUzczNk5vYU9ZdXAzc1B4TzBKTQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-20T00:59:50Z",
-   "id": "e66bf6683d4a"
-  },
-  {
    "titulo": "Culona Noche: número ganador del sorteo del sábado 19 de diciembre de 2026",
    "resumen": "Conoce los resultados del último sorteo de La Culona Noche del sábado 19 de diciembre de 2026.",
    "imagen": "https://www.vanguardia.com/resizer/v2/3KMAZOIOORDWZGQKVE2HOV4JPQ.png?auth=272753e0038f59d4e2963e8d72383cf4fe6191db4b37b97eace2e55da08aa6b1&smart=true&width=900&height=600",
@@ -339,6 +383,17 @@
    "region": "Santander",
    "fecha": "2026-12-20T00:53:00Z",
    "id": "74addb2c097c"
+  },
+  {
+   "titulo": "Jessica Chastain, Javier Castillo y John Malkovich protagonizan los estrenos que vienen",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMGMxdE1aTHBWOWdiT1lBMTZURXRhNzBaQmJJTmo5YUxRY0t0cTFTMXViSUtjRjltbGgyVEFOX0MwcWpEdEI4bzBMdDJmajhVcmw2NWotYnVQMDlabFdteVpRT2wxZnl3N1g5eTNmU29pS3ZPak1MdUFpUUV2NzBzNjNfSXpGX2V6QmRKQWdPQk4zVEZ3ZThYWXN0REd2MTNIYU9TMUNwVTFiSGRfNjBpaWtOSkdRTDFobHctQ1VUNGt1NkdIN2xIaWhFQmFpb3d0eDRN?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-20T00:03:53Z",
+   "id": "42112d1b210d"
   },
   {
    "titulo": "Orquesta Aragón, Henry Fiol y los clásicos de diciembre: tres encuentros con la memoria musical en la Feria de Cali",
@@ -363,28 +418,6 @@
    "id": "f92317288e67"
   },
   {
-   "titulo": "El Niño Dios se anticipó en el Instituto para Niños Ciegos y Sordos del Valle: 130 pequeños festejaron la Navidad y el cierre de año en Cali",
-   "resumen": "La celebración se realizó en las instalaciones del Club de Leones, espacio que acoge a los menores tras los daños por el terremoto.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/19/6b26fd285e1d6.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/el-nino-dios-se-anticipo-en-el-instituto-para-ninos-ciegos-y-sordos-del-valle-130-pequenos-festejaron-la-navidad-y-el-cierre-de-ano-en-cali-3610672",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-19T22:06:31Z",
-   "id": "846a8867a594"
-  },
-  {
-   "titulo": "Vuelve el MIOCable a volar sobre la ladera de Cali: así fueron los arreglos tras cuatro meses de suspensión por el terremoto y así retomó su operación",
-   "resumen": "El sistema aerosuspendido de la comuna 20 reanudó su servicio este sábado 19 de diciembre.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2021/05/13/609dfef6ace3b.r_d.1703-1095-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/vuelve-el-miocable-a-volar-sobre-la-ladera-de-cali-asi-fueron-los-arreglos-tras-cuatro-meses-de-suspension-por-el-terremoto-y-asi-retomo-su-operacion-3610662",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-19T21:23:06Z",
-   "id": "84348facd3f8"
-  },
-  {
    "titulo": "Buscan desesperadamente a Jaime Nova tras ser víctima de una golpiza en San Gil",
    "resumen": "",
    "imagen": "",
@@ -396,15 +429,26 @@
    "id": "e2e274eddbce"
   },
   {
-   "titulo": "Grupos armados habrían presionado a toda una vereda para marcharse en Antioquia: 'Tenemos el éxodo de 110 familias sumado al ataque en Anorí'",
-   "resumen": "La población de toda la vereda Los Pomos abandonó sus hogares tras los enfrentamientos entre el 'clan del Golfo', el Eln y disidencias de las Farc.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/01/27/6797a3f02e7d5.r_d.2778-1555-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/grupos-armados-habrian-presionado-a-toda-una-vereda-para-marcharse-en-antioquia-tenemos-el-exodo-de-110-familias-sumado-al-ataque-en-anori-3610658",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0RsZU9HV0M1d2J0MlhWQkJkWVpyckgwdDZTNlJUVEVtLVNWQ2VnWERnLWxoOWYxX0RWSGY2NHVWR1kyaUlmUFo0ZldyMnN3OTZveWVEMU1PTjRsTVFZdTN2TnpNMGY5blBSMnoyS0FCd3lheFE5cEdEc0UzcWwwNlRzdWVFTWFWRDZuY3dyaFk1UE56ZkRN?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-19T20:36:16Z",
-   "id": "aa100ac94759"
+   "fecha": "2026-12-19T20:12:21Z",
+   "id": "480277a57d6e"
+  },
+  {
+   "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRLRkgtQm1DX0ZmdzdNWXZ3Z1JaTDJsZF9GWkdOSzVaUGE5NFhVWTNUbXVtTFhRWDhuLTBucVdNZEZhVG1UVHc5M19rZWpmcmRlT01Gc0FVZmQtY3V5bUo5R1Z6ZjZKREt2ZkF0aXVpbTk2bldnc3RDUjhCVVNycU5qSXR2blRFSnZHZ0Q2MVlyR0UzRWlfRU1qSjJVWDY4MTE3SDJudGlBeno5NnNZYl80YlFpRG1LR09wMHZSUjlXclE?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-19T14:05:52Z",
+   "id": "0132025a58d4"
   },
   {
    "titulo": "Santander enfrenta una Navidad en alerta por incendios forestales: 78 municipios en riesgo",
@@ -416,17 +460,6 @@
    "region": "Santander",
    "fecha": "2026-12-19T13:00:00Z",
    "id": "1b6bf3e7b194"
-  },
-  {
-   "titulo": "Red de Veedurías denunció presuntos dineros del narcotráfico en precampaña a la Alcaldía de Pereira",
-   "resumen": "La Fiscalía General de la Nación ya tiene en su despacho una solicitud formal para realizar una investigación a la financiación política en Pereira de cara a las elecciones regionales de 2027. Pablo Bustos Sánchez…",
-   "imagen": "https://caracol.com.co/resizer/v2/VDIH32BKIFE5TFLO6V3MZM545M.jpeg?auth=a3cb57f308dedaa1090343492a9e362f091695119cd335fe100b6db92b379fe1&smart=true&width=1600&height=1067",
-   "enlace": "https://caracol.com.co/2026/12/19/radican-denuncia-por-presuntos-dineros-del-narcotrafico-en-precampana-a-la-alcaldia-de-pereira/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-19T00:28:07Z",
-   "id": "2a368c65dab0"
   },
   {
    "titulo": "¿Va a viajar en diciembre? Estos son los destinos de Colombia que más buscan para fin.....",
