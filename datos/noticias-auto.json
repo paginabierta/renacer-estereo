@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:22:33Z",
+ "actualizado": "2026-12-20T22:23:52Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -29,7 +29,7 @@
    "id": "eltiempo",
    "nombre": "El Tiempo",
    "ok": true,
-   "cantidad": 8,
+   "cantidad": 7,
    "enlace": "https://www.eltiempo.com/rss/colombia.xml",
    "error": ""
   },
@@ -44,114 +44,125 @@
  ],
  "noticias": [
   {
-   "titulo": "Paola Jara y Jessi Uribe abrieron en Bogotá el cierre de su gira ‘Despecho a 2 Voces’",
-   "resumen": "Paola Jara y Jessi Uribe se encontraron con sus seguidores en Bogotá durante la primera noche de ‘Despecho a 2 Voces’ , un espectáculo con el que llegaron al cierre de su gira conjunta. La presentación se realizó el…",
-   "imagen": "https://caracol.com.co/resizer/v2/YYPOBA4X65DJLOPCW5YKHRYUJ4.png?auth=ff6c92ce7fccb0718a8e9df3bd53e4088ebd385d17a3d7694587e8d0f37ea1be&smart=true&width=3641&height=2425",
-   "enlace": "https://caracol.com.co/2026/12/20/paola-jara-y-jessi-uribe-abrieron-en-bogota-el-cierre-de-su-gira-despecho-a-2-voces/",
+   "titulo": "Santa Fe busca 25.000 abonados para 2027-I: precios, cómo comprar y más detalles",
+   "resumen": "Independiente Santa Fe logró la estrella 11 en una final épica frente a Atlético Bucaramanga. El conjunto Cardenal cerró así un gran 2026, que inició con el título de Superliga ante Junior en enero y pasó por una gran…",
+   "imagen": "https://caracol.com.co/resizer/v2/C2QBX52FFFCIDCPEGU2V3QNUBM.jpg?auth=9f3597f569e5b383d3965aeffc9738bc24796af46e4b52f099a6b0112f047e67&smart=true&width=900&height=600",
+   "enlace": "https://caracol.com.co/2026/12/20/santa-fe-busca-25000-abonados-para-2027-i-precios-como-comprar-y-mas-detalles/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T18:14:24Z",
-   "id": "2a4d1771f27a"
+   "fecha": "2026-12-20T22:16:28Z",
+   "id": "3d9bf4b1f67c"
   },
   {
-   "titulo": "Panelo Valencia: “Once Caldas puede ser mucho más grande que América a nivel internacional”",
-   "resumen": "La conquista de la Copa Colombia dejó varias reflexiones en Once Caldas. Carlos ‘Panelo’ Valencia , entrenador del conjunto de Manizales, habló sobre la importancia histórica de la institución y puso sobre la mesa una…",
-   "imagen": "https://caracol.com.co/resizer/v2/NO3TK6R2FNA55ALM6R7IYJFSSE.jpeg?auth=4e0cf855171308e7825987b49c61c4d81943ca0416649ae40b5d13b7e9b026c9&smart=true&width=1344&height=748",
-   "enlace": "https://caracol.com.co/2026/12/20/panelo-valencia-once-caldas-puede-ser-mucho-mas-grande-que-america-a-nivel-internacional/",
+   "titulo": "Decretan toque de queda y suspenden Festival del Retorno en Arenal del Sur",
+   "resumen": "La escalada de violencia que enfrenta Arenal, en el sur de Bolívar, obligó a las autoridades municipales a adoptar nuevas medidas de seguridad y cancelar uno de los eventos culturales más representativos de esta…",
+   "imagen": "https://caracol.com.co/resizer/v2/6K7RQZAC7JDV7MWBGTVT7QJFGU.jpg?auth=1c0fa28579b656c10ff89e1e835760d5170a6074ca8ed0a5a194aa5cab21deee&smart=true&width=2048&height=1366",
+   "enlace": "https://caracol.com.co/2026/12/20/decretan-toque-de-queda-y-suspenden-festival-del-retorno-en-arenal-del-sur/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T18:11:52Z",
-   "id": "3981e6f70cac"
+   "fecha": "2026-12-20T22:13:41Z",
+   "id": "563a53fd2c4b"
   },
   {
-   "titulo": "Murió en Medellín el soldado vallecaucano Ricardo Suárez Orozco tras sufrir graves heridas en ataque con explosivos en Anorí, Antioquia",
-   "resumen": "A las 12:09 p. m. del 20 de diciembre, el gobernador Andrés Julián Rendón se pronunció, lamentando el asesinato del soldado.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2815359bc29.r_d.710-312-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/murio-en-medellin-el-soldado-vallecaucano-ricardo-suarez-orozco-tras-sufrir-graves-heridas-en-ataque-con-explosivos-en-anori-antioquia-3610766",
+   "titulo": "¿Cómo funcionará el pico y placa regional el 27 de diciembre en Bogotá? Estas son las restricciones",
+   "resumen": "Los conductores que tengan previsto regresar a Bogotá el domingo 27 de diciembre deberán tener en cuenta el pico y placa regional, una medida que implementará la Secretaría Distrital de Movilidad para organizar el…",
+   "imagen": "https://caracol.com.co/resizer/v2/24BTB7MM2FGUHBAV7N36LIBQTQ.png?auth=2488f1b1afe2d94924f526c685e28e0a96cc651bcb4f88e1e6cdcb3051acc54a&smart=true&width=768&height=576",
+   "enlace": "https://caracol.com.co/2026/12/20/como-funcionara-el-pico-y-placa-regional-el-27-de-diciembre-en-bogota-estas-son-las-restricciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-20T22:10:32Z",
+   "id": "c511f9abea2d"
+  },
+  {
+   "titulo": "Crece misterio por muerte de niña indígena en Antioquia: ofrecen $ 200 millones, mientras otra menor de la zona y de mismo apellido sigue desaparecida",
+   "resumen": "La pequeña de 2 años, perteneciente a la comunidad emberá, fue encontrada en un río entre Dabeiba y Mutatá cuatro días después de su desaparición.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2021/12/10/61b3f1c730bb7.r_d.1006-695-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/crece-misterio-por-muerte-de-nina-indigena-en-antioquia-ofrecen-200-millones-mientras-otra-menor-de-la-zona-y-de-mismo-apellido-sigue-desaparecida-3610777",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-20T18:11:34Z",
-   "id": "cf9f3f908e9f"
+   "fecha": "2026-12-20T22:09:06Z",
+   "id": "50096d56ff22"
   },
   {
-   "titulo": "Neiva duplica los incendios estructurales en 2026: Bomberos entregan recomendaciones para Navidad",
-   "resumen": "A pocos días de las celebraciones de Navidad y Año Nuevo, el Cuerpo Oficial de Bomberos de Neiva hizo un llamado a la ciudadanía para reforzar las medidas de prevención. La entidad busca evitar emergencias por incendios…",
-   "imagen": "https://caracol.com.co/resizer/v2/Z743EBR7GFCRHNOFVOMQ65DWKU.jpeg?auth=bfe36698a0aaac9d1d5841631c1eda9cc930b0e039977047e5f4c8c4a3e6a656&smart=true&width=495&height=619",
-   "enlace": "https://caracol.com.co/2026/12/20/neiva-duplica-los-incendios-estructurales-en-2026-bomberos-entregan-recomendaciones-para-navidad/",
+   "titulo": "Tabla de posiciones de LaLiga: Real Madrid ganó y sigue al acecho del Barcelona",
+   "resumen": "La jornada 17 de la Liga Española dejó movimientos importantes en la clasificación. Real Madrid consiguió una victoria que le permite mantenerse en la disputa por el primer puesto , mientras Atlético de Madrid hizo su…",
+   "imagen": "https://caracol.com.co/resizer/v2/CLE4UMC6ZRA7ZJUM2JY7MCJMFM.jpg?auth=6ece857c27d33c46edc90874960eeb7cc0a9e9c2582239fcb1040ecdf953a768&smart=true&width=1024&height=683",
+   "enlace": "https://caracol.com.co/2026/12/20/tabla-de-posiciones-de-laliga-real-madrid-gano-y-sigue-al-acecho-del-barcelona/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T18:05:26Z",
-   "id": "e176048f0481"
+   "fecha": "2026-12-20T22:07:48Z",
+   "id": "f552f98021ce"
   },
   {
-   "titulo": "Cierran tres túneles en la vía Buga-Buenaventura por mantenimiento",
-   "resumen": "Los conductores que se movilizan por la vía Buga-Buenaventura deben tener en cuenta las restricciones de movilidad por trabajos de mantenimiento y modernización en este corredor vial. La concesión Unión Vial Camino del…",
-   "imagen": "https://caracol.com.co/resizer/v2/FCYNS67BWNLDNG5EZTKQMHBVZ4.jpg?auth=6de06dd61e13a9015d68f25116bc665b917738271bbb36c4491f5fbaef39dd83&smart=true&width=545&height=200",
-   "enlace": "https://caracol.com.co/2026/12/20/cierran-tres-tuneles-en-la-via-buga-buenaventura-por-mantenimiento/",
+   "titulo": "Antiguos integrantes del Ejército en Valle y Cauca, habrían cometido asesinatos y desapariciones",
+   "resumen": "La Sala de Reconocimiento de Verdad, de Responsabilidad y de Determinación de los Hechos y Conductas de la JEP imputó crímenes de guerra y de lesa humanidad a 22 antiguos integrantes del Ejército que hicieron parte de…",
+   "imagen": "https://caracol.com.co/resizer/v2/KFMPZLVDDVHAJIZTR6OQQZI54U.jpeg?auth=b781859f8a4c6f5631f2d486f931c9a18c46f2c2bbae1ef4cb2404016e158822&smart=true&width=2048&height=1164",
+   "enlace": "https://caracol.com.co/2026/12/20/jep-imputa-crimenes-de-guerra-y-de-lesa-humanidad-a-22-antiguos-integrantes-del-ejercito-en-el-valle/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T17:58:12Z",
-   "id": "cfe7f47bab60"
+   "fecha": "2026-12-20T21:57:16Z",
+   "id": "9eb125beda09"
   },
   {
-   "titulo": "“Deben actuar con responsabilidad”: primer ministro israelí tras protestas convocadas por Netanyahu",
-   "resumen": "El primer ministro de Israel, Gadi Eisenkot, aseguró que su Gobierno no cederá ante las presiones ni los actos de violencia de la oposición, tras una jornada de fuertes disturbios en Tel Aviv que dejó 43 policías…",
-   "imagen": "https://caracol.com.co/resizer/v2/TT65R77EGZA2TFWAZPRCBVHUZ4.jpg?auth=ec9dfbc8fa7535204f4ce4feb7166d47a7011ea0e357681863287b14ac4973b7&smart=true&width=5472&height=3648",
-   "enlace": "https://caracol.com.co/2026/12/20/deben-actuar-con-responsabilidad-primer-ministro-israeli-tras-protestas-convocadas-por-netanyahu/",
+   "titulo": "En Yondó sacaron a una mujer de una casa y la asesinaron; los homicidas aún no han sido identificado",
+   "resumen": "Las autoridades avanzan en la investigación del asesinato de Kengi Jasp e, de 32 años, quien fue sacada a la fuerza por hombres armados de la casa en la que vivía hacía pocos días en la vereda La Conja . La mujer fue…",
+   "imagen": "https://caracol.com.co/resizer/v2/ETK3PE7IBJB5BKWIB3ECUQTYPQ.jpg?auth=727f6ff9e11222721384ae359ba7aa0f410c19befe64f736220eab9b306bf0c2&smart=true&width=1600&height=900",
+   "enlace": "https://caracol.com.co/2026/12/20/en-yondo-sacaron-a-una-mujer-de-una-casa-y-la-asesinaron-los-homicidas-aun-no-han-sido-identificado/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T17:57:31Z",
-   "id": "51154654e469"
+   "fecha": "2026-12-20T21:55:48Z",
+   "id": "55f488c228da"
   },
   {
-   "titulo": "Cancelan concierto de Shakira en Brasil para Año Nuevo: ¿qué pasó?",
-   "resumen": "Los seguidores de Shakira en Brasil tendrán que cambiar sus planes para la noche de Año Nuevo. El concierto que la cantante colombiana tenía previsto ofrecer el próximo 31 de diciembre en la playa central de Balneário…",
-   "imagen": "https://caracol.com.co/resizer/v2/SA6KRDZVGZFK5DKM3AJPQYKEHQ.jpg?auth=87283cc5e8c891f0d48287efa256628b7e02f8671c0efe06b28dd388198d2d55&smart=true&width=1024&height=683",
-   "enlace": "https://caracol.com.co/2026/12/20/cancelan-concierto-de-shakira-en-brasil-para-ano-nuevo-que-paso/",
+   "titulo": "Delincuente armado atracó en una barbería del barrio Daniel Lemaitre",
+   "resumen": "Un nuevo caso de hurto a mano armada se registró en Cartagena, esta vez en un establecimiento comercial del barrio Daniel Lemaitre, donde un hombre ingresó a una barbería y despojó de sus pertenencias a varios clientes…",
+   "imagen": "https://caracol.com.co/resizer/v2/DDHFJG2IGZFV5OJFW7XUXYEFRY.jpg?auth=1e7b761ed906ab31a884a2cc2a95ed6758ca00ecba0174195308ec1cf336744a&smart=true&width=1168&height=619",
+   "enlace": "https://caracol.com.co/2026/12/20/delincuente-armado-atraco-en-una-barberia-del-barrio-daniel-lemaitre/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T17:54:21Z",
-   "id": "b8549aa0d007"
+   "fecha": "2026-12-20T21:51:50Z",
+   "id": "797949579368"
   },
   {
-   "titulo": "La Gran Banda La Valerosa trabaja por recuperar el patrimonio musical de Mompox",
-   "resumen": "Las procesiones de Semana Santa en Mompox han marcado la formación musical de varias generaciones. De esta tradición nació La Gran Banda La Valerosa, una agrupación que trabaja por preservar las composiciones de autores…",
-   "imagen": "https://caracol.com.co/resizer/v2/LJFC4VJTFRGM7DGQLTFMFPH53I.jpeg?auth=7200829301f49c49bd9fb4029517ae026b5f216c0eab4232e9ab81213116044d&smart=true&width=1200&height=801",
-   "enlace": "https://caracol.com.co/2026/12/20/la-gran-banda-la-valerosa-trabaja-por-recuperar-el-patrimonio-musical-de-mompox/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T17:49:50Z",
-   "id": "5c9c71ba7df0"
+   "titulo": "Bomberos controlan incendios forestales en Bucaramanga, Onzaga y Curití: hay 33 municipios en alerta roja en Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdFg4VGdGYU9yU1RNVW1ydjZ6aTRrY1ctUHRfY2FGb0REQmJfbnR4XzRHemV1RnhIeWNkMkQ4UHJUT3JZWXdGS3NGVmpkQ1lPRDZaNTdreWtnUFZocFUtOUVrRm1jNjhiSy1LMWk3SVVMMHhhc3RJWndsbldVeUpXZ1pKeTZuaXFKWTE1R3VvTHdndFFlZnE3NFBvbnFNS2Vud1JuNnVDanJkTUhyaHFOZDhQVW5tN1hfenJiNUdVUjFGbjJfY2FudjBYS04xSUFVR2M5QmtZN0p0aWY2ZjFR?oc=5",
+   "medio": "Metropolitano",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-20T20:26:38Z",
+   "id": "02f16d8a5c5c"
   },
   {
-   "titulo": "Menor resultó muerto con impactos de bala durante riña en el barrio San Francisco",
-   "resumen": "En el barrio San Francisco, calle Oriente, zona nororiental de Cartagena, se presentó el homicidio con arma de fuego de un adolescente de 15 años y nacionalidad venezolana, quien alcanzó a ser trasladado a un centro…",
-   "imagen": "https://caracol.com.co/resizer/v2/7RGELBKA55CW7EHQMMKW32RZQE.jpg?auth=3d864fa3cc8859091fa8ad8d6342aef5f76513408dd74dd9e140cf0d30d086ce&smart=true&width=678&height=452",
-   "enlace": "https://caracol.com.co/2026/12/20/menor-resulto-muerto-con-impactos-de-bala-durante-rina-en-el-barrio-san-francisco/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-20T17:46:18Z",
-   "id": "1895c804a808"
-  },
-  {
-   "titulo": "Frustran ataque terrorista con un carro bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
+   "titulo": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
    "resumen": "El presidente Abelardo De La Espriella explicó que el vehículo se desactivó en el corregimiento de Chiles.",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280a5f7bdcd.r_d.356-175-1.jpeg",
    "enlace": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-20T17:43:37Z",
-   "id": "c868648bfb4c"
+   "fecha": "2026-12-20T18:58:37Z",
+   "id": "cf18c2b6312c"
+  },
+  {
+   "titulo": "Murió en Medellín el soldado vallecaucano Ricardo Suárez Orozco tras sufrir graves heridas en ataque con explosivos en Anorí, Antioquia",
+   "resumen": "A las 12:09 p. m. del 20 de diciembre, el gobernador Andrés Julián Rendón se pronunció, lamentando el asesinato del soldado.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2815359bc29.r_d.710-312-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/murio-en-medellin-el-soldado-vallecaucano-ricardo-suarez-orozco-tras-sufrir-graves-heridas-en-ataque-con-explosivos-en-anori-antioquia-3610766",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-20T18:15:48Z",
+   "id": "cf9f3f908e9f"
   },
   {
    "titulo": "Medellín suspenderá el pico y placa desde el 23 de diciembre hasta el 11 de enero del próximo año: así regirá la medida en la capital de Antioquia",
@@ -194,7 +205,7 @@
    "medio": "CRprensa.com",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-20T15:28:19Z",
+   "fecha": "2026-12-20T15:28:15Z",
    "id": "1e417498b34f"
   },
   {
@@ -209,17 +220,6 @@
    "id": "e7d76b55948c"
   },
   {
-   "titulo": "'La estación de Policía está blindada, pero la Alcaldía no y vamos a seguir siendo víctimas; esta guerra no es nuestra': alcalde de Inzá tras ataque",
-   "resumen": "El alcalde Delio Hernán Trujillo califica de desmedido el atentado cometido contra más de 3.000 personas en el parque principal de Inzá.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b27dca18d854.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/la-estacion-de-policia-esta-blindada-pero-la-alcaldia-no-y-vamos-a-seguir-siendo-victimas-esta-guerra-no-es-nuestra-alcalde-de-inza-tras-ataque-3610738",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T14:20:38Z",
-   "id": "fcf6ed5465b4"
-  },
-  {
    "titulo": "Las autoridades incautaron más de 100 frascos de ketamina en Santander: capturaron a un costarricense en un bus",
    "resumen": "",
    "imagen": "",
@@ -227,30 +227,41 @@
    "medio": "Infobae",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-20T14:13:00Z",
+   "fecha": "2026-12-20T14:25:40Z",
    "id": "85af2ba8b413"
   },
   {
-   "titulo": "La ANT destina más de $6.500 millones para recuperar viviendas y economías de 800 familias tras el terremoto en Chocó",
-   "resumen": "Cuatro meses después del terremoto del 10 de agosto pasado, la entidad anunció estas ayudas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/18/6b257b7008b08.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/la-ant-destina-mas-de-6-500-millones-para-recuperar-viviendas-y-economias-de-800-familias-tras-el-terremoto-en-choco-3610740",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "🔴Novena de Navidad día 5: orden completo, consideraciones quinto día y oración al Niño Jesús",
+   "resumen": "La Navidad en Colombia es un tiempo lleno de alegría, color y tradiciones que unen a las familias y a las comunidades. Es un momento especial que va más allá de los regalos, enfocándose en la solidaridad y el amor entre…",
+   "imagen": "https://caracol.com.co/resizer/v2/UULBEPHOORAIZLPNDOZWTYUGLU.png?auth=7a8fcadb6e6c678dd650ae1411d1d71ffe9eaac32f71a71dce8fff361c3a7fd2&smart=true&width=2048&height=1365",
+   "enlace": "https://caracol.com.co/2026/12/20/novena-de-navidad-dia-5-orden-completo-consideraciones-quinto-dia-y-oracion-al-nino-jesus/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T14:07:04Z",
-   "id": "668b6e515b46"
+   "fecha": "2026-12-20T11:00:00Z",
+   "id": "1236d84cdb28"
   },
   {
    "titulo": "Player Page",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjZCQy1KVklKSmZRLWlYRVNiZGxvdjg0em91VXVJaHhLcEpjRTNiZy1TVXY5akN3LVFsVEZrZWJ0UmR4dnBvdnIwdExiOGZBUjQ3Tk04SnMtLWl6cHlJTGRodzFfVlFIQnM3VHBiY2NZaEd0QTlITzYyVG80cHR0RUg1X1hwSWlaMUE?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVRnd3pEY3A5Qm1rbm1Nb2pwT3g2cE1sR3l6Q1VuNkpTeWF6MzEzYjZVUVRMYzhueU5VS2puWDNWcDc3QnVxUnJ1alo1NldNM3N1ajRORG5nMVJaX3FuZ3FGVk5WYzVDbUN2WjQ2djNxdlhsdWVfQVFwbDlIelNibjFiUk1IZDI5aWlobG5qcTU1dDhSNmM0ZnZTQ2xpWG02eW9TUzM4ZV92cndmbVBJTXo5XzA?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-20T11:30:39Z",
+   "fecha": "2026-12-20T05:26:08Z",
    "id": "e66bf6683d4a"
+  },
+  {
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3I2MURmUXZXY1lzQTFueUlOX0pueU9TcEJ0WnE5QjRmc0JQV1BfUUtVc0dHcUxOVmJ6TE43eHJHVC11MHNQdklVSy1HclVuOWdXUFdPWEVRV1FLVXdKN1BzWW0zaGxhWW5xemhxVFFoa3lDdmpTZHJ1aWM1MGJZUUplcHl2cl9qeFlBd1REeGk3bWtHT0hISFZWb0daLUNGcEJqcjZrZGFLYXFiUFliZnhWQXBabGVLNnJYR1FqZ0pnOVE?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-20T04:30:42Z",
+   "id": "480277a57d6e"
   },
   {
    "titulo": "Senado tendrá sesión extraordinaria este domingo por la reforma tributaria",
@@ -352,6 +363,17 @@
    "id": "b2de6f558af3"
   },
   {
+   "titulo": "Cortes de luz en Bogotá y Cundinamarca este domingo 20 de diciembre del 2026: barrios afectados y horarios",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEJzNmRhUmFuVEVQMzMwOVlGNFBpNno0dGxIRFVLeVBRWVpoc1VqNXpYSGFUZGVNclZaZ0QwSlVqS1owTnlWTkV6UHV1RndPbThfOHFaYlBIekNZeFF0UHpLTWpJZC10MjZKamlYbHhzYmc1d3lVajJ2aGlGc3dYVGJHU2lEb1R0WkFOUXV2VFJnMEVQRlVkbXJySjY0WWRKMEY5TldwNU1Wdmk4ZzhyWnNmTzRPWEtOcmw4M21HbTE2cUVYenoxQmo2S20yVGl4?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-20T03:34:37Z",
+   "id": "590bfdf4118d"
+  },
+  {
    "titulo": "Caribeña Noche: resultado del sorteo de hoy sábado 19 de diciembre de 2026",
    "resumen": "Resultados del último sorteo de La Caribeña Noche del sábado 19 de diciembre de 2026.",
    "imagen": "https://www.vanguardia.com/resizer/v2/4VCHTU4ZLJHDBG5ITYNVM6BQS4.png?auth=9039843e8c8149d7c2160fad8084dae7a4cba3acd4e9ccbc5359c0a66f4aecf1&smart=true&width=900&height=600",
@@ -429,17 +451,6 @@
    "id": "e2e274eddbce"
   },
   {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ0RsZU9HV0M1d2J0MlhWQkJkWVpyckgwdDZTNlJUVEVtLVNWQ2VnWERnLWxoOWYxX0RWSGY2NHVWR1kyaUlmUFo0ZldyMnN3OTZveWVEMU1PTjRsTVFZdTN2TnpNMGY5blBSMnoyS0FCd3lheFE5cEdEc0UzcWwwNlRzdWVFTWFWRDZuY3dyaFk1UE56ZkRN?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-19T20:12:21Z",
-   "id": "480277a57d6e"
-  },
-  {
    "titulo": "Santander enfrenta una Navidad en alerta por incendios forestales: 78 municipios en riesgo",
    "resumen": "",
    "imagen": "",
@@ -473,6 +484,17 @@
    "id": "7cab12eafed7"
   },
   {
+   "titulo": "Afluentes secos, temperaturas que superan hasta los 40 grados centígrados y más del 70% de Santander en alerta por incendios forestales",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQc2JKZDh0OENVc2t5NHdvTWV6SVlhU0dIWXdEZUlNUEw3bDQxSFN6cFNndUp0Y29icE05REZtanZINHJNdlY2c3ktOHExNU5ra3VJUzRBeGNiQnhOZE8wRmwxeTZBMGV4YjJvOUhZazBiVHRncjVneU50UzdtbnBUcXRnWEN0TUtSMzhIOWJ1b3pjRDZsZEFkaXl6QkhhREJial9DUTJsWXdGWjM3RVVDRlQ0UENHOEs2eG81TkNmZGhrMnE1X2ZhT3pDTUxKb2ZQWjEzQTdiTk5HV3F5OHhpbnJnZFF2NWExdXkwM1hvQk5WM3dJNnRpb0o0M1QwaF9kUHNvUTFiSlhZei1EQ2tlYzB2d9IBmAJBVV95cUxQbFB6T2YxRU5wVEdKMkRHZFRDRHVZcUNpQ0YxTDVNWEFpSGRzSHVtaEZDZHNLUXgxQlFSeG55UWJ5OTktR0lPb3RSbmVkRm50QnhDTEkzUjFGWmVteklMbDJZd3RfcTJwRmgyVWNzMi1YQzNWNTE5QmI0QTVnakVYc3BZd0thM1lKQnN6NkNDblZzeUZHbmw1QUVoSFN2VW9neGJxNl9WblVJVDdORElILXEzTG1OSUhWZUNOekp6eHl6ZVdfY1FJNG8xRzEzTEdNc2RicEdMcXZaVkpQQWh5Tk4xMzhHYjlXbzdBQ2FVSDhxTEdjVjk2ZUtaMmJqV3FrNlZnc1hEU0lCS2pOZkM5UWtTMUV0cVVL?oc=5",
+   "medio": "El Tiempo",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-18T16:23:17Z",
+   "id": "1774a4114a55"
+  },
+  {
    "titulo": "Alerta ambiental en Santander: 73 municipios están en riesgo de incendios forestales por altas temperaturas",
    "resumen": "",
    "imagen": "",
@@ -493,28 +515,6 @@
    "region": "Santander",
    "fecha": "2026-12-18T13:56:00Z",
    "id": "208823c66d1a"
-  },
-  {
-   "titulo": "Noticias Mundo",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeW8xZEVvd3lsSk9RN3FtekxnLXQ2TkxsdEhBWVBlbEhCR0dlVjBjcVZxcUtqazhQeDNwWllsVWk5Q1RianBwZHI1czM3S28tYW1pUWdmQTZaSHp3VFA3UWF6RnNuUEhhN01RQ182SUpyOHc4N3dhNTc3cE9TUkhLUFdqMlRxeFFsczJ5eUx5eVJvLXd2aklGdkNUQi1MSjFaUEttQlBLaFNsV2RmMk5HNm44dlZ3di10Q1VMenF0OFFMaUhiUXQ4dEQ3cXBvQkk2TU0tbEN1RQ?oc=5",
-   "medio": "laradiodelmercosur.com.ar",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-18T04:08:29Z",
-   "id": "1f35f52b37e4"
-  },
-  {
-   "titulo": "Emergencia en Bucaramanga por incendio forestal: reportan cielo nublado por ola de humo que intentan cotrolar",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeTFUT01hdEwxT3lULWEwWk5oN2tlYndiWWtMci10UzN6Sm9oSzE1TXQtRUd6dWZZNDlWdHRPZ3FxakhqWG1nUXNCYVFvR3RsTmNGQjhJRHN1WEpfSEFDZWNkU1VCS0cwLXN1dWlTRC1maFZ2T3RtR1dRYjMxS2xlLXhKRGxJdUIxa1FVbWpJd2Y3MnFXNmpjZ2p5MElHcW5OR3IzSG1adnBtZndJakN4UUhmZkRQZXVpTnRVMllYQzVGTW4zakdaMmgyaWpIUHg5TWlQODNWZ2FCZkNXR0FYVW8xaExvVGd0d1JLTnUwMUF6QdIB9wFBVV95cUxQR2g4em1RUlN0cUh2eDNfSkhmaU9aQ2hBMHVJQ1pnd01nMkFuQUh3M2hrd0ViS2xvQnk4UjBNMVpmU0ZLdmFYS0o4aUlZb3NwNkw5Q05JQ3p0akFlc3dSMEhFOF84V1hHRkJOUHJBS05ZM3pSbi1UME8tY3NxNWhuTUxOSmtnZEZzWC1HYWVZVHBSaHk0MHFYQk9yTE5TTS03N1pfb1htaDd6ZHNCR2I2c1BMa2Z6RjM5Y1FjRDUwa1FESUhoQnl3M2htam80UENiRXpzdVAzaDhTeFBqSEJCa1FHQTUwU19DUThvdjRGQlNOUjB6YV93?oc=5",
-   "medio": "El Tiempo",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-17T22:20:29Z",
-   "id": "d62af7ab2f00"
   }
  ]
 }
