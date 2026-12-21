@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T02:05:04Z",
+ "actualizado": "2026-12-21T08:54:42Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -37,14 +37,146 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 8,
+   "cantidad": 6,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "Esta es la curiosa razón por la cuál los tigres tienen rayas: ¿Por qué y para que les sirven?",
+   "titulo": "Ofensiva del Ejército en el Cauca deja a integrante de las disidencias muerto",
+   "resumen": "El Ejército Nacional reportó la incautación de material de guerra y la muerte en combate de un presunto integrante de las disidencias de las Farc . El implicado es señalado, por inteligencia militar, de participar en un…",
+   "imagen": "https://caracol.com.co/resizer/v2/EIFCM6WYWVAQ5KGPWQJB4HBWFA.jpeg?auth=5bb99c6caf47cf2aa7aa9954e1bc2658e82aa0dfb94f03d1eddf7ac683145283&smart=true&width=1600&height=1117",
+   "enlace": "https://caracol.com.co/2026/12/21/ofensiva-del-ejercito-en-el-cauca-deja-a-integrante-de-las-disidencias-muerto/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T09:15:00Z",
+   "id": "35b152cd601e"
+  },
+  {
+   "titulo": "Ley de Rescate fiscal: Congreso aprueba texto conciliado del proyecto",
+   "resumen": "El congreso de la República aprobó el texto final de la conciliación de la ley de rescate Fiscal . La votación en el senado fue de 55 votos por el si y 36 por el no. Por su parte en la Cámara de Representantes, la…",
+   "imagen": "https://caracol.com.co/resizer/v2/JHGTWWSRKVBCJD6MJQTDJ4CI44.jpeg?auth=490d59d77530646ba0aa4c3d90d12ba4cfe983c867326f54b55dfa561f7f7d87&smart=true&width=1920&height=1080",
+   "enlace": "https://caracol.com.co/2026/12/21/ley-de-rescate-fiscal-congreso-aprueba-texto-conciliado-del-proyecto/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T08:16:19Z",
+   "id": "d892b44b288d"
+  },
+  {
+   "titulo": "Pico y placa en Bucaramanga para el lunes 21 de diciembre de 2026: horarios y placas con restricción",
+   "resumen": "La medida estará vigente durante 14 horas continuas. Consulte las placas restringidas y la programación correspondiente a la semana de Navidad.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/11/6a7b4eef0af1c.r_d.274-349-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-para-el-lunes-21-de-diciembre-de-2026-horarios-y-placas-con-restriccion-3610384",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-21T07:30:00Z",
+   "id": "7026d46ddb04"
+  },
+  {
+   "titulo": "Pico y placa en Pereira para el lunes 21 de diciembre de 2026: estos carros y motos no podrán circular",
+   "resumen": "La restricción estará vigente durante 14 horas continuas. Consulte las placas restringidas, los horarios y el calendario semanal de movilidad.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/03/20/65fae17c7a0b4.r_d.584-186-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-para-el-lunes-21-de-diciembre-de-2026-estos-carros-y-motos-no-podran-circular-3610379",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-21T07:30:00Z",
+   "id": "758e44931c11"
+  },
+  {
+   "titulo": "Pico y placa en Cali para el lunes 21 de diciembre de 2026: estos son los carros que no pueden circular",
+   "resumen": "La restricción estará vigente durante 13 horas continuas. Consulte las terminaciones de placa, los horarios y las sanciones por incumplir la medida.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/03/19/67db22373a74d.r_d.1151-114-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-para-el-lunes-21-de-diciembre-de-2026-estos-son-los-carros-que-no-pueden-circular-3610319",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-21T07:30:00Z",
+   "id": "f1f4d3e80c30"
+  },
+  {
+   "titulo": "Pico y placa en Medellín para el lunes 21 de diciembre de 2026: restricciones para carros, motos y taxis",
+   "resumen": "Consulte las placas que tendrán restricciones este lunes, los horarios de circulación, las vías exentas y las multas por incumplir la medida.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2021/09/06/61365401d6f4a.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/pico-y-placa-en-medellin-para-el-lunes-21-de-diciembre-de-2026-restricciones-para-carros-motos-y-taxis-3610311",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-21T07:30:00Z",
+   "id": "e060bc995e65"
+  },
+  {
+   "titulo": "Cinco emergencias por incendios atendieron los Bomberos en Bogotá: tres personas resultaron heridas",
+   "resumen": "Una intensa jornada de emergencias atendió el Cuerpo Oficial de Bomberos de Bogotá tras el reporte de cinco conflagraciones en diferentes sectores de la ciudad, las cuales incluyeron dos incendios en viviendas y tres…",
+   "imagen": "https://caracol.com.co/resizer/v2/77QEIM5WO5HZBF3KRBAJG4UEAU.jpg?auth=4792b8d49cde14bb790fc651ed21216d0a1a626abe8f0e39e1730d712ed57c9f&smart=true&width=1024&height=641",
+   "enlace": "https://caracol.com.co/2026/12/21/cinco-emergencias-por-incendios-atendieron-los-bomberos-en-bogota-tres-personas-resultaron-heridas/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T06:41:23Z",
+   "id": "278be48335de"
+  },
+  {
+   "titulo": "Congreso aprobó autonomía presupuestal para el CNE",
+   "resumen": "La Cámara de Representantes aprobó el proyecto de ley sobre la autonomía presupuestal del Consejo Nacional Electoral (CNE), una iniciativa que le permitirá al organismo tener una sección independiente dentro del…",
+   "imagen": "https://caracol.com.co/resizer/v2/COWCX75EXBFXPDOSJKFZP37IVU.jpg?auth=2ff1e24e6b4364a92d350a65e568234a531c8d6246e57780d3cc90cfeb6219c7&smart=true&width=1280&height=855",
+   "enlace": "https://caracol.com.co/2026/12/21/congreso-aprobo-autonomia-presupuestal-para-el-cne/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T05:27:42Z",
+   "id": "a86a699d7b1e"
+  },
+  {
+   "titulo": "El Distrito alcanzó la entrega de 42.000 subsidios de vivienda del plan Mi Casa en Bogotá",
+   "resumen": "La Alcaldía Mayor de Bogotá llegó a los 42.000 subsidios entregados dentro del Plan de Vivienda Mi Casa en Bogotá durante una jornada realizada este sábado 19 de diciembre de 2026 en el Centro Felicidad Fontanar del…",
+   "imagen": "https://caracol.com.co/resizer/v2/F7DAC2EWMNETPFQCN76DHXS4BE.jpeg?auth=53de0c5a695d77918153cc1f40525eb487a41d61edb5a8c6e470e19bf48d6259&smart=true&width=1600&height=1068",
+   "enlace": "https://caracol.com.co/2026/12/21/el-distrito-alcanzo-la-entrega-de-42000-subsidios-de-vivienda-del-plan-mi-casa-en-bogota/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T05:22:51Z",
+   "id": "04433f749a37"
+  },
+  {
+   "titulo": "Rescatan 26 perros y gatos en operativos contra maltrato en Rafael Uribe y Usaquén",
+   "resumen": "Las autoridades de Bogotá adelantaron dos acciones de protección animal en Rafael Uribe y Usaquén que permitieron retirar de entornos riesgosos a 26 animales domésticos, entre caninos y felinos, tras detectar fallas…",
+   "imagen": "https://caracol.com.co/resizer/v2/GAGO7VKYZ5ACVB2QHJVNOIKRZM.jpg?auth=e455ce3be81f51fc1911b680e070c7bdcb4242e6a314364b4267c88e03019261&smart=true&width=889&height=500",
+   "enlace": "https://caracol.com.co/2026/12/21/rescatan-26-perros-y-gatos-en-operativos-contra-maltrato-en-rafael-uribe-y-usaquen/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-21T02:51:25Z",
+   "id": "c11200825f84"
+  },
+  {
+   "titulo": "Estación SENA de TransMilenio reabre parcialmente: Estas son las rutas que funcionan",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2lDd3UyY3BCa2VwT2liVjhFN01SWWRyYklST0VQU2pvSUszYWdUVHJ4NkZIRVNLam1vV280SV9QeXpEckNsc0d1di1ZcE8xQ0pGRGJ1SzJoWkRodFA5UXAtb2VGbDlyYWJ0WEJuNXZESmx3NkdQMDAxVlVMMUFfNEVCWUwtejloRmgzZks4R2ZfN240NHFGbVhyNjV3Y00yUTRDZjlySEUwTW1UN2NURkQ4LXlKNkctNlRJazdrSQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-21T02:44:43Z",
+   "id": "0b2b909c3349"
+  },
+  {
+   "titulo": "Operación Fuego Verde en Boyacá: destruyen 30 centros de minería ilegal, incautan explosivos y capturan a una persona",
+   "resumen": "El procedimiento se realizó en zonas rurales de Quípama y Muzo, cerca del río Itocó. El Gobierno reportó pérdidas superiores a $527 millones.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b288ae27d2b4.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/operacion-fuego-verde-en-boyaca-destruyen-30-centros-de-mineria-ilegal-incautan-explosivos-y-capturan-a-una-persona-3610822",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-21T02:14:33Z",
+   "id": "5156a53eda47"
+  },
+  {
+   "titulo": "Esta es la curiosa razón por la cual los tigres tienen rayas: ¿Por qué y para que les sirven?",
    "resumen": "En el Planeta Tierra cada ser vivo tiene características únicas que los diferencian de las otras especies . Uno son muy grandes y otros muy pequeños. Unos escupen veneno, otros alumbran con luz propia, otros tienen una…",
    "imagen": "https://caracol.com.co/resizer/v2/4FSTFTSGZFC2JIEXUNX5237VOM.jpg?auth=b711eb52c21fc655f5ede4aad3e0d0798e484b09947e90c28d800d459a80426c&smart=true&width=4031&height=2657",
    "enlace": "https://caracol.com.co/2026/12/21/esta-es-la-curiosa-razon-por-la-cual-los-tigres-tienen-rayas-por-que-y-para-que-les-sirven/",
@@ -52,84 +184,7 @@
    "fuente": "caracol",
    "region": "Colombia",
    "fecha": "2026-12-21T02:04:03Z",
-   "id": "8b4247a88bc4"
-  },
-  {
-   "titulo": "Rescatan en Bogotá a menor de 16 años en un pagadiario",
-   "resumen": "Una adolescente de 16 años, reportada como desaparecida en Antioquia, fue rescatada en Bogotá tras activarse el Código Blanco y descubrir que la mujer que decía ser su madre era presuntamente su proxeneta. El caso…",
-   "imagen": "https://caracol.com.co/resizer/v2/EJD3RF4POJFH7JPTKHQQOAEYTY.jpg?auth=9215b3c46cef457657c056ed7002b2859d2ca87253a60732a3ac29df53ef3f1b&smart=true&width=259&height=194",
-   "enlace": "https://caracol.com.co/2026/12/21/rescatan-en-bogota-a-menor-de-16-anos-en-un-pagadiario/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T01:58:58Z",
-   "id": "51c3ca708e32"
-  },
-  {
-   "titulo": "¿Ahora sí será una realidad la doble calzada La Virgen–La Cemento en Bucaramanga?",
-   "resumen": "Una nueva gestión busca destrabar la construcción de la doble calzada La Virgen–La Cemento, en Bucaramanga , una obra vial que lleva más de 50 años a la espera de concretarse. El Instituto Nacional de Vías - Invías…",
-   "imagen": "https://caracol.com.co/resizer/v2/GT7JRQF5ERESPOVSTUWZXMGSUI.jpeg?auth=edeb0cab1ea3c84285d7aa2c7669d053db87e0953a4585e9f0fd092ada7fdae5&smart=true&width=1332&height=768",
-   "enlace": "https://caracol.com.co/2026/12/21/ahora-si-sera-una-realidad-la-doble-calzada-la-virgenla-cemento-en-bucaramanga/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T01:49:29Z",
-   "id": "ecb61e1b84fc"
-  },
-  {
-   "titulo": "Bucaramanga en alerta roja por incendios forestales: Este es el llamado que hacen las autoridades",
-   "resumen": "Bucaramanga se encuentra en alerta roja por riesgo de incendios forestales, ante el incremento de las emergencias relacionadas con las altas temperaturas y las condiciones de tiempo seco. Frente a esta alerta el Cuerpo…",
-   "imagen": "https://caracol.com.co/resizer/v2/E6BCG2H3SVATXMAJXZW3VKBHHE.jpg?auth=1ccad6d7f9d582715d883e36ad07b3a2d743dabcd3451bd4e934b5a9ef60666a&smart=true&width=3073&height=2305",
-   "enlace": "https://caracol.com.co/2026/12/21/bucaramanga-en-alerta-roja-por-incendios-forestales-este-es-el-llamado-que-hacen-las-autoridades/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T01:25:06Z",
-   "id": "662b06cee23c"
-  },
-  {
-   "titulo": "🔴EN VIVO Conciliación de la Ley de Rescate Económico HOY: Congreso busca definir el documento final",
-   "resumen": "La discusión de la Ley de Rescate Económico entra en una etapa decisiva en el Congreso. Después de que el Senado y la Cámara de Representantes terminaran de votar los diferentes artículos del proyecto. El ministro de…",
-   "imagen": "https://caracol.com.co/resizer/v2/MUDB3KEHJNDEZFYS7ORCW7FL4A.jpg?auth=aea56304ce743260922c71411dd01c1c7f2020a29e4c73f84830f4c80c932552&smart=true&width=4500&height=2994",
-   "enlace": "https://caracol.com.co/2026/12/20/arranco-la-conciliacion-de-la-ley-de-rescate-economico-congreso-busca-definir-el-documento-final/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T01:03:14Z",
-   "id": "6f4c335fcaf9"
-  },
-  {
-   "titulo": "Bucaramanga celebrará 404 años con concierto gratis en la Plaza Cívica Luis Carlos Galán Sarmiento",
-   "resumen": "Bucaramanga se prepara para celebrar su cumpleaños 404 con música y una programación especial para todos los ciudadanos. Este martes 22 de diciembre se realizará el ‘Conciertazo 1622′ en la Plaza Cívica Luis Carlos…",
-   "imagen": "https://caracol.com.co/resizer/v2/4UZQBMEVJFADRNFK22YXMUC5EY.jpg?auth=a48b0e3aee598a22f7bfd99a7354f7f9ae967e7c481ab80a3f55931269075c06&smart=true&width=1365&height=768",
-   "enlace": "https://caracol.com.co/2026/12/21/bucaramanga-celebrara-404-anos-con-concierto-gratis-en-la-plaza-civica-luis-carlos-galan-sarmiento/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T00:58:21Z",
-   "id": "04a30bb6be30"
-  },
-  {
-   "titulo": "¿Cómo puede proteger a su mascota de los sonidos de la pólvora? Autoridades dan recomendaciones",
-   "resumen": "Con la llegada de diciembre, d ebido a sus fechas festivas como lo son Año Nuevo y Navidad, en muchos países, especialmente latinos, como el caso de Colombia, en las celebraciones se suele usar pólvora, a pesar de las…",
-   "imagen": "https://caracol.com.co/resizer/v2/H2SZ4KLOBNAQNNQ4T7GLD5KGFI.jpg?auth=1cdb70ca38fa5a2d593ac1c67c6dd4d4f5a39d609bfc258ffd436f066f071f47&smart=true&width=2000&height=1500",
-   "enlace": "https://caracol.com.co/2026/12/21/como-puede-proteger-a-su-mascota-de-los-sonidos-de-la-polvora-autoridades-dan-recomendaciones/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T00:41:17Z",
-   "id": "1b96481b9661"
-  },
-  {
-   "titulo": "Carlos Mattos, a juicio por los ‘Paseos de La Picota’",
-   "resumen": "El condenado Carlos Mattos, recordado por sobornar a jueces de la República para beneficiarse en el caso Hyundai, vuelve a los estrados judiciales . Caracol Radio conoció que la Fiscalía radicó el escrito de acusación…",
-   "imagen": "https://caracol.com.co/resizer/v2/WH4NONPMI5BKPKN7AMNX4TWTPQ.jpg?auth=7f2fa1456bf4ba890aaebc50cf02395c7d82502555a7d49ca7092f3ac0f4275c&smart=true&width=3720&height=2460",
-   "enlace": "https://caracol.com.co/2026/12/21/carlos-mattos-a-juicio-por-los-paseos-de-la-picota/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-21T00:33:40Z",
-   "id": "062b8c5e5069"
+   "id": "5f83787bbe08"
   },
   {
    "titulo": "‘Me escopolaminaron, me robaron y me agredieron’: joven denuncia brutal ataque tras la final del Atlético Bucaramanga",
@@ -165,17 +220,6 @@
    "id": "2b058cd21e08"
   },
   {
-   "titulo": "Murió en Medellín el soldado vallecaucano Ricardo Suárez Orozco tras sufrir graves heridas en ataque con explosivos en Anorí, Antioquia",
-   "resumen": "A las 12:09 p. m. del 20 de diciembre, el gobernador Andrés Julián Rendón se pronunció, lamentando el asesinato del soldado.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b2815359bc29.r_d.710-312-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/murio-en-medellin-el-soldado-vallecaucano-ricardo-suarez-orozco-tras-sufrir-graves-heridas-en-ataque-con-explosivos-en-anori-antioquia-3610766",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T22:36:07Z",
-   "id": "cf9f3f908e9f"
-  },
-  {
    "titulo": "Auxilio de transporte en Colombia para 2027: ¿Quiénes pueden recibirlo y a cuánto dinero equivale?",
    "resumen": "",
    "imagen": "",
@@ -209,59 +253,15 @@
    "id": "02f16d8a5c5c"
   },
   {
-   "titulo": "Frustran ataque terrorista con un camión bomba detectado en Cumbal, Nariño: 'Una tragedia evitada', dijo el presidente Abelardo De La Espriella",
-   "resumen": "El presidente Abelardo De La Espriella explicó que el vehículo se desactivó en el corregimiento de Chiles.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/20/6b280a5f7bdcd.r_d.356-175-1.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/frustran-ataque-terrorista-con-un-carro-bomba-detectado-en-cumbal-narino-se-evito-una-tragedia-dijo-el-presidente-abelardo-de-la-espriella-3610763",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "“Me escopolaminaron, me abusaron y me robaron”: joven denunció brutal agresión en Bucaramanga",
+   "resumen": "Un preocupante caso de presunta intoxicación con escopolamina, hurto, abuso y agresiones físicas fue denunciado por Daniel Mateus, quien asegura haber sido víctima de delincuentes en Bucaramanga, después de la final del…",
+   "imagen": "https://caracol.com.co/resizer/v2/2LGMWVUDTZETNPW33UY7KMP6VM.png?auth=3facafeacb3b2b9d96817ef76b446c35e0c6fc41156adb46629bf295323559b6&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/21/me-escopolaminaron-me-abusaron-y-me-robaron-joven-denuncio-brutal-agresion-en-bucaramanga/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-20T18:58:37Z",
-   "id": "cf18c2b6312c"
-  },
-  {
-   "titulo": "Player Page",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdVFVekZodmdjZUl0OXVfTUZlX0tqNWo4MmplQ0NIZGJsOWE1R3hveXJwU0hGSUlfRnZMSUh2Vm45ZW5CNzhnRVVWVDRJaFV6dDBPS3FYVUhQUXNHU2E2a2MwQ0g3YzVENDFkZDdENDFqS1hWbkFnSlBETmN0eGJxM0NwMHYyVzZIUElqVnRWU1VvNE1yQ09ORUJZZWV0UQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-20T18:38:53Z",
-   "id": "e66bf6683d4a"
-  },
-  {
-   "titulo": "Medellín suspenderá el pico y placa desde el 23 de diciembre hasta el 11 de enero del próximo año: así regirá la medida en la capital de Antioquia",
-   "resumen": "Se aplicará tanto para carros particulares como para motocicletas debido a una caída de hasta el 21 % en el flujo vehicular.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2023/04/03/642ad20e91b5b.png",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/medellin-suspendera-el-pico-y-placa-desde-el-23-de-diciembre-hasta-el-11-de-enero-del-proximo-ano-asi-regira-la-medida-en-la-capital-de-antioquia-3610754",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T16:38:57Z",
-   "id": "ea179eecd76a"
-  },
-  {
-   "titulo": "Robo frustrado y una balacera en Siloé, ladera de Cali: las víctimas habrían herido por disparos a dos sospechosos y la Policía indaga origen de armas",
-   "resumen": "Las autoridades analizan videos del sector para identificar a quienes dispararon y verificar si contaban con permiso para portar armas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/03/27/69c74eeb517cd.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/robo-frustrado-y-una-balacera-en-siloe-ladera-de-cali-las-victimas-habrian-herido-por-disparos-a-dos-sospechosos-y-la-policia-indaga-origen-de-armas-3610747",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T16:11:24Z",
-   "id": "3ae6833111df"
-  },
-  {
-   "titulo": "Derriban mediante implosión simultánea los edificios Laureles y Ana Pilar, en el sur de Cali: ya son 33 estructuras demolidas tras el terremoto",
-   "resumen": "Con estos dos derribos de hoy, la ciudad suma 33 edificaciones demolidas de un total de 125 inmuebles que cuentan con autorización.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/20/6b27f64f13366.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/derriban-mediante-implosion-simultanea-los-edificios-los-laureles-y-ana-pilar-en-el-sur-de-cali-ya-son-33-estructuras-demolidas-tras-el-terremoto-3610750",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-20T16:05:15Z",
-   "id": "b946825e4f82"
+   "fecha": "2026-12-20T17:11:50Z",
+   "id": "63377136c35a"
   },
   {
    "titulo": "Policía de Santander captura a costarricense con 170 frascos de ketamina en un bus",
@@ -286,6 +286,17 @@
    "id": "8b6e004dc371"
   },
   {
+   "titulo": "Player Page",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGQxVGNDckdiZDAyaWZjUUhDOV96aURsclFFV09ZNlNhN0prclZrelRSbzZJbnJ5NklmMUVPdUhGMUF6bnF5WWtWRlQ2N0cwZ3VCbHJoaGdRRHFRdlp3YXEzSEhZWE1tUjhRRm1wRkxfQ1NkOFlINFdTemNkZmZ2ZVc0ajdpMEYtbHZYRVhvWDd1N2NjSDdnOVV1Y0FveGVFdnJtOGxEVGliel9WNERRejAwUFc3OHFkUklqNUttTVdaLXM?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-20T15:16:19Z",
+   "id": "e66bf6683d4a"
+  },
+  {
    "titulo": "Las autoridades incautaron más de 100 frascos de ketamina en Santander: capturaron a un costarricense en un bus",
    "resumen": "",
    "imagen": "",
@@ -297,26 +308,15 @@
    "id": "85af2ba8b413"
   },
   {
-   "titulo": "RCN Radio",
+   "titulo": "Tren Navideño en Boyacá 2026: precios, recorrido y horarios para disfrutar los alumbrados de esta temporada",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ3I2MURmUXZXY1lzQTFueUlOX0pueU9TcEJ0WnE5QjRmc0JQV1BfUUtVc0dHcUxOVmJ6TE43eHJHVC11MHNQdklVSy1HclVuOWdXUFdPWEVRV1FLVXdKN1BzWW0zaGxhWW5xemhxVFFoa3lDdmpTZHJ1aWM1MGJZUUplcHl2cl9qeFlBd1REeGk3bWtHT0hISFZWb0daLUNGcEJqcjZrZGFLYXFiUFliZnhWQXBabGVLNnJYR1FqZ0pnOVE?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHhnZndZOTFES3RwQnJxTkItbmZYNFFjUWdtSVpmV0FwOGhOeG1qVHlGRUlja1RyNGs5ckUteENpV2c3bnlGM19wblc2dGtLVTNEelVRTFZ3cU1NTUo3ZlBCdnFJaUpiSWQtYUZIa181Tmxfb2RVeloxODNnUElmYWNTUlFjdGRLNzh3ZHEzanl3bUZPOUV2Y2Jwak52MGF2N3YzRW5PRDZ6QjhOVVNwbDc1eHlCTTI2eGI3OWszWG5veU1hVWZlSTk4MnFNOEEyeUs4YjN0d01FMVpt?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-20T04:30:42Z",
-   "id": "480277a57d6e"
-  },
-  {
-   "titulo": "Cortes de luz en Bogotá y Cundinamarca este domingo 20 de diciembre del 2026: barrios afectados y horarios",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUEJzNmRhUmFuVEVQMzMwOVlGNFBpNno0dGxIRFVLeVBRWVpoc1VqNXpYSGFUZGVNclZaZ0QwSlVqS1owTnlWTkV6UHV1RndPbThfOHFaYlBIekNZeFF0UHpLTWpJZC10MjZKamlYbHhzYmc1d3lVajJ2aGlGc3dYVGJHU2lEb1R0WkFOUXV2VFJnMEVQRlVkbXJySjY0WWRKMEY5TldwNU1Wdmk4ZzhyWnNmTzRPWEtOcmw4M21HbTE2cUVYenoxQmo2S20yVGl4?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-20T03:34:37Z",
-   "id": "590bfdf4118d"
+   "fecha": "2026-12-20T13:50:48Z",
+   "id": "a2f538bce989"
   },
   {
    "titulo": "Buscan desesperadamente a Jaime Nova tras ser víctima de una golpiza en San Gil",
