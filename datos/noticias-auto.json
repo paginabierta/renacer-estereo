@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T09:59:41Z",
+ "actualizado": "2026-12-23T17:17:48Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,15 +44,257 @@
  ],
  "noticias": [
   {
-   "titulo": "Campesinos y víctimas de Puerto Rico, Meta, recibieron títulos como propietarias de sus tierras",
-   "resumen": "Después de cuatro décadas de espera, 477 familias campesinas de Puerto Rico, Meta , recibieron los títulos que las acreditan legalmente como propietarias de 11.964 hectáreas. La directora de la Agencia Nacional de…",
-   "imagen": "https://caracol.com.co/resizer/v2/GSG3BA2JI5FRVNVCQ5R64DBVXQ.jpeg?auth=7abf71794faa591081b313c4e4a11b9264a4fdb3d71da8b02b48367deb144a4e&smart=true&width=1600&height=1313",
-   "enlace": "https://caracol.com.co/2026/12/23/campesinos-y-victimas-de-puerto-rico-meta-recibieron-titulos-como-propietarias-de-sus-tierras/",
+   "titulo": "Gobierno denuncia presuntas irregularidades en reparto judicial del caso Yahir Acuña en Sucre",
+   "resumen": "Desde la Casa de Nariño, la exmagistrada Cristina Lombana, quien ahora se desempeña como Secretaria de Transparencia de la Presidencia de la República ha solicitado a las autoridades revisar el reparto judicial en el…",
+   "imagen": "https://caracol.com.co/resizer/v2/L4KSKKBFSVFA7O2VEFMTIESFEU.jpg?auth=99a197a1e6081eb02f8cb0f8d268f93c59ad5a38de41ab7e100eb09fc6464667&smart=true&width=1344&height=756",
+   "enlace": "https://caracol.com.co/2026/12/23/gobierno-denuncia-presuntas-irregularidades-en-reparto-judicial-del-caso-yahir-acuna-en-sucre/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-23T08:25:32Z",
-   "id": "f879b5fb9ce6"
+   "fecha": "2026-12-23T17:10:15Z",
+   "id": "61d51407b069"
+  },
+  {
+   "titulo": "Tragedia en Santander: madre de 51 años y una de sus hijas gemelas, de 16, murieron en accidente de tránsito en la vía San Gil-Bucaramanga",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYnZXdW1EOTc5WWtnVnhmX3l1d2x6RE1XX19jeG9fSVprMGQyRWNXaFhKampPNDd3MUFMdnhia0NCX0EtT0RoR1puR2g2Rm9waU04a3FzcndTWXRsYmZIMnpsS1hMWXkwMFVOV0dVam0yUnBKdTN4YmFnRGhqUW5FSmQ5M2taNUFhNHV0UHg2TWVQYXBES05nOHZIdXdvM083cUNnMlhjeWJSU2c2WFRPR1RWNEttMUlwbU1NcTZLWUxLdVZjR1BNVWMzTXV3eE1UVmFzMlJ2dy1tT25lQ2ltWFVxLU50NUdzWUx6Zm9hN3JTdWE3RVRyM2dHVlBsVllnZk9TMzBXTGVlQWkzTE94b2s2Yk9yd29hVHJWT9IBogJBVV95cUxPMnp2R3YzYl8zbDNGaThmdXJ5THFvTGVfOFAwMzVNNU1kR28wT01VQlJuLWlRcWRhSkpvRG03SzYzeGYyVGJfSlpVdUJBcGc3bm9mQjdFVWQ3dXdQZTRER3liVUNOcURhc3dTT0lGZENMZHZMZEQ0V0QyZDBVWG8ydFFwMlMwNmx2bU45YmphNk12TDRmVUVlekJtZF8tSDV4NHE0ZjBZcjV1bVZVbDhBdkxaLUNNRUFEM01iSkVrLXJVX0tOUlJyYTNVaWtjTzRMZzMtS09yTVdkelVjcE00NnBrOF83TnZOMENaV2FDdUtMLWdQQ3VnWGJNclk4YURjWUNCOWFVY2szVzFhRUZNc29NZ0YwamFXTUxlOEFRSGpodw?oc=5",
+   "medio": "El Tiempo",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T17:06:37Z",
+   "id": "4783212f1cc2"
+  },
+  {
+   "titulo": "Habló adulta mayor que enfrentó a un colado que atacó al guarda del MIO en Cali con un arma blanca: ‘Lo está matando, yo voy ya a defender al viejito’",
+   "resumen": "Gloria Rivas aseguró haber sentido rabia, pero nada de miedo, cuando intervino porque aquel vigilante estaba herido durante una brutal agresión.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2a670d172b6.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/hablo-adulta-mayor-que-enfrento-a-un-colado-que-ataco-al-guarda-del-mio-en-cali-con-un-arma-blanca-lo-esta-matando-yo-voy-ya-a-defender-al-viejito-3611458",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T17:02:59Z",
+   "id": "6d8b50a9d5ad"
+  },
+  {
+   "titulo": "Restricciones en vía nacional afectan viajes entre Cúcuta y Ocaña en vísperas de Navidad",
+   "resumen": "La operación del transporte intermunicipal entre Cúcuta y Ocaña se vio afectada por las restricciones en la carretera nacional Cúcuta-Sardinata, donde los daños registrados en el sector La Colorada, en jurisdicción de…",
+   "imagen": "https://caracol.com.co/resizer/v2/AEXSFJTFTFGR5JEWFW2SN2DVFY.jpg?auth=4824c7cdd6ff73142c4fc898798d6625e3a840045ba43ecfcc1e351f78bf57c5&smart=true&width=1280&height=814",
+   "enlace": "https://caracol.com.co/2026/12/23/restricciones-en-via-nacional-afectan-viajes-entre-cucuta-y-ocana-en-visperas-de-navidad/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T17:02:38Z",
+   "id": "a5dd9875fdb4"
+  },
+  {
+   "titulo": "Reunión De La Espriella-cúpula militar: pidieron rodar cabezas por contrato de drones para Ejército",
+   "resumen": "Se llevó a cabo una reunión en la Casa de Nariño entre el presidente Abelardo De La Espriella y la cúpula militar en la que se pidió que “rodaran cabezas” por los cuestionamientos a dos procesos de contratación de…",
+   "imagen": "https://caracol.com.co/resizer/v2/FMAL6H43WZA4LKSVU7U5UCXK6U.jpg?auth=0b3e79286c4dd936d32649b2c2b9dccab6475518bc6346fed696173fead232dd&smart=true&width=1024&height=682",
+   "enlace": "https://caracol.com.co/2026/12/23/reunion-de-la-espriella-cupula-militar-pidieron-rodar-cabezas-por-contrato-de-drones-para-ejercito/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:58:15Z",
+   "id": "e6b398b3a267"
+  },
+  {
+   "titulo": "Dumek Turbay pide jóvenes y centrales para el regreso de Real Cartagena a la A",
+   "resumen": "El alcalde de Cartagena, Dumek Turbay , se refirió a la conformación del plantel de Real Cartagena para su regreso a la primera división del fútbol colombiano en 2027. El mandatario aclaró que no participa en la…",
+   "imagen": "https://caracol.com.co/resizer/v2/A5RAL6KLENFXPPH5HG4S2XDMXM.jpg?auth=077f162d47818d6acf4ed226530ba5d01328fb0af33dab075fc862a37b565e91&smart=true&width=859&height=483",
+   "enlace": "https://caracol.com.co/2026/12/23/dumek-turbay-pide-jovenes-y-centrales-para-el-regreso-de-real-cartagena-a-la-a/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:53:35Z",
+   "id": "e5ff3ba4d86b"
+  },
+  {
+   "titulo": "Clase parlamentaria pide audiencia con el alcalde de Cúcuta",
+   "resumen": "Los parlamentarios por Norte de Santander pidieron al alcalde de Cúcuta Jorge Acevedo una reunió urgente para discutir otra forma de contemplar obras para la ciudad y no a través de valorización. El senador por el…",
+   "imagen": "https://caracol.com.co/resizer/v2/RL5TF2KSM5HRJJOPXOJ3NZOBOM.jpg?auth=211001698bfc23a5ade8e139b41dd5abda3a5f4d57767257bc42809f44b52691&smart=true&width=960&height=960",
+   "enlace": "https://caracol.com.co/2026/12/23/clase-parlamentaria-pide-audiencia-con-el-alcalde-de-cucuta/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:52:34Z",
+   "id": "a72ca930b7ce"
+  },
+  {
+   "titulo": "Impuesto vehicular 2027 en Colombia: Estos son los nuevos rangos y tarifas que deberán pagar los propietarios de carros",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMlBkMlo4aFRoT1hVMnJkMGp0VjhKUHlocG9sZWJMcy1MSUxhNVZJQmhEWVBmNjNuMWNYaThJX01ocGdlSGVzRmFzOW1raWp3UVZjR0F4WkpPXzlmN1lIdHZoWFpsS09rOXhocjhLZTUyWm1HWFlNMzRlUUg5WjN4STdHVjdkc0VKeC1XVUlpMy11VmdRdGg0dFZ1TDJIQ2xUWmZRc2YtRUpGQnB4WW5yZ0ZjRHVJbDE2NTNnaTB3eWFNTUlJcFp3Zm5ucElyVFMxWUpWbjB2NTRTNTQ3ME9BekRNSHhFcnMtVDU1NVR3?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:50:39Z",
+   "id": "156fa46c8f1e"
+  },
+  {
+   "titulo": "Cartagena no permitirá la venta de puestos ni sillas en el Malecón del Mar el 31 de diciembre",
+   "resumen": "La Alcaldía de Cartagena no permitirá la venta de puestos ni sillas en el Malecón del Mar durante la noche del 31 de diciembre, anunció el alcalde Dumek Turbay. Quienes quieran despedir el año en ese sector podrán…",
+   "imagen": "https://caracol.com.co/resizer/v2/MYJR4CEOUJHBNE5XZDEQSTD4IQ.jpg?auth=53b713d711241ec09be48c70a5dd39cc6f755546559a9dd8840e9234bb38c95d&smart=true&width=547&height=365",
+   "enlace": "https://caracol.com.co/2026/12/23/cartagena-no-permitira-la-venta-de-puestos-ni-sillas-en-el-malecon-del-mar-el-31-de-diciembre/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:46:51Z",
+   "id": "2e8cc0b91039"
+  },
+  {
+   "titulo": "Retiran al director de Adquisiciones del Ejército en medio de polémica por compra de drones",
+   "resumen": "El teniente coronel Héctor Fabián Domínguez Ledesma fue retirado de la Dirección de Adquisiciones del Ejército Nacional, a raíz de las actuaciones de la Procuraduría General de la Nación, a las que Caracol Radio les ha…",
+   "imagen": "https://caracol.com.co/resizer/v2/XTTROOQFSJCMVDMV4TNLLOVUOE.jpg?auth=cde94a604e14820945d9d0d4b9e4c29821b2e93ea493e41a2f6394c568c705cb&smart=true&width=5826&height=3953",
+   "enlace": "https://caracol.com.co/2026/12/23/retiran-al-director-de-adquisiciones-del-ejercito-en-medio-de-polemica-por-compra-de-drones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:43:36Z",
+   "id": "b8b0317a0d1f"
+  },
+  {
+   "titulo": "“Saquen a Cartagena de esa discusión política, la ciudad está llena”: Dumek Turbay, Alcalde de Carta",
+   "resumen": "El alcalde de Cartagena, Dumek Turbay , aseguró que la ciudad registrará entre el 27 de diciembre y el 12 de enero el mayor flujo de visitantes que ha tenido. El mandatario anunció además que, a comienzos de 2027…",
+   "imagen": "https://caracol.com.co/resizer/v2/ZGAFY4UABFEFJFOQ33GJH3ICHM.jpg?auth=c93b9fff3299c8ff7b70c86dd258c5f451c981a4acf4eeb03a46b8a7eaf65aad&smart=true&width=720&height=539",
+   "enlace": "https://caracol.com.co/2026/12/23/saquen-a-cartagena-de-esa-discusion-politica-la-ciudad-esta-llena-dumek-turbay-alcalde-de-carta/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:43:31Z",
+   "id": "29481dd4958a"
+  },
+  {
+   "titulo": "Accidente en la vía Panamericana en Cauca: la hipótesis del aparatoso siniestro que deja por lo menos dos muertos y decena de heridos de bus escalera",
+   "resumen": "Entre los lesionados hay varios menores de edad; las autoridades investigan lo sucedido a la altura del peaje de Mondomo.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bf79247b34.r_d.1458-423-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/accidente-en-la-via-panamericana-en-cauca-la-hipotesis-del-aparatoso-siniestro-que-deja-por-lo-menos-dos-muertos-y-decena-de-heridos-de-bus-escalera-3611487",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:36:29Z",
+   "id": "4b5d2ff8a242"
+  },
+  {
+   "titulo": "Grave accidente de chiva que se volcó en la vía Panamericana, sobre el sector de Mondomo, en el norte del Cauca: reportan varios heridos y fallecidos",
+   "resumen": "Habitantes pidieron ambulancias para atender lesionados tras el volcamiento del bus escalera este miércoles cerca del peaje Cachimbal.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2bf495c0c1a.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/grave-accidente-de-transito-en-la-via-panamericana-sobre-el-sector-de-mondomo-norte-del-cauca-reportan-varias-personas-heridas-y-fallecidas-3611482",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T16:26:14Z",
+   "id": "3494acabb1b2"
+  },
+  {
+   "titulo": "Los curiosos regalos para los animales del Zoológico de Cali en Navidad: así reaccionaron venados, un cóndor, titíes, un puma, un jaguar y una nutria",
+   "resumen": "Elaborados artesanalmente con materiales reciclados y alimentos propios de cada especie, los obsequios navideños buscan romper la rutina diaria.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2be7dbda5d1.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/los-curiosos-regalos-para-los-animales-del-zoologico-de-cali-en-navidad-asi-reaccionaron-venados-un-condor-tities-un-puma-un-jaguar-y-una-nutria-3611443",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:55:51Z",
+   "id": "1ab452cbb852"
+  },
+  {
+   "titulo": "'Óscar Barreto' o 'Mauricio', jefe del frente 57 abatido en Valle: su rastro de sangre por las Farc, el Eln, una traición y el impacto por su muerte",
+   "resumen": "Cayó en la Operación Defensor en Pradera. Su muerte desarticula la cúpula de una facción que recaudaba hasta $ 500 millones mensuales en extorsiones.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2bd2e1111b0.r_d.1299-305-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/oscar-barreto-o-mauricio-jefe-del-frente-57-abatido-en-valle-su-rastro-de-sangre-por-las-farc-el-eln-una-traicion-y-el-impacto-por-su-muerte-3611422",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:31:20Z",
+   "id": "9143e52e645e"
+  },
+  {
+   "titulo": "Patrullera fue condenada a 12 meses de prisión tras agredir a mayor de la Policía en Chocó durante inspección de rutina: el caso que provocó sanción",
+   "resumen": "El pasado 14 de diciembre, el Tribunal Superior Militar y Policial resolvió la apelación presentada por la defensa.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/03/06/69ab0c2f43716.r_d.868-388-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/patrullera-fue-condenada-a-12-meses-de-prision-tras-agredir-a-un-superior-en-choco-por-comentario-sobre-su-presentacion-personal-y-disposicion-laboral-3611436",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:23:00Z",
+   "id": "4f879b55b0d0"
+  },
+  {
+   "titulo": "A 30 ascienden los quemados con pólvora en Nariño y 10 son menores de edad: este es el municipio de la región con más lesionados en diciembre",
+   "resumen": "El Instituto Departamental de Salud de Nariño reporta un incremento del 30 % en los casos frente a la temporada anterior.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/13/6b1e95dfe325e.r_d.158-202-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/a-30-ascienden-los-quemados-con-polvora-en-narino-y-10-son-menores-de-edad-este-es-el-municipio-de-la-region-con-mas-lesionados-en-diciembre-3611454",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:20:02Z",
+   "id": "90faa6f36ee4"
+  },
+  {
+   "titulo": "Pico y placa en Bogotá: Así funcionará la medida durante el 24 y 31 de diciembre de 2026",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGdRRGlMMDd5YlZzdjlLeDRmLXZHZ3RwUXZJMWJmUXpsLWVoY3BDa2R6alM5QUZIS0xRX3d6dEJCTlFBaUpBU0Q2cjdNUUdqczVEWUgyYVZyeHF5bmY3cWtyS2dPV2xoYS1QZWpLd1BTblRkcjJKcGlXWkhCOUFnellBeTJzYzJoQUtUZHNaV2p3R1dBLWl2YlllRmd0eHJ2b2J4dmhNdURSUHUyUlpzNkQ3UXBJR3c0RUcxRWlVeHFXdUx0?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:07:14Z",
+   "id": "5326409f4ab7"
+  },
+  {
+   "titulo": "Nueva réplica de Puerto Colombia a Barranquilla por disputa limítrofe del corredor: niega traslado catastral y advierte posibles sanciones",
+   "resumen": "La Alcaldía porteña asegura que, así como Barranquilla, también recibió una copia de la información catastral y pidió intervención de la Procuraduría.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/05/06/681a962672ea4.r_d.177-448-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/nueva-replica-de-puerto-colombia-a-barranquilla-por-disputa-limitrofe-del-corredor-niega-traslado-catastral-y-advierte-posibles-sanciones-3611451",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T15:01:00Z",
+   "id": "4bc817caa956"
+  },
+  {
+   "titulo": "Estos son los horarios de atención de los bancos en Navidad y Año Nuevo en Colombia",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpjYXhVdmN2NXU1X1QwbnE5VzI2N3owLU5mNUhYbFBHR3RIWjNuaHA3T0xXOFFsOXFHSGI1Y2E4SVd6eVNzSEJRMWRlQjBtSDd1S0I4bF9nYVBJcmNwcHdIa1dBeXFOenpkcmRKRXR2WEVCLUJQeDNINkhvYkM1Wi1VeUQ0TzM1MGVVTEk3LVB1MGxqOGVGYnhSREg5R3hSUHhHWkJ4VDRPc21TTU1QNFlaRFQ2MVZ1RnlUa3l5QQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-23T14:13:02Z",
+   "id": "79ab0cef8a97"
+  },
+  {
+   "titulo": "Impactante accidente de tránsito en Santander quedó en video: dos motos chocaron de frente y uno de los conductores murió",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTXdOenYtYjNyTlFWUk8ycHRhRVFpZ1NlZy1CNi1LU05oZmpDaHdFNHQ1bGxDaWhZY1M3bUxuUW1Xc0tabGM4ZEZXZElGYThXQnVQV2hJOExyVFNMdUE4MlZjT2pEQWlXdlR1cnVYWHd5ai1WWDl4Y3A4Y21MU0xrU2s3RVFNZzFITXZ4NnIxYkM2TVNJVnJtdUhESG8yXy02c3lrMFRycUFMZTdpcUE2UHAxN2pHOXFEUXAydlJPNm51ME96Nl9OREIwcnVlUzhGdGljd2xlT05ZSEN2RHRTbHZMbE9mbGgwaUVDUnhvOHJnOEp4cVRESnhEZFRmOXlVclp3ZmlDZ2taU1U?oc=5",
+   "medio": "Revista Semana",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T13:12:25Z",
+   "id": "258c617a1513"
+  },
+  {
+   "titulo": "Tragedia vial: Dos accidentes dejan tres fallecidos y seis heridos en la vía Bucaramanga-San Gil",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUtTVFk0b3duVkw2d3VJN0pCbmlQUktWcENMdFdYajdFTnl1LS1MYk56SEZSQWExM0xyM1ZYSDZCRmg3Y2x0ZDNRcnFZc3QtakpVSEFFYmlBTTR1MnlLWUNwbmNCbUcya1FVeFRLd1JORDdJZnVWZ1NaMHlNbmM3MENPMzczWFBUNlgzZXc3MF9MREVtY18xRllzaklNZlZwX2RncWZQeEZ6MFB1Z2pHM3NnY0NoNkV0VzJIdFNYd3ZBbk9oYlloNHVWQ2PSAeABQVVfeXFMT0hrMHRIcnVBV0tFSnhrSW96ZVduRXlmamUzTXEyMWhVeENFSG9KNUIxQ0tMSmttMUdwWG1CLWZINzBMOFlkOVA2TU5MdWFVdy1JZ0JKOU1WMGVTZUg0NWtxcmRHXzRDd3VLejNZVDZOVC0yOFpqT05YdmQ2bnd3VVJEOEUwRF9BemdfVU13cjV3VWU0M1Nxb3l0TUFzQ1dZX2JSa3VoaURWV20xRjI3M2FhVE45Z201MlVic1hUd0d0MlR3SkN2UGloN3RyVFJ1alNCQzVYdjBBZDFaWmlrS24?oc=5",
+   "medio": "Caracol Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T12:29:35Z",
+   "id": "a8b2a5e35a0e"
+  },
+  {
+   "titulo": "Tres muertos y seis heridos en dos accidentes en la vía Bucaramanga–San Gil",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWhrUzM1OG15RFBEQ3pBYmxHSTI3YmtIQTAwd2VwenVxNVg0NzQxMkpSRjQyNFh6aWtYaXcwU3c4dHZWck9tOVBNQkFDZ1RhY1RvU3laUUlrd05idV9TaDA0VUV2a3h2eXd5UmtIczNHSEVjUFF0Z2d0RVgwOXJMeG4zaDF0WTdib01vOEdjNjJHNEEwLTJkaHhsWXFQWHVBVjltY3ZVTENVUUNNQi0ySHpjbk9PXzNnQnMyeVpnY0xsRC1hSERTc20yQmZRNTNLLWhONnk5WGXSAeYBQVVfeXFMTWlWeVA4UDlsdVRLVXVpTks4OGNucTFiZnhnQ0VvaXNqU2NxT3lEYWlHcDVmTzlJTnh4N0x2TGdFWDBWbHpVU0ZjUnNUMjNLeGQxamxIM1R1YzFoTTk0bS00V2RldWd6WURtMG56RFhmSzlYeTV0ank4TlhLN2pLX3VYTW8zYlN2V1l3cXdwR01KU1p2X0tRZnp5dnNUU0VETHZHMlB5b0VHckRlZHE5WWFsQktWQ3dnT3Y4NjFBVXFsdHk4YkN5a0E5TzRYcjB6M08zamFIQ3BCN1U5ZTh2YVUxVDN5SHc?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T10:36:28Z",
+   "id": "9d6f02294a6c"
   },
   {
    "titulo": "¿Desde qué edad puede un menor de edad viajar en moto como parrillero?: Esto dice la ley en Colombia",
@@ -66,83 +308,6 @@
    "id": "bd0f0f74132a"
   },
   {
-   "titulo": "Nuevo ataque con drones cargados de explosivos golpeó la estación de Policía de Arenal, en el sur de Bolívar, la noche del martes 22 de diciembre",
-   "resumen": "El alcalde Ramón Zayas aseguró que es el sexto ataque contra la sede policial y reclamó la intervención urgente de las entidades del Estado.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2b759b86857.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-con-drones-cargados-de-explosivos-golpeo-la-estacion-de-policia-de-arenal-en-el-sur-de-bolivar-la-noche-del-martes-22-de-diciembre-3611390",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T07:39:26Z",
-   "id": "c3f027125d50"
-  },
-  {
-   "titulo": "Expulsan del país a 160 ciudadanos extranjeros luego de operativos en Bogotá",
-   "resumen": "Según el último reporte entregado por Migración Colombia , en las últimas horas 160 extranjeros con 3.021 medidas correctivas fueron expulsados tras procedimiento de verificación migratoria en Bogotá. La entidad agregó…",
-   "imagen": "https://caracol.com.co/resizer/v2/QS6ACDHVVZHYHBFI2NG5SK4QTE.jpeg?auth=9356455067f4e10dbbd857043f2540504e57473d52b3db629b303975674b844d&smart=true&width=1034&height=1600",
-   "enlace": "https://caracol.com.co/2026/12/23/expulsan-del-pais-a-160-ciudadanos-extranjeros-luego-de-operativos-en-bogota/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T05:08:48Z",
-   "id": "6163565e799e"
-  },
-  {
-   "titulo": "Abatido “Óscar Barreto”, máximo cabecilla del Frente 57 “Yair Bermúdez” de la Segunda Marquetalia",
-   "resumen": "El Ejército Nacional ejecutó la ‘Operación Defensor’ en Pradera, Valle del Cauca , que dejó como resultado dos miembros abatidos del Frente 57 “Yair Bermúdez” de la Segunda Marquetalia ; entre ellos, su máximo…",
-   "imagen": "https://caracol.com.co/resizer/v2/BFAN2C7NWFBWNJJUGNYENKKRAI.png?auth=8cd3cc5801f7ec41243ac9e88164525ad7db0c1a7ebf2dce5c87ea40b8d23588&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/23/abatido-oscar-barreto-maximo-cabecilla-del-frente-57-yair-bermudez-de-la-segunda-marquetalia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T04:53:35Z",
-   "id": "b16f89c28522"
-  },
-  {
-   "titulo": "Bucaramanga celebró sus 404 años con la renovación del parque San Pío",
-   "resumen": "Como parte de las actividades de celebración de los 404 años de Bucaramanga, la alcaldía entregó las obras de recuperación del parque San Pío, un espacio emblemático de la ciudad que fue renovado con intervenciones de…",
-   "imagen": "https://caracol.com.co/resizer/v2/6UDXOSES55HHHI5T3PYNLD7PLI.jpg?auth=09793e88b8c48c703098ac748c91b7eff26acf50f4d444b8cf657f6c3c9df5bb&smart=true&width=1199&height=800",
-   "enlace": "https://caracol.com.co/2026/12/23/bucaramanga-celebro-sus-404-anos-con-la-renovacion-del-parque-san-pio/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T04:17:58Z",
-   "id": "d88a3ca51c56"
-  },
-  {
-   "titulo": "Arenal, en el sur de Bolívar, volvió a ser blanco de un ataque con drones",
-   "resumen": "Un nuevo ataque con drones acondicionados con explosivos fue reportado contra la estación de Policía de Arenal , en el sur de Bolívar. Según información conocida por Caracol Radio, este sería el sexto ataque contra esta…",
-   "imagen": "https://caracol.com.co/resizer/v2/TL5GT5YQJ5CKDGIZJRL2RK6RNQ.jpg?auth=a2535ed4356b6f33045494eb0bc8f2291da41f526b2deaf870788542a38144c2&smart=true&width=1200&height=800",
-   "enlace": "https://caracol.com.co/2026/12/23/arenal-en-el-sur-de-bolivar-volvio-a-ser-blanco-de-un-ataque-con-drones/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T03:20:19Z",
-   "id": "d3c5287f9d3e"
-  },
-  {
-   "titulo": "“Lo vi con mis ojos en el baño del Palacio consumiendo polvo rosado”: Angie Rodríguez sobre Petro",
-   "resumen": "La exdirectora del Departamento Administrativo de la Presidencia de la República (DAPRE), Angie Rodríguez , se refirió a la muerte del coronel Óscar Dávila y aseguró que varios integrantes de la Policía Nacional le…",
-   "imagen": "https://caracol.com.co/resizer/v2/KP4NA3LGRRA6XO63GSX5FMKSSE.png?auth=36a190bc53016874e69140d7d15f036301acfff931cd99f431aba862d4ac020f&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/23/lo-vi-con-mis-ojos-en-el-bano-del-palacio-consumiendo-polvo-rosado-angie-rodriguez-sobre-gustavo/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T02:38:43Z",
-   "id": "48bb7a219176"
-  },
-  {
-   "titulo": "Incendio forestal debajo del puente de La Flora en Bucaramanga movilizó a los Bomberos",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeTdGSG9sY2ZLaHF5ZzhxZkxTZEpic0RwTEU1TVM3RVFYN1c2OFlmS3FpWEt5SWo5WFp0SEIwZDQ3Q2tVVlFncmJnZHdBeVpZT2laeW1zUUpjZTg0bmRQdVJiSW50cV9VV3lBZURVQlRrV21sSE1SNkFTOFZRMS16MUF2XzBheFlNZC0ybzUwVGhaTDRGc0RjSzdVVXhZamV1QmxuUHdjd0Y2RC1Kc29nZVdxSnZzMi05QzN0RnhpS0pSczd4d3c?oc=5",
-   "medio": "Diario La Libertad",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T02:21:06Z",
-   "id": "1198601404c0"
-  },
-  {
    "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
    "resumen": "",
    "imagen": "",
@@ -154,103 +319,15 @@
    "id": "0132025a58d4"
   },
   {
-   "titulo": "Reportan la incineración de un bus en el Oriente de Antioquia",
-   "resumen": "La noche de este martes se reportó la incineración de un bus de servicio público en el Oriente de Antioquia de la empresa Sootransoda en la vereda San Miguel de Las Cruces del municipio de La Unión. Las autoridades de…",
-   "imagen": "https://caracol.com.co/resizer/v2/WMOSXYBXTRF65EPSQPQS6D3AIM.png?auth=9c379dd2ad6efced59ac1978899b249278f640416833a2851bc89019aab4607e&smart=true&width=318&height=423",
-   "enlace": "https://caracol.com.co/2026/12/23/reportan-la-incineracion-de-un-bus-en-el-oriente-ed-antioquia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9icTJyZWdnek5vaFFFa3dDOXpaZHZfRUJKQkIxWFlYVEwxLW5udTJia2RuZTJUTU5pUGdlaDNQMm1ZWlh4cHEw?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-23T01:41:38Z",
-   "id": "fb240f715a07"
-  },
-  {
-   "titulo": "Resultados Lotería Cruz Roja, Huila y MiLoto HOY 22 de diciembre 2026: último sorteo y premios",
-   "resumen": "La Lotería de la Cruz Roja lleva más de 60 años apoyando las labores humanitarias de la Cruz Roja en Colombia , siendo una entidad sin ánimo de lucro encargada de explotar, administrar y operar juegos de suerte y azar…",
-   "imagen": "https://caracol.com.co/resizer/v2/SJPCAKCBEBEONO3DN4XCX6K73U.png?auth=d1fc72c59171f62ff11272630fe1aba4f258732da29efaa16274dd9c8df032b0&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/23/resultados-loteria-cruz-roja-huila-y-miloto-hoy-22-de-diciembre-2026-ultimo-sorteo-y-premios/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:00:00Z",
-   "id": "cdaad5d25ed9"
-  },
-  {
-   "titulo": "Padre rompe en llanto al reclamarle a su hijo detenido por un presunto robo en Cartagena: 'Yo ni duermo pensando en cómo darle un sustento'",
-   "resumen": "Entre lágrimas, el hombre recordó los sacrificios que ha hecho para garantizar el bienestar de su familia y lamentó la situación de su hijo.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2b19e6853d4.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/padre-rompe-en-llanto-al-reclamarle-a-su-hijo-capturado-tras-robar-en-cartagena-yo-ni-duermo-pensando-en-como-darle-un-sustento-3611354",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:00:00Z",
-   "id": "7e25ef3a17a6"
-  },
-  {
-   "titulo": "Un pedido de almuerzos y una exigencia de un 'cliente': las pistas del crimen de un dragoneante en Girón",
-   "resumen": "Varias llamadas telefónicas forman parte de las pistas para reconstruir el crimen. La víctima había recibido amenazas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2023/02/12/63e8ffd1b9690.r_d.487-346-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/santander/un-pedido-de-almuerzos-y-una-exigencia-de-un-cliente-las-pistas-del-crimen-de-un-dragoneante-en-giron-3611335",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T23:43:40Z",
-   "id": "ca22b1b73482"
-  },
-  {
-   "titulo": "Fatal choque entre dos motocicletas dejó un hombre muerto en Barrancabermeja: video captó el accidente",
-   "resumen": "La víctima fue trasladada al Hospital Regional del Magdalena Medio, donde murió debido a la gravedad de las heridas que sufrió en el siniestro.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2b00803e364.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/fatal-choque-entre-dos-motocicletas-dejo-un-hombre-muerto-en-barrancabermeja-video-capto-el-accidente-3611331",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T23:06:32Z",
-   "id": "eade4ddcd7b9"
-  },
-  {
-   "titulo": "Así se prepara Medellín para el éxodo navideño: controles en los principales corredores y más de 379.000 viajeros en las terminales",
-   "resumen": "Desde el 22 de diciembre habrá controles de embriaguez y transporte informal en salidas clave de la ciudad. Se esperan cinco días de alto flujo vial.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2b00abcf92c.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/asi-se-prepara-medellin-para-el-exodo-navideno-controles-en-los-principales-corredores-y-mas-de-379-000-viajeros-en-las-terminales-3611341",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T23:04:11Z",
-   "id": "64779a5ca35a"
-  },
-  {
-   "titulo": "Barranquilla asume la gestión catastral de más de 18.000 predios en Villa Campestre, Ciudad Mallorquín y el Corredor Universitario, según la Alcaldía",
-   "resumen": "El Distrito no cobrará sobretasa ambiental ni tasa bomberil; Puerto Colombia insiste en que el predial de 2027 se paga allá.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/11/6b1c5ef52e63e.png",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/barranquilla-asume-la-gestion-catastral-de-mas-de-18-000-predios-en-villa-campestre-ciudad-mallorquin-y-el-corredor-universitario-segun-la-alcaldia-3611328",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T22:29:13Z",
-   "id": "bf531e926032"
-  },
-  {
-   "titulo": "La Filarmónica de Cali se pone en modo Feria en este diciembre y cierra el año a ritmo de pura música 'plancha'",
-   "resumen": "Este sábado 26 de diciembre, la Orquesta interpretará 17 baladas de los años 60, 70 y 80 en el teatro Jorge Isaacs, incluida la emblemática 'Melina'.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2af253e5e61.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/la-filarmonica-de-cali-se-pone-en-modo-feria-en-este-diciembre-y-cierra-el-ano-a-ritmo-de-pura-musica-plancha-3611321",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T22:02:14Z",
-   "id": "0e2cb2012c2b"
-  },
-  {
-   "titulo": "El trágico final de ‘La Paraca’, la hija de Hernán Giraldo señalada de manejar las finanzas de ‘Los Pachencas’ en la Sierra Nevada de Santa Marta",
-   "resumen": "Gladys Giraldo Contreras murió a los 43 años tras permanecer varios días en UCI. Había sido capturada señaladas de integrar una red de extorsión.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2aef6b8c473.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-tragico-final-de-la-paraca-la-hija-de-hernan-giraldo-senalada-de-manejar-las-finanzas-de-los-pachencas-en-la-sierra-nevada-de-santa-marta-3611311",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T21:56:02Z",
-   "id": "09cb6c61b44b"
+   "fecha": "2026-12-23T01:21:39Z",
+   "id": "480277a57d6e"
   },
   {
    "titulo": "Bogotá activa descuentos en la factura de energía: así funcionará el nuevo programa que beneficiara a más de 2.000 familias",
@@ -286,37 +363,15 @@
    "id": "e66bf6683d4a"
   },
   {
-   "titulo": "Ofertas de empleo en Bogotá hasta el 24 de diciembre del 2026: Así puedes acceder a las vacantes disponibles",
+   "titulo": "33 municipios de Santander están en alerta roja por incendios forestales",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVNqc2Z3Q0RfOVFWYk11WmZjRjVrUUFfUjBpRHg3RzZJTVpBS3laZjBkaG5XdUtsMzZZZllQMEFOZUhHQ0M0TkhJa1J2c042NDFxMjNIQk1RdG1PNTByYnVFR01LbUpBYmd0dmxLZnpKYVBJNi05Wm1fN05uakpMdlJxcnd3RGdhendESHRtRS1PQ1o1Sjg3RXF1bjl6NEd1NXBhdTFtMnhfMXRkOFRNaTVuZG5Wd3daQkR5YnQ0aHUwU2F0WVV4ckdWVFlFdHI0VVFUZXZtQ01KOEpfOUIw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T16:56:19Z",
-   "id": "85fe7654d735"
-  },
-  {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGNVSElYWjd6bndiRk5CQzQzMzdtRW80WkpfQXpSVVNEaDN5TklxY3VObV93c2x2SjU2QjRuN3JNU29TcFN5ZmRxS25FSWh6bXZFcVlaOHhybk1CTlIwNWxrVWtiMWdvTUdtaDN5UmY4YzBhQ1pFNjBhbWVFRER1TFc1cHZ2VFZDMG94UTQtSmlQbkE?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T14:44:17Z",
-   "id": "480277a57d6e"
-  },
-  {
-   "titulo": "Alcaldía de Bogotá suspende reversible de la avenida La Esperanza y afectará viajes desde cuatro municipios",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUjdFWG1RRXFEZkNpOW5paU1lM3RteDFhY3JuYU81U2ktc29WeGFrV1FiS0tqT01HX1VobEZhZFVWd0d2WEJGcXdsTVBzU19JeEZhLUNKUkRRLUZPa1l3Y2RRYk00dVF5MjI2aEtUdkpkeDl5SWF6SzVuVWRfSm1aanpGeFQ3YUdIZ2FzdjlURF9kNFdjYWdKMGhqaHk0VHdLVUJPQmFwMVIxWnViZHZQUkdvMkdJNmtScmQ4R1V3c0tyRW1mY2RELTFfZTEyakc0UXdiVmlEUloyWUNidWxv?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T14:28:46Z",
-   "id": "3b3b22888710"
+   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdThGcm1GOV9EREEwXzQyZ0pqX0ZyYXFEZlYwQVVMS2NWZUJvM0xlT0d0amcyM3haSDUydWNqbGxRQ1lwcUJmQUVXSXZ4Wi1RamgxTVBXWWMxQ3k1OW1tdVRQdnpWeTZZY2l5MjFfU1lQWUZDMVR1Y3JNM2pqejAtZUtxd0xrbzUwWHBPbU5Hdks0dEtPNkVCYWZyTQ?oc=5",
+   "medio": "Yariguíes Stereo",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-22T15:51:21Z",
+   "id": "8b6e004dc371"
   },
   {
    "titulo": "Más de 120 mil propietarios pagaron valorización en Bucaramanga y la obra no arranca: ¿Qué pasará con el dinero?",
@@ -506,17 +561,6 @@
    "id": "e7b446f2fd08"
   },
   {
-   "titulo": "Clima en San Vicente, Santander por horas",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYlRJdUdiVS1JN1BoTzJOOHN3aVE4TkQ3aFZvY3BTSnJOSFo5UEJSQVFQVUhYS3haRF8xakQ0aWs5ZXZlSml2VjJDbzlBMFlWOUtOQWxJQXhrT3owYk96cElqNWxINWhyMjF5UjIweUw4OWlydVRRM2hSUnV3eWFBTTZvOWhjUnJFZVZIRy11cjl5MjFJMktMUw?oc=5",
-   "medio": "SpaceRef",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-21T12:36:28Z",
-   "id": "2284d4c61d12"
-  },
-  {
    "titulo": "Policía destapa el engaño detrás de una extorsión con videos íntimos en Santander: hombre es enviado a la cárcel",
    "resumen": "",
    "imagen": "",
@@ -537,39 +581,6 @@
    "region": "Santander",
    "fecha": "2026-12-20T20:26:38Z",
    "id": "02f16d8a5c5c"
-  },
-  {
-   "titulo": "Policía de Santander captura a costarricense con 170 frascos de ketamina en un bus",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zRDllRVdkU2QxVjZVcE16ZXo5aThNaVlhTTBhUmJHWGhpQk1kdWcxVUNFQi0wZFV2UENZUk8zQ1psVmpEX3NnelRqT1EyQV9rQXMtSHBUVmxRMVVxUDQ5dUVLZUVyUnBOaTJ4cFQ2d3gxa01JZ0FUczZsSElkQQ?oc=5",
-   "medio": "CRprensa.com",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-20T15:28:15Z",
-   "id": "1e417498b34f"
-  },
-  {
-   "titulo": "33 municipios de Santander están en alerta roja por incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdThGcm1GOV9EREEwXzQyZ0pqX0ZyYXFEZlYwQVVMS2NWZUJvM0xlT0d0amcyM3haSDUydWNqbGxRQ1lwcUJmQUVXSXZ4Wi1RamgxTVBXWWMxQ3k1OW1tdVRQdnpWeTZZY2l5MjFfU1lQWUZDMVR1Y3JNM2pqejAtZUtxd0xrbzUwWHBPbU5Hdks0dEtPNkVCYWZyTQ?oc=5",
-   "medio": "Yariguíes Stereo",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-20T15:19:53Z",
-   "id": "8b6e004dc371"
-  },
-  {
-   "titulo": "Las autoridades incautaron más de 100 frascos de ketamina en Santander: capturaron a un costarricense en un bus",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZGNNcS1jX0pGb1BIX19RQXlIQ1dLUkFZaFdhd1h4dHUxY3JrNFNKVWVwTHYwdVV2Z3FRZ1IyWXBTNjZPQ2hJN09rblFnUGdsajJUd2hSaUtIbDd5cnhWTEZEY2UyaWhYdkZDOTh5TWhJeXVjcDNXMHJ6R3BhZW1HNi1xRWc5OENDaWU3dW5TVmJ0MDNfUlFnUm5FUnNPWmdtWDJvV0wta3dDbW1BMTYtOW93REZHaTRHYzlvODE2OUZ5WHVEMmJ6YTExZlBzRmpCbXJXUEpKb1NCRzB6eFlsVUpVY2pzdDVQQlVV0gGGAkFVX3lxTFBlWkVlcWRURnJJLTRFbnFFaXN3VjRlMWpJOGdBSHFxYlA3aS0wM2NNZ1RaUDU1NHBiSW4xNF9JdE5EejJnOXZFOWF3MG9jUURJX0xjQjBFZGw1TFBSR2lMSGZoLWtOM3pGNlF0ZlNRTkhQUUFhQW9VZUctdmF6TjB4c2oyaG9mZ29XV1dNUThhZ0h1bmFBMU9ycGxTdXhETENoc25LZmdhS3VxalBaTEY0MG9FbjFxSll5cXlmT2FSc3Nyd3RPVnBKcWQ3V3JpSjRZUlpxcmNKWWVWbkdXbGZXSVJ1RXNaNmFvTlpZMTJ4WnVNNjNYUVFCR2x5V0tJV0tsajYyMHc?oc=5",
-   "medio": "Infobae",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-20T14:25:40Z",
-   "id": "85af2ba8b413"
   }
  ]
 }
