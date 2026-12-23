@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T02:20:50Z",
+ "actualizado": "2026-12-23T09:59:41Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,6 +44,17 @@
  ],
  "noticias": [
   {
+   "titulo": "Campesinos y víctimas de Puerto Rico, Meta, recibieron títulos como propietarias de sus tierras",
+   "resumen": "Después de cuatro décadas de espera, 477 familias campesinas de Puerto Rico, Meta , recibieron los títulos que las acreditan legalmente como propietarias de 11.964 hectáreas. La directora de la Agencia Nacional de…",
+   "imagen": "https://caracol.com.co/resizer/v2/GSG3BA2JI5FRVNVCQ5R64DBVXQ.jpeg?auth=7abf71794faa591081b313c4e4a11b9264a4fdb3d71da8b02b48367deb144a4e&smart=true&width=1600&height=1313",
+   "enlace": "https://caracol.com.co/2026/12/23/campesinos-y-victimas-de-puerto-rico-meta-recibieron-titulos-como-propietarias-de-sus-tierras/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T08:25:32Z",
+   "id": "f879b5fb9ce6"
+  },
+  {
    "titulo": "¿Desde qué edad puede un menor de edad viajar en moto como parrillero?: Esto dice la ley en Colombia",
    "resumen": "",
    "imagen": "",
@@ -51,74 +62,96 @@
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-23T02:15:58Z",
+   "fecha": "2026-12-23T08:15:58Z",
    "id": "bd0f0f74132a"
   },
   {
-   "titulo": "Parqueaderos bajo la lupa: el robo de vehículos y autopartes en Bogotá enciende las alarmas",
-   "resumen": "Dejar un vehículo en un parqueadero debería representar tranquilidad. Sin embargo, en Bogotá algunos ciudadanos están encontrando sus automóviles desaparecidos, desvalijados o sin partes después de pagar por un servicio…",
-   "imagen": "https://caracol.com.co/resizer/v2/CNVLIH5MPJAM3N7CFHFYZTGUUI.jpg?auth=d95d120b35548dc34d3f611c74f3fc12e2ca1d27d1e5176e0ff1c8c18f0f0a02&smart=true&width=4288&height=2848",
-   "enlace": "https://caracol.com.co/2026/12/23/parqueaderos-bajo-la-lupa-el-robo-de-vehiculos-y-autopartes-en-bogota-enciende-las-alarmas/",
+   "titulo": "Nuevo ataque con drones cargados de explosivos golpeó la estación de Policía de Arenal, en el sur de Bolívar, la noche del martes 22 de diciembre",
+   "resumen": "El alcalde Ramón Zayas aseguró que es el sexto ataque contra la sede policial y reclamó la intervención urgente de las entidades del Estado.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2b759b86857.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-con-drones-cargados-de-explosivos-golpeo-la-estacion-de-policia-de-arenal-en-el-sur-de-bolivar-la-noche-del-martes-22-de-diciembre-3611390",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-23T07:39:26Z",
+   "id": "c3f027125d50"
+  },
+  {
+   "titulo": "Expulsan del país a 160 ciudadanos extranjeros luego de operativos en Bogotá",
+   "resumen": "Según el último reporte entregado por Migración Colombia , en las últimas horas 160 extranjeros con 3.021 medidas correctivas fueron expulsados tras procedimiento de verificación migratoria en Bogotá. La entidad agregó…",
+   "imagen": "https://caracol.com.co/resizer/v2/QS6ACDHVVZHYHBFI2NG5SK4QTE.jpeg?auth=9356455067f4e10dbbd857043f2540504e57473d52b3db629b303975674b844d&smart=true&width=1034&height=1600",
+   "enlace": "https://caracol.com.co/2026/12/23/expulsan-del-pais-a-160-ciudadanos-extranjeros-luego-de-operativos-en-bogota/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-23T02:05:43Z",
-   "id": "714611fa9456"
+   "fecha": "2026-12-23T05:08:48Z",
+   "id": "6163565e799e"
   },
   {
-   "titulo": "Ofertas de empleo en Bogotá hasta el 24 de diciembre del 2026: Así puedes acceder a las vacantes disponibles",
+   "titulo": "Abatido “Óscar Barreto”, máximo cabecilla del Frente 57 “Yair Bermúdez” de la Segunda Marquetalia",
+   "resumen": "El Ejército Nacional ejecutó la ‘Operación Defensor’ en Pradera, Valle del Cauca , que dejó como resultado dos miembros abatidos del Frente 57 “Yair Bermúdez” de la Segunda Marquetalia ; entre ellos, su máximo…",
+   "imagen": "https://caracol.com.co/resizer/v2/BFAN2C7NWFBWNJJUGNYENKKRAI.png?auth=8cd3cc5801f7ec41243ac9e88164525ad7db0c1a7ebf2dce5c87ea40b8d23588&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/23/abatido-oscar-barreto-maximo-cabecilla-del-frente-57-yair-bermudez-de-la-segunda-marquetalia/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T04:53:35Z",
+   "id": "b16f89c28522"
+  },
+  {
+   "titulo": "Bucaramanga celebró sus 404 años con la renovación del parque San Pío",
+   "resumen": "Como parte de las actividades de celebración de los 404 años de Bucaramanga, la alcaldía entregó las obras de recuperación del parque San Pío, un espacio emblemático de la ciudad que fue renovado con intervenciones de…",
+   "imagen": "https://caracol.com.co/resizer/v2/6UDXOSES55HHHI5T3PYNLD7PLI.jpg?auth=09793e88b8c48c703098ac748c91b7eff26acf50f4d444b8cf657f6c3c9df5bb&smart=true&width=1199&height=800",
+   "enlace": "https://caracol.com.co/2026/12/23/bucaramanga-celebro-sus-404-anos-con-la-renovacion-del-parque-san-pio/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T04:17:58Z",
+   "id": "d88a3ca51c56"
+  },
+  {
+   "titulo": "Arenal, en el sur de Bolívar, volvió a ser blanco de un ataque con drones",
+   "resumen": "Un nuevo ataque con drones acondicionados con explosivos fue reportado contra la estación de Policía de Arenal , en el sur de Bolívar. Según información conocida por Caracol Radio, este sería el sexto ataque contra esta…",
+   "imagen": "https://caracol.com.co/resizer/v2/TL5GT5YQJ5CKDGIZJRL2RK6RNQ.jpg?auth=a2535ed4356b6f33045494eb0bc8f2291da41f526b2deaf870788542a38144c2&smart=true&width=1200&height=800",
+   "enlace": "https://caracol.com.co/2026/12/23/arenal-en-el-sur-de-bolivar-volvio-a-ser-blanco-de-un-ataque-con-drones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T03:20:19Z",
+   "id": "d3c5287f9d3e"
+  },
+  {
+   "titulo": "“Lo vi con mis ojos en el baño del Palacio consumiendo polvo rosado”: Angie Rodríguez sobre Petro",
+   "resumen": "La exdirectora del Departamento Administrativo de la Presidencia de la República (DAPRE), Angie Rodríguez , se refirió a la muerte del coronel Óscar Dávila y aseguró que varios integrantes de la Policía Nacional le…",
+   "imagen": "https://caracol.com.co/resizer/v2/KP4NA3LGRRA6XO63GSX5FMKSSE.png?auth=36a190bc53016874e69140d7d15f036301acfff931cd99f431aba862d4ac020f&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/23/lo-vi-con-mis-ojos-en-el-bano-del-palacio-consumiendo-polvo-rosado-angie-rodriguez-sobre-gustavo/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-23T02:38:43Z",
+   "id": "48bb7a219176"
+  },
+  {
+   "titulo": "Incendio forestal debajo del puente de La Flora en Bucaramanga movilizó a los Bomberos",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVNqc2Z3Q0RfOVFWYk11WmZjRjVrUUFfUjBpRHg3RzZJTVpBS3laZjBkaG5XdUtsMzZZZllQMEFOZUhHQ0M0TkhJa1J2c042NDFxMjNIQk1RdG1PNTByYnVFR01LbUpBYmd0dmxLZnpKYVBJNi05Wm1fN05uakpMdlJxcnd3RGdhendESHRtRS1PQ1o1Sjg3RXF1bjl6NEd1NXBhdTFtMnhfMXRkOFRNaTVuZG5Wd3daQkR5YnQ0aHUwU2F0WVV4ckdWVFlFdHI0VVFUZXZtQ01KOEpfOUIw?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeTdGSG9sY2ZLaHF5ZzhxZkxTZEpic0RwTEU1TVM3RVFYN1c2OFlmS3FpWEt5SWo5WFp0SEIwZDQ3Q2tVVlFncmJnZHdBeVpZT2laeW1zUUpjZTg0bmRQdVJiSW50cV9VV3lBZURVQlRrV21sSE1SNkFTOFZRMS16MUF2XzBheFlNZC0ybzUwVGhaTDRGc0RjSzdVVXhZamV1QmxuUHdjd0Y2RC1Kc29nZVdxSnZzMi05QzN0RnhpS0pSczd4d3c?oc=5",
+   "medio": "Diario La Libertad",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T02:21:06Z",
+   "id": "1198601404c0"
+  },
+  {
+   "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRLRkgtQm1DX0ZmdzdNWXZ3Z1JaTDJsZF9GWkdOSzVaUGE5NFhVWTNUbXVtTFhRWDhuLTBucVdNZEZhVG1UVHc5M19rZWpmcmRlT01Gc0FVZmQtY3V5bUo5R1Z6ZjZKREt2ZkF0aXVpbTk2bldnc3RDUjhCVVNycU5qSXR2blRFSnZHZ0Q2MVlyR0UzRWlfRU1qSjJVWDY4MTE3SDJudGlBeno5NnNZYl80YlFpRG1LR09wMHZSUjlXclE?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-23T01:56:19Z",
-   "id": "85fe7654d735"
-  },
-  {
-   "titulo": "Murió Clint Eastwood, reconocido actor y cineasta estadounidense, a los 96 años",
-   "resumen": "Murió Clint Eastwood, el actor y cineasta estadounidense conocido por películas como ‘Harry el sucio’ y ‘El bueno, el malo y el feo’. Tenía 96 años. Noticia en desarrollo. Escuchar Caracol Radio EN VIVO:",
-   "imagen": "https://caracol.com.co/resizer/v2/H53SKHAVUVB7NBIYMZUGXO7L2A.jpg?auth=61ee9c5923f2e7f17a44536cf7c9b209db4cd0e3c1b96a001f24af56b544eb39&smart=true&width=2000&height=1500",
-   "enlace": "https://caracol.com.co/2026/12/23/murio-clint-eastwood-reconocido-actor-y-cineasta-estadounidense-a-los-96-anos/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:54:35Z",
-   "id": "8281db700580"
-  },
-  {
-   "titulo": "Traslado de la copia de la base catastral genera nuevo choque entre Barranquilla y Puerto Colombia",
-   "resumen": "Nuevo enfrentamiento entre los alcaldes de Barranquilla y Puerto Colombia en el marco del diferendo limítrofe. Entérese de lo que pasa en Barranquilla y el Atlántico: quiero ser parte del grupo de noticias en WhatsApp…",
-   "imagen": "https://caracol.com.co/resizer/v2/3TASCJTCH5CRHFHYHGSJ7OQZD4.png?auth=33395da4424fb5d13f17716c8d91a8c1a9328508a09a92bf63c96b922dea9a1f&smart=true&width=643&height=481",
-   "enlace": "https://caracol.com.co/2026/12/23/traslado-de-la-copia-de-la-base-catastral-genera-nuevo-choque-entre-barranquilla-y-puerto-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:49:34Z",
-   "id": "a2c487b26434"
-  },
-  {
-   "titulo": "Calendario de Millonarios en la Liga 2026-1: repase acá los partidos del semestre",
-   "resumen": "El fixture completo de la Liga Colombiana para Millonarios ya quedó definido. El estreno del Embajador será frente a Once Caldas, en condición de visitante, mientras que su primer partido en El Campín será contra…",
-   "imagen": "https://caracol.com.co/resizer/v2/QJDHZZLS5ZFOZEB4BWVNITZ2YA.jpg?auth=2da16dfcb0f6cbd6765aa6b5f4cb500d7712e478ed1fe8b34a1093e3e8472fb7&smart=true&width=900&height=600",
-   "enlace": "https://caracol.com.co/2026/12/23/calendario-de-millonarios-en-la-liga-2026-1-repase-aca-los-partidos-del-semestre/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:45:27Z",
-   "id": "819febc5245f"
-  },
-  {
-   "titulo": "Cartagena proyectó cerrar diciembre con una ocupación hotelera cercana al 65 %",
-   "resumen": "La hotelería de Cartagena proyecta cerrar diciembre de 2026 con una ocupación cercana al 65 % , en medio de una temporada de fin de año marcada por las reservas de última hora y decisiones de viaje que los turistas…",
-   "imagen": "https://caracol.com.co/resizer/v2/4XVVNKMV75CDJMHJZYH3RO3LNU.jpg?auth=11f15a716fe9f33d16cd50c128fda4ed5936f1cea23b699bd7a5b90373d33b5b&smart=true&width=1600&height=900",
-   "enlace": "https://caracol.com.co/2026/12/23/cartagena-proyecto-cerrar-diciembre-con-una-ocupacion-hotelera-cercana-al-65/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:43:32Z",
-   "id": "8cbde0cc827e"
+   "fecha": "2026-12-23T01:44:01Z",
+   "id": "0132025a58d4"
   },
   {
    "titulo": "Reportan la incineración de un bus en el Oriente de Antioquia",
@@ -132,26 +165,15 @@
    "id": "fb240f715a07"
   },
   {
-   "titulo": "INVÍAS adjudicó contrato para el nuevo puente peatonal del INEM",
-   "resumen": "El INVÍAS adjudicó por más de $12.470 millones la construcción del nuevo puente peatonal del INEM . Las obras iniciarán el próximo año y se espera que entre en funcionamiento a finales del 2027. Fue adjudicado al…",
-   "imagen": "https://caracol.com.co/resizer/v2/NA76SG45FJCGRFT6PAOI3DHNJI.jpeg?auth=0a5d6a50ed87ec7ef7a2fef59c381fb356de3ffdabc9ed407b7e8afd0ad4888a&smart=true&width=1280&height=854",
-   "enlace": "https://caracol.com.co/2026/12/23/invias-adjudico-contrato-para-el-nuevo-puente-peatonal-del-inem/",
+   "titulo": "Resultados Lotería Cruz Roja, Huila y MiLoto HOY 22 de diciembre 2026: último sorteo y premios",
+   "resumen": "La Lotería de la Cruz Roja lleva más de 60 años apoyando las labores humanitarias de la Cruz Roja en Colombia , siendo una entidad sin ánimo de lucro encargada de explotar, administrar y operar juegos de suerte y azar…",
+   "imagen": "https://caracol.com.co/resizer/v2/SJPCAKCBEBEONO3DN4XCX6K73U.png?auth=d1fc72c59171f62ff11272630fe1aba4f258732da29efaa16274dd9c8df032b0&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/23/resultados-loteria-cruz-roja-huila-y-miloto-hoy-22-de-diciembre-2026-ultimo-sorteo-y-premios/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-23T01:41:00Z",
-   "id": "a07df1d1b3cf"
-  },
-  {
-   "titulo": "General Wilson Martínez asumió como nuevo comandante de la Infantería de Marina",
-   "resumen": "El mayor general Wilson Mauricio Martínez Londoño asumió el mando de la Infantería de Marina de la Armada Nacional durant e una ceremonia militar realizada en Cartagena, Bolívar, presidida por el segundo comandante de…",
-   "imagen": "https://caracol.com.co/resizer/v2/EKY47JOMORCVRE27VFGDJXHRIM.jpeg?auth=3fb60c31bf9af98958ff8fa71fe5b1721573478c380e75af02ff7927f64763b0&smart=true&width=2560&height=1706",
-   "enlace": "https://caracol.com.co/2026/12/23/general-wilson-martinez-asumio-como-nuevo-comandante-de-la-infanteria-de-marina/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-23T01:05:52Z",
-   "id": "be42e9cc7bc0"
+   "fecha": "2026-12-23T01:00:00Z",
+   "id": "cdaad5d25ed9"
   },
   {
    "titulo": "Padre rompe en llanto al reclamarle a su hijo detenido por un presunto robo en Cartagena: 'Yo ni duermo pensando en cómo darle un sustento'",
@@ -242,17 +264,6 @@
    "id": "7908b3d993a3"
   },
   {
-   "titulo": "Alcalde de Cali busca a adulta mayor que defendió a guarda del MIO durante una agresión con arma cortopunzante: 'Queremos hacerle un reconocimiento'",
-   "resumen": "La mujer tomó un palo de trapeador junto con un objeto de limpieza más pequeño y comenzó a golpear al responsable del ataque.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a670d172b6.r_d.434-756-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/alcalde-de-cali-busca-a-adulta-mayor-que-defendio-a-guarda-del-mio-durante-una-agresion-con-arma-cortopunzante-queremos-hacerle-un-reconocimiento-3611244",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-22T21:54:51Z",
-   "id": "e196f64dfa2c"
-  },
-  {
    "titulo": "Santander, en alerta roja por riesgo de incendios forestales",
    "resumen": "",
    "imagen": "",
@@ -264,14 +275,36 @@
    "id": "8a5b93539bf0"
   },
   {
-   "titulo": "RCN Radio",
+   "titulo": "Player Page",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZlZLajJSUEJ2RVB3ZzdIbWRVYlNsc1FFcXNXS0o1RXdHRm0yclRyWjF2R210MThrVExyaUNoZnRGQ3hxQy15RS1LTG5IX0t3Szk4dVBORVNtcHNESHRESkRBNzVQNFlsWEV0ck5TZ213U2lIWTZyQ1Bya01icXRpOTMxRlRIYW1kRUZsVUNEb2Fva0s5ZU9MQmtBZFVSMXN1YWhsd1I4S2I5QlNpd0taa2VCdkZKY01Va3h0TnJZU2VQTEJMYTlCblFJaUI0TDg?oc=5",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMWt1alNpaVh0TGFKaFI3dUx1UWhzY1lOTk5qcGFpNVRFdHpYQlREOEs5WThDM3NZcDRLTVlQYVdkbnlRaWY5c3ZpbXVBcTNiNEt2LTVUMm01ZnVLVmJib2pUR3V5eVg1SkJNd3RsZjVWUU5nMThXWXdBLWVnMWl5N01wYUt2S2hhZUNySXRHMGpxTjQ?oc=5",
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-22T16:29:28Z",
+   "fecha": "2026-12-22T20:35:43Z",
+   "id": "e66bf6683d4a"
+  },
+  {
+   "titulo": "Ofertas de empleo en Bogotá hasta el 24 de diciembre del 2026: Así puedes acceder a las vacantes disponibles",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYVNqc2Z3Q0RfOVFWYk11WmZjRjVrUUFfUjBpRHg3RzZJTVpBS3laZjBkaG5XdUtsMzZZZllQMEFOZUhHQ0M0TkhJa1J2c042NDFxMjNIQk1RdG1PNTByYnVFR01LbUpBYmd0dmxLZnpKYVBJNi05Wm1fN05uakpMdlJxcnd3RGdhendESHRtRS1PQ1o1Sjg3RXF1bjl6NEd1NXBhdTFtMnhfMXRkOFRNaTVuZG5Wd3daQkR5YnQ0aHUwU2F0WVV4ckdWVFlFdHI0VVFUZXZtQ01KOEpfOUIw?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-22T16:56:19Z",
+   "id": "85fe7654d735"
+  },
+  {
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGNVSElYWjd6bndiRk5CQzQzMzdtRW80WkpfQXpSVVNEaDN5TklxY3VObV93c2x2SjU2QjRuN3JNU29TcFN5ZmRxS25FSWh6bXZFcVlaOHhybk1CTlIwNWxrVWtiMWdvTUdtaDN5UmY4YzBhQ1pFNjBhbWVFRER1TFc1cHZ2VFZDMG94UTQtSmlQbkE?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-22T14:44:17Z",
    "id": "480277a57d6e"
   },
   {
@@ -363,17 +396,6 @@
    "id": "281c4e783f2e"
   },
   {
-   "titulo": "Más de 540 soldados refuerzan la seguridad en Santander durante la temporada de Navidad",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1Rha0VQeDc0QnpyODQ0SUNlazc2X1Jmc2pteTBfZmJNTUZXeGQtekE5dGo5RGdjVUVXaHNuWDQtS01EYmQ5UnNUbXdacG94S2RZQ3JWSlQ1OHR4ZlZNOFJuMVF6MlVXd25zV2NSR1pmQ2VHYWZzZ3Y5VWh3a2k2UGRtRFhhWFlVSjJsMU4zRkpSMUROZjZuY3oxQkhXZHJXanVzaWRWbk1YUDlrNXV4aGJudkluQQ?oc=5",
-   "medio": "Ejército Nacional de Colombia",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:54:39Z",
-   "id": "bc4f254f7184"
-  },
-  {
    "titulo": "Una profesora, siete estudiantes y una montaña de botellas: la historia que inspira en Santander",
    "resumen": "Niños, docentes y familias de Oiba lograron aprovechar cerca de siete toneladas de residuos que dejaron de contaminar el ambiente.",
    "imagen": "https://www.vanguardia.com/resizer/v2/WLUATTACHVAYZDVYIESUGJA5BM.jpeg?auth=14486d58a69ee4867fd5bca53095d6d31e2d6928fb96b8a62c09693ed5d3355a&smart=true&width=900&height=600",
@@ -440,17 +462,6 @@
    "id": "99dcbb87d364"
   },
   {
-   "titulo": "El pequeño rincón de Santander que pocos conocen y es perfecto para hacer senderismo: enamora con cascadas y pozos cristalinos",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZTNlU0JKWHlUWHRjLVRVQ0RoNjZ3ZGhyZlZ1ZFBKOExsTi1mMnZtQXI0WXEzaWM2NWNPU1dJQVJwREx4MGYyeHNBOW12MzVXQ2N2SGJlMFZ4Nm10ZnprbWloNm5rVTRNdWJfZE5paGxYUzdBRUxHQ0JmZW1obEVWYWxKcnNUaFNtdGZfQUlTVzB6N0RpR1Y2bGJybTJtTjVCdXZPRWNNX0U3M1RXVjd5U2lERk1hUUlEdmRYeEdHN1ZmMjBGbVozaldMVzRfM09fMWl5UFA2QWtGSlJQVVUtUmRMLVowcmlJYktZZm9JY3dZc0lsU0RtQlluQTg4dExYWHJr?oc=5",
-   "medio": "Revista Semana",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:18:45Z",
-   "id": "accc3b125e8f"
-  },
-  {
    "titulo": "Bucaramanga cumple hoy 404 años, la ‘Ciudad Bonita’ que llena de orgullo a su gente",
    "resumen": "Expedicionarios hallaron un territorio lleno de nacimientos de agua y así lo bautizaron. Conozca los relatos que guarda el archivo de Vanguardia.",
    "imagen": "https://www.vanguardia.com/resizer/v2/OW2QALD3WVH3HMP2FUSUE6XCSM.jpg?auth=d833f9288a00bb9c8bf3ffede6dcd506629b8fc408219583b1be96a68c9a1db5&smart=true&width=900&height=600",
@@ -460,39 +471,6 @@
    "region": "Santander",
    "fecha": "2026-12-22T11:57:56Z",
    "id": "0f730327df11"
-  },
-  {
-   "titulo": "Impuestos en Bogotá 2027: Estas son las fechas que se deben tener en cuenta para pagar con descuento estas obligaciones tributarias",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcUFvM2N5ajNZdW9HbmlSNEhrbE9qek5TUFpjMUlnTndsb04xUFQ0RlA0aFN1aTlad2JZYURIMzdLTk9NTVJnUW1iUHU1MjhCUzExZjVyR3VYY1hyallUREprX1piYzlhWjRocHhZc04xQjdLVGJTekNjNXJzenFJM3huVWw1VjJBUll2TzZ0RXhvTHdWLUwzRlRCWkRVdmFsUU9rWUY2MWVUWUladlZUdzlZMU9uck1weWpqWFZtQTVrb2lndDJXOXNScmR1dTNVaGRBbTR0ZExrT3AxUmtfSlJ2anVpcWRzNXZ6RUhsTkM2VGpPZEZmb1loWFNXdw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T09:54:00Z",
-   "id": "c2ad89f9d27d"
-  },
-  {
-   "titulo": "Los Originales: Resumen No 3 del año 2026",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZEFsUjRsSnp2dEJRcDBXUDd5VzBaUEYtVUd4UXd0Nl80SFJmeUZ0Nk00OUktSkE2WkFoYmU5SVRHX2FOdUYtUkJaRm1PZ0RHeF96VWtSQ2tZbzBkWmlybjg2QTk5c3ZscjVhZGdLOWxQV0tOQTlnWktLdFROQUw1cmg5OFV5TWcyTDJRUjZucXExLThXaXNqRw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T09:05:18Z",
-   "id": "d780c19b5726"
-  },
-  {
-   "titulo": "Emily en París se despide y celebramos la Navidad con grandes historias",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVDctTWZ4dnI5bS1QLTZtZTVjZjItZ19YVEh3eHNqU0VyajNEUUh5YUtkTEcyWjdEb2Njd3phT0lyTW91OEdPRkJrVS1HdUxUN0ZWa1VXSE9wTnZ4WWpMLTNuUlJSNnZHNTJxdG1QMHgtTWtrM282YnZLa2p0THhuRG55Vzh3UHppMGRlNG10QS1jV1VHd0JBR3pPM2s4NDlZUUFMYzlBbl82SlJpd0swcktxWEFSb2ttQ0t2WjN4OA?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-22T09:03:55Z",
-   "id": "40080e86283e"
   },
   {
    "titulo": "Lotería del Tolima: resultado del sorteo del lunes 21 de diciembre de 2026",
@@ -506,37 +484,15 @@
    "id": "b5fe65df8539"
   },
   {
-   "titulo": "Pautips se coronó ganadora de MasterChef Celebrity Colombia 2026 el 20 de diciembre. Conozca cómo fue la final y el mensaje que le dedicó Claudia Bahamón.🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+   "titulo": "Incendio en el piso 9 de un conjunto residencial en Bucaramanga: Bomberos atienden la emergencia",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSnRlYTVJbnhfXzM0MGNvcXRULU9SZXRpQ2lHZ2lJQWxnaERTSUtEMThpM3NuVjJmb3RUa2VVazYxc0hnMlpPUXhueGZhRXN6WUdTd1o2eEJBcWtJSlBJVDZwMWhycDN6QnR2b3U4Vkw2NjNfZF9Za041cElicnBUajNXQXAxY09VWXIzNmVVVFhVVjJQNXBJNmFhSWJHZHF2NG5Jdk9pbHhGZnR5dWI3Z1ZLbDJJbFZSWHhsM3RaZzdEYnRCS1dlT0pjZGtlU0REUWlKakY0VmFhdDRweVcyNXY0Q24zSWRV?oc=5",
-   "medio": "Facebook",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTHpheUZrQllJMFE1TEFPQy10SnFldWxxQ1lBdC1QQTZEVTZMNFZMWVF6M1BNa0pTSjBBVlhXLW5nU05hNjU5cUtnb0JCSEZCNk1xMzdsbVZvSFBDTE1YSGkwd0N5WldSQzc2enV5RjhlSzRDSTQzS2gxWDBOLVpOalA3Y2RXM1AzNVNUQVNSU005aVA1LVNraTJMRmd6MUZzXzdncElJS29fblFmZk1UMFY2YldNZjZuUmRVOTJaV0kyQlVIQ2gtQW90amRoM1c1ZGl4S0lfVkNIaVB4TmdZ0gHsAUFVX3lxTE5XMVVrWlpiXzU5WS01UlRscVd3YTNqaWZFUWowNEhPTEVIVFhsUDRWcE5mZml5M1ppekdPUkFnYnRyRG5oMUIwVXF3Nmlrc3lWeEhoNDdKNlFuV1hvSEFvSXNRLXliTzJMcjRsbVY5aVZOYzRCQjdiRHpmX3pKVlBjLU9QTTcyd0VveVRRRHBuTEVHTHh1TjN6cV8wb281c3NsakswYjhRdktjTC1uekw3eGhmc3BQRWFjR2o2d3RlaWJyNWxkcU1QUm45d2dxVDhlb2xpT1dLbHdrSkZTcXNMZXpoRTMzX3N3TTVq?oc=5",
+   "medio": "Blu Radio",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-21T19:20:15Z",
-   "id": "df1e4654ae5f"
-  },
-  {
-   "titulo": "¡Santander se está prendiendo! 58 municipios ya están en alerta roja por incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWR1N012WWtrbnR3RjkwWEF0UFFaMF9rbV94R1NHTmxqRUN6NmdtakdPeUUtdFRkQWxDX3NpVU5CNGhUbWoxOGE2QUZOdUlmTjVZUkpCNFpxdXFoU2cxcUN4Q0llakt2ZkkxUHhQX3NBcmxGNmZGU1ltTnFLckF6eDgzNUw5LWt4MzZIbEoxeFVseVI3SGxheg?oc=5",
-   "medio": "Minuto30",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-21T16:40:48Z",
-   "id": "929914dfbab9"
-  },
-  {
-   "titulo": "Alerta máxima en Santander: 79 de sus 87 municipios están en riesgo de incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMTRqQS02SjRYWWZiVTc3RWZ2RWYyOWloSjRoOEdNMzRmT0ZJRVRfUGNRVUs3VEY0S2ZKYlpscWdneG1sbUZoWU9JOEtJLTNQY21jenJ1c1VlZjR6YW42V2FneVV4ZklPa0dDeWw3U0F1S3FSTVdIdzA1Mi1BdTlvWm51RnRPQ3BiM3YzeUlMM2VxZ1p4X1lQTFU1UXNHMTlXdWl4OG16WlZvd0NhRkpwUXdZbDg2M2hoOE13bFVSVE0wRVFfN3BIWGtRS19IVGdvVXRBcFplUExfZ9IB3wFBVV95cUxOam8yS0VOdERxUXVUOGI4cUo4RkpmSVI4MktIOGtremlQSmNwRE1xM25nSXplbzd4NkdMN09UTHMtUWg3ZVBqV2Myb1BzYkRMNExMX05PNUluc3JWeXg3Q0pLcHdJbGM4WEZLc1MzR2pOVEtnZUZBcGV2NF9GYy1YeF9fbUtVTDdGd0tJeDZyZnh6aVMwWG5BU0VwcWlSZ1U1c0VOUm15VS1Vb3RiczRrbGVPVHRtWW9zTUg3NjdmSVg4d3M2UXotLWxoS3UtZHJjbjhoSGU5clVVZU5wQXlZ?oc=5",
-   "medio": "El Tiempo",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-21T15:11:19Z",
-   "id": "079a22f85ba5"
+   "fecha": "2026-12-21T22:35:56Z",
+   "id": "51683741dfe7"
   },
   {
    "titulo": "Aumenta el riesgo de incendios forestales en Santander: 58 municipios están en alerta roja",
@@ -550,6 +506,28 @@
    "id": "e7b446f2fd08"
   },
   {
+   "titulo": "Clima en San Vicente, Santander por horas",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYlRJdUdiVS1JN1BoTzJOOHN3aVE4TkQ3aFZvY3BTSnJOSFo5UEJSQVFQVUhYS3haRF8xakQ0aWs5ZXZlSml2VjJDbzlBMFlWOUtOQWxJQXhrT3owYk96cElqNWxINWhyMjF5UjIweUw4OWlydVRRM2hSUnV3eWFBTTZvOWhjUnJFZVZIRy11cjl5MjFJMktMUw?oc=5",
+   "medio": "SpaceRef",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-21T12:36:28Z",
+   "id": "2284d4c61d12"
+  },
+  {
+   "titulo": "Policía destapa el engaño detrás de una extorsión con videos íntimos en Santander: hombre es enviado a la cárcel",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUTFKTmIxZU9YcFUtUXNXWUkwclYzSnk0V24tSk4yQjlFUnRHVjZRZmM2SVN6Uk01SkxyUUMtUUc0djdtUVhLTUo0LWRTMXc4cUNvWmZTTDgyRFNjRUZiTU5LVmZjR05RUXNULV9NRk5VY1ZyOWU2SWZtYm1FOVhXaTVXaE9FbDlReEdqTXhzdkdqTU5kY3hFUVNTb184VlE2b2RnNXFsUEdMZkJMbFdpSUhmQkNBXzRwZk5IYWZJbkJRQl83aFhKdTRBa21oZV9KS21CYjJ0Z3lrWUtKRlE5VWZRaTZjTWszUGNVVzRkWHo2SVdTWVVaOVE3MzJIVXc?oc=5",
+   "medio": "Revista Semana",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-21T12:26:10Z",
+   "id": "cf2ccf4e6ad3"
+  },
+  {
    "titulo": "Bomberos controlan incendios forestales en Bucaramanga, Onzaga y Curití: hay 33 municipios en alerta roja en Santander",
    "resumen": "",
    "imagen": "",
@@ -559,6 +537,17 @@
    "region": "Santander",
    "fecha": "2026-12-20T20:26:38Z",
    "id": "02f16d8a5c5c"
+  },
+  {
+   "titulo": "Policía de Santander captura a costarricense con 170 frascos de ketamina en un bus",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zRDllRVdkU2QxVjZVcE16ZXo5aThNaVlhTTBhUmJHWGhpQk1kdWcxVUNFQi0wZFV2UENZUk8zQ1psVmpEX3NnelRqT1EyQV9rQXMtSHBUVmxRMVVxUDQ5dUVLZUVyUnBOaTJ4cFQ2d3gxa01JZ0FUczZsSElkQQ?oc=5",
+   "medio": "CRprensa.com",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-20T15:28:15Z",
+   "id": "1e417498b34f"
   },
   {
    "titulo": "33 municipios de Santander están en alerta roja por incendios forestales",
