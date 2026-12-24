@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T03:15:01Z",
+ "actualizado": "2026-12-24T10:31:29Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -12,10 +12,10 @@
   {
    "id": "provincia",
    "nombre": "Noticias de la provincia",
-   "ok": true,
+   "ok": false,
    "cantidad": 10,
-   "enlace": "https://news.google.com/rss/search?q=(Suaita+OR+%22Vado+Real%22+OR+Socorro+OR+%22San+Gil%22+OR+G%C3%A1mbita+OR+Oiba)+Santander+when:3d&hl=es-419&gl=CO&ceid=CO:es-419",
-   "error": ""
+   "enlace": "",
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   },
   {
    "id": "caracol",
@@ -37,99 +37,154 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 8,
+   "cantidad": 7,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "Cruz Roja: el médico que lidera la transformación humanitaria de la entidad en Bogotá y Cundinamarca",
-   "resumen": "Gabriel Camero Ramos encontró en el voluntariado una manera de ejercer su vocación de servicio y, en la presidencia de la Cruz Roja Colombiana Seccional Cundinamarca y Bogotá, la oportunidad de transformar esa…",
-   "imagen": "https://caracol.com.co/resizer/v2/AYYPTW2IKRAPLBPKQNVHU4YZFQ.jpeg?auth=883b4a0bfc4d7bf4ba382b045bc3ffef5649fd09de55cf5479c9ad79df4060dc&smart=true&width=1600&height=1066",
-   "enlace": "https://caracol.com.co/2026/12/24/cruz-roja-el-medico-que-lidera-la-transformacion-humanitaria-de-la-entidad-en-bogota-y-cundinamarca/",
+   "titulo": "Formulan cargos contra alcalde de Buriticá por presuntas irregularidades en alumbrado navideño",
+   "resumen": "La Procuraduría General de la Nación formuló pliego de cargos contra el alcalde de Buriticá, en el Occidente de Antioquia, José Luis Rodríguez Úsuga, y el entonces secretario de Planeación y Desarrollo Territorial, José…",
+   "imagen": "https://caracol.com.co/resizer/v2/D5OLN53QFVDUXOIYIBOD4ASLPM.jpg?auth=4a62b7b325aabb453243a8a1810efdf22ee1957fa88c370466bb700a287fdba1&smart=true&width=1000&height=667",
+   "enlace": "https://caracol.com.co/2026/12/24/formulan-cargos-contra-alcalde-de-buritica-por-presuntas-irregularidades-en-alumbrado-navideno/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T03:07:22Z",
-   "id": "aeeafd9d838f"
+   "fecha": "2026-12-24T10:23:02Z",
+   "id": "a9d73a6f7eaa"
   },
   {
-   "titulo": "Dos hombres permanecen desaparecidos en una mina de Hatillo de Loba, Bolívar",
-   "resumen": "Dos mineros permanecen atrapados tras un derrumbe registrado en una mina del sector Juana Sánchez , en jurisdicción de Hatillo de Loba , sur de Bolívar. Las labores de rescate continúan con el acompañamiento de la…",
-   "imagen": "https://caracol.com.co/resizer/v2/7TOC7TFICFB7RB6EHCJIL6J24E.jpeg?auth=20681cecab840ce6d4373eab033d7ac6a1d86bba4493374b0c1520732828f936&smart=true&width=1280&height=960",
-   "enlace": "https://caracol.com.co/2026/12/24/dos-hombres-permanecen-desaparecidos-en-una-mina-de-hatillo-de-loba-bolivar/",
+   "titulo": "¿Cuál es su deseo de Navidad?",
+   "resumen": "",
+   "imagen": "https://caracol.com.co/resizer/v2/NWGL7TPQ35DA7IQ6D2OF2PVG6M.jpg?auth=fb235bc5f7e4141ee2f7641b7f8bbb0725a48bf35738a39d7de0fdf10d6561f1&smart=true&width=2121&height=1414",
+   "enlace": "https://caracol.com.co/2026/12/24/cual-es-su-deseo-de-navidad/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T03:07:12Z",
-   "id": "5f2431ade5aa"
+   "fecha": "2026-12-24T10:09:55Z",
+   "id": "a2b2aa305d21"
   },
   {
-   "titulo": "Reconocido restaurante de carnes abrirá primera sede en Barranquilla : fecha de apertura y ubicación",
-   "resumen": "Barranquilla se prepara para recibir la primera sede de Andrés Carne de Res en la ciudad. La cadena de restaurantes anunció la apertura de un nuevo establecimiento que comenzará a operar el próximo 29 de noviembre, con…",
-   "imagen": "https://caracol.com.co/resizer/v2/EUXSUX7LSNH73MWC4XWWEV6IGU.png?auth=de62d9619fc2484af32b87052318ebf0881fcdfd10232f5ec5f72725670616dd&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/24/reconocido-restaurante-de-carnes-abrira-primera-sede-en-barranquilla-fecha-de-apertura-ubicacion/",
+   "titulo": "Valledupar estrena dos granjas solares que generarán energía para 34.000 hogares",
+   "resumen": "Dos nuevas granjas solares entraron en operación comercial en Valledupar , Cesar, con una capacidad conjunta de 39,8 megavatios y una generación estimada de 117,22 gigavatios hora al año , equivalente al consumo de…",
+   "imagen": "https://caracol.com.co/resizer/v2/CUHL7Z7C2FF7ZDQJ5GWISQIAV4.jpg?auth=980acbc786367cf8359205259bd4a8544df2538114f42f6dd6d557d055150216&smart=true&width=896&height=1098",
+   "enlace": "https://caracol.com.co/2026/12/24/valledupar-estrena-dos-granjas-solares-que-generaran-energia-para-34000-hogares/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T03:00:00Z",
-   "id": "41ed85a072f4"
+   "fecha": "2026-12-24T10:07:21Z",
+   "id": "cdaebc7f2a3d"
   },
   {
-   "titulo": "¿Tiene un billete roto? Le explicamos cómo cambiarlos y que requisitos debe cumplir en Colombia",
-   "resumen": "En ocasiones puede pasar que dentro del dinero en efectivo que tiene, se puede encontrar con un billete roto, rallado o incluso manchado . Es posible que, al entregar un billete en ese estado, se lo devuelvan pensando…",
-   "imagen": "https://caracol.com.co/resizer/v2/XJTRDSN4UNDTXLPX7BBPJM4EUM.jpg?auth=f45037dc529362b12431879506b99ff37b78086c9cfca1a1ff3ed433cd0d283e&smart=true&width=1046&height=465",
-   "enlace": "https://caracol.com.co/2026/12/24/tiene-un-billete-roto-le-explicamos-como-cambiarlos-y-que-requisitos-debe-cumplir-en-colombia/",
+   "titulo": "Terminal de Barranquilla espera movilizar 850 mil pasajeros en fin de año",
+   "resumen": "La Terminal de Transportes de Barranquilla proyecta movilizar más de 850.000 pasajeros durante la temporada de fin de año , lo que representa un incremento del 5 % frente a los 760.000 viajeros registrados durante el…",
+   "imagen": "https://caracol.com.co/resizer/v2/UBB4JMPD4JDYHKPAB5PCCJTC5A.jpg?auth=26ad323f5a52a1e0fee2ae7ac544282c821f6552334a99c72de4a16c86ce833d&smart=true&width=1536&height=864",
+   "enlace": "https://caracol.com.co/2026/12/24/terminal-de-barranquilla-espera-movilizar-850-mil-pasajeros-en-fin-de-ano/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T02:50:00Z",
-   "id": "95758d275194"
+   "fecha": "2026-12-24T09:38:03Z",
+   "id": "b33ce9167aee"
   },
   {
-   "titulo": "Fuerte enfrentamiento entre Rodallega y Risueño: “Tuviste una discusión con una leyenda”",
-   "resumen": "Hugo Rodallega y Jonathan Risueño , ex técnico del Deportivo Pasto y Patriotas, tienen una controversia cazada desde hace unos meses por cuenta de unas declaraciones polémicas que ha alimentado el técnico español. Luego…",
-   "imagen": "https://caracol.com.co/resizer/v2/FSFVMJZAI5DIXOCLUS2CEWGWQA.png?auth=dd8e7aea046ab076141315f333e4ee838737aae92ad127d971fb9a7e59b88640&smart=true&width=722&height=514",
-   "enlace": "https://caracol.com.co/2026/12/24/fuerte-enfrentamiento-entre-rodallega-y-risueno-tuviste-una-discusion-con-una-leyenda/",
+   "titulo": "Cruce entre Petro y Gobierno por video de presidente De La Espriella: “Quizás estás borracho”",
+   "resumen": "Una polémica surgió este miércoles por un video difundido en redes sociales en el que Abelardo De La Espriella aparece hablando sobre el episodio del video del expresidente Petro recibiendo dinero en bolsas negras . El…",
+   "imagen": "https://caracol.com.co/resizer/v2/5UOEWGPMHJHIZAMDWGFKINFZHY.jpeg?auth=4caf65b24d10e822f8cb03284d164f5833f0bc92316ca2b3c3bd0116a3a8b428&smart=true&width=2560&height=1931",
+   "enlace": "https://caracol.com.co/2026/12/24/cruce-entre-petro-y-gobierno-por-video-de-presidente-de-la-espriella-quizas-estas-borracho/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T02:30:48Z",
-   "id": "6a7d8d61c420"
+   "fecha": "2026-12-24T08:28:19Z",
+   "id": "4d8a84b53b3b"
   },
   {
-   "titulo": "¿Perdió su cédula? Estos son los pasos para reduperarla o solicitar el duplicado en 2026",
-   "resumen": "En ocasiones es posible perder la cédula por diferentes circunstancias. El problema es que no tener ese documento puede retrasar procesos urgentes o dificultarle la posibilidad de identificarse. La Registraduría…",
-   "imagen": "https://caracol.com.co/resizer/v2/JFBMV3RJJ5BHHIZNFC6CNEXSSM.png?auth=72a8f3e3dcca6dc248fcba851105ead437862e0ac8f485a9f9702f40e2d3c4d6&smart=true&width=1200&height=675",
-   "enlace": "https://caracol.com.co/2026/12/24/perdio-su-cedula-estos-son-los-pasos-para-reduperarla-o-solicitar-el-duplicado-en-2026/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
+   "titulo": "Pico y placa en Pereira este jueves 24 de diciembre de 2026: estos carros y motos tienen restricción en vísperas de Navidad",
+   "resumen": "La medida de movilidad se mantiene durante 14 horas continuas. Consulte las placas restringidas, los horarios y el calendario semanal.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/02/13/67ae9f4e6cbec.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-este-jueves-24-de-diciembre-de-2026-estos-carros-y-motos-tienen-restriccion-en-visperas-de-navidad-3611534",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-24T02:14:00Z",
-   "id": "18177c793c57"
+   "fecha": "2026-12-24T07:30:00Z",
+   "id": "12748f708aec"
   },
   {
-   "titulo": "Santa Fe asegura su base para 2027: estos son los jugadores que renovaron con el campeón",
-   "resumen": "Independiente Santa Fe comenzó a organizar su plantilla para 2027 y trabaja en la continuidad de varios jugadores que fueron importantes durante la última temporada. El equipo bogotano, que viene de conquistar la Liga…",
-   "imagen": "https://caracol.com.co/resizer/v2/ZQHMCUGIK5FE7FRQVSDMLWTBMU.png?auth=f3b3e86fba825e0931c85bb38b50da6fc7b4560e0edcc91b8791ef5573402342&smart=true&width=768&height=576",
-   "enlace": "https://caracol.com.co/2026/12/24/santa-fe-asegura-su-base-para-2027-estos-son-los-jugadores-que-renovaron-con-el-campeon/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
+   "titulo": "Pico y placa en Bucaramanga este jueves 24 de diciembre de 2026: la medida sigue en vísperas de Navidad y se suspende a partir del próximo lunes",
+   "resumen": "La restricción vehicular se mantiene durante 14 horas este jueves. Tránsito anunció su suspensión temporal para carros particulares desde el 28.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/11/6a7b4eef0af1c.r_d.274-349-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-este-jueves-24-de-diciembre-de-2026-la-medida-sigue-en-visperas-de-navidad-y-se-suspende-a-partir-del-proximo-lunes-3611531",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-24T02:09:37Z",
-   "id": "08fffe6f8d38"
+   "fecha": "2026-12-24T07:30:00Z",
+   "id": "352fc1c670c1"
   },
   {
-   "titulo": "Resultados Lotería del Valle, Manizales, Meta y Baloto HOY 23 de diciembre 2026: último sorteo",
-   "resumen": "La Lotería del Valle realiza su sorteo todos los miércoles a las 10:30 de la noche , mismo día de la Lotería de Manizales y la Lotería del Meta. Es importante destacar que, si el día cae festivo, se moverá al siguiente…",
-   "imagen": "https://caracol.com.co/resizer/v2/M7DEAKQLOVHS7OM6F47T3QQRX4.png?auth=598850352569c7c1394270d169abfcf1fdde84568dda00f41aab39d3662e6ae5&smart=true&width=1200&height=675",
-   "enlace": "https://caracol.com.co/2026/12/24/resultados-loteria-del-valle-manizales-meta-y-baloto-hoy-23-de-diciembre-2026-ultimo-sorteo/",
+   "titulo": "Pico y placa en Cali este jueves 24 de diciembre de 2026: la medida se mantiene en vísperas de Navidad; así opera la restricción",
+   "resumen": "La restricción vehicular continúa durante 13 horas. Conozca cuáles son los carros que no pueden circular, los horarios y las sanciones.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/27/66547c9eb48f3.r_d.349-213-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-este-jueves-24-de-diciembre-de-2026-la-medida-se-mantiene-en-visperas-de-navidad-asi-opera-la-restriccion-3611525",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T07:30:00Z",
+   "id": "ae1907e521ae"
+  },
+  {
+   "titulo": "Autoridades frustran atentado con tres artefactos explosivos en Neiva",
+   "resumen": "Las autoridades de Neiva informaron que la Policía Metropolitana , en articulación con el Ejército Nacional , lograron prevenir un acto terrorista que se pretendía llevar a cabo en el sur de la ciudad . Unos sujetos…",
+   "imagen": "https://caracol.com.co/resizer/v2/5AXX7BSNNZDO5JC4YHNXV2AINE.jpeg?auth=e52d39e1902396e68637396da0792f856bdd423cc1bd0c28b49dbcb6e681f6ca&smart=true&width=1600&height=886",
+   "enlace": "https://caracol.com.co/2026/12/24/autoridades-frustran-atentado-con-tres-artefactos-explosivos-en-neiva/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T02:07:29Z",
-   "id": "451c8be55638"
+   "fecha": "2026-12-24T05:48:05Z",
+   "id": "740f69c8c2c1"
+  },
+  {
+   "titulo": "“Se mete conmigo”: presidente rechaza atentado contra presidenta de la SAE",
+   "resumen": "El presidente Abelardo De La Espriella se pronunció en rechazo al atentado contra la presidenta de la Sociedad de Activos Especiales (SAE), Diana Patricia Bravo , perpetrado la noche del pasado martes. Ordenó desplegar…",
+   "imagen": "https://caracol.com.co/resizer/v2/7VOX3GUBA5GIHEBGLGG5XHULXQ.jpg?auth=9a5e0dab3690501c9766b7779007a7c3c0e7d23eaf75b37e457ef165a39908ae&smart=true&width=1280&height=720",
+   "enlace": "https://caracol.com.co/2026/12/24/se-mete-conmigo-presidente-rechaza-atentado-contra-presidenta-de-la-sae/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T04:56:36Z",
+   "id": "1d9f2ce68f49"
+  },
+  {
+   "titulo": "Contaminación en el río Mapocho desata protestas en Santiago y alerta ambiental en Chile",
+   "resumen": "La situación comenzó el 25 de noviembre durante la madrugada, cuando una falla eléctrica provocó el rebalse de las piscinas de operación en la mina Los Bronces , yacimiento operado por la multinacional minera británica…",
+   "imagen": "https://caracol.com.co/resizer/v2/FS3XBWOMWJN6ZFRM7USF4HBR4M.jpg?auth=ad185c931ed9c1723f3965fb79b712698b0b0eb6afae91de92dcd58b3b57a965&smart=true&width=1080&height=625",
+   "enlace": "https://caracol.com.co/2026/12/24/contaminacion-en-el-rio-mapocho-desata-protestas-en-santiago-y-alerta-ambiental-en-chile/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T04:49:44Z",
+   "id": "e870bbfd40f6"
+  },
+  {
+   "titulo": "Frustran posible atentado terrorista en Neiva tras el hallazgo de 12 kilos de explosivos abandonados en una zona boscosa de la ciudad",
+   "resumen": "El alcalde de la capital huilense, Germán Casagua, informó que Policía y Ejército acordonaron el área y detonaron el material de forma controlada.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c9ad219af8.r_d.982-180-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/frustran-posible-atentado-terrorista-en-neiva-tras-el-hallazgo-de-12-kilos-de-explosivos-abandonados-en-una-zona-boscosa-de-la-ciudad-3611662",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T04:33:40Z",
+   "id": "d3dac1c3cfbd"
+  },
+  {
+   "titulo": "Reportan la muerte de cuatro adultos y un menor en naufragio de una lancha que cubría la ruta Buenaventura – López de Micay: Alcaldía se pronunció",
+   "resumen": "Por el momento se desconocen las causas de los hechos. En la lancha se desplazaban alrededor de 30 personas.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/09/10/66e08046dc602.r_d.420-218-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-la-muerte-de-cinco-personas-en-un-naufragio-de-una-embarcacion-que-cubria-la-ruta-maritima-buenaventura-lopez-de-micay-alcaldia-se-pronuncio-3611614",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T04:15:33Z",
+   "id": "46c0bdf413fc"
   },
   {
    "titulo": "Dan de alta a Yahir Acuña, alcalde de Sincelejo, y será trasladado bajo custodia policial al Comando de la ciudad: audiencia fue aplazada",
@@ -141,17 +196,6 @@
    "region": "Colombia",
    "fecha": "2026-12-24T01:52:06Z",
    "id": "cf0895cdc788"
-  },
-  {
-   "titulo": "Reportan la muerte de cinco personas en un naufragio de una embarcación que cubría la ruta marítima Buenaventura–López de Micay: Alcaldía se pronunció",
-   "resumen": "Por el momento se desconocen las causas de los hechos. En la lancha se desplazaban alrededor de 30 personas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/09/10/66e08046dc602.r_d.420-218-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-la-muerte-de-cinco-personas-en-un-naufragio-de-una-embarcacion-que-cubria-la-ruta-maritima-buenaventura-lopez-de-micay-alcaldia-se-pronuncio-3611614",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T00:43:24Z",
-   "id": "e91206c50f0b"
   },
   {
    "titulo": "Transmetro cerrará más temprano el 24 y 31 de diciembre en Barranquilla: conozca a qué hora saldrán los últimos buses en Navidad y Año Nuevo",
@@ -187,28 +231,6 @@
    "id": "7e5caf170645"
   },
   {
-   "titulo": "Cayó el cuarto cabecilla del frente 57 del abatido 'Óscar Barreto' en Valle: tras ser reclutado siendo menor, a sus 20 años escaló en la disidencia",
-   "resumen": "Las autoridades lo investigan por ataques mortales contra un policía y un soldado, así como por el secuestro de una mujer.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c4810140bd.r_d.397-252-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/cayo-el-cuarto-cabecilla-del-frente-57-del-abatido-oscar-barreto-en-valle-tras-ser-reclutado-siendo-menor-a-sus-20-anos-escalo-en-la-disidencia-3611591",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T22:52:14Z",
-   "id": "d96e6076c837"
-  },
-  {
-   "titulo": "Gran Malecón y Ecoparque Mallorquín abrirán a las 10 a.m. el 25 de diciembre y el 1 de enero: horarios y planes para fin de año en Barranquilla",
-   "resumen": "La Luna del Río y el Riobús funcionarán el 24 y 25. Caimán del Río recibirá el 2027 con música y sus 27 cocinas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c4e13ca00d.r_d.1142-534-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/gran-malecon-y-ecoparque-mallorquin-abriran-a-las-10-a-m-el-25-de-diciembre-y-el-1-de-enero-horarios-y-planes-para-fin-de-ano-en-barranquilla-3611599",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T22:49:23Z",
-   "id": "7b35f6370710"
-  },
-  {
    "titulo": "Luto en Santander: madre de 51 años y su hija de 16 murieron en un siniestro vial en la vía San Gil-Bucaramanga",
    "resumen": "",
    "imagen": "",
@@ -220,17 +242,6 @@
    "id": "04e2ca6f80ae"
   },
   {
-   "titulo": "Millonaria recompensa para capturar a quienes incineraron un bus de servicio público en el Oriente antioqueño",
-   "resumen": "La Gobernación ofrece hasta $200 millones por los responsables de este hecho terrorista ocurrido en La Unión, Antioquia.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2c3e312f48f.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/millonaria-recompensa-para-capturar-a-quienes-incineraron-un-bus-de-servicio-publico-en-el-oriente-antioqueno-3611583",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T21:57:19Z",
-   "id": "30b239ee2e6e"
-  },
-  {
    "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
    "resumen": "",
    "imagen": "",
@@ -240,17 +251,6 @@
    "region": "Colombia",
    "fecha": "2026-12-23T21:44:01Z",
    "id": "0132025a58d4"
-  },
-  {
-   "titulo": "Revelan nuevos detalles de cómo operaba la banda que usaba 'apps' de citas en Medellín para robar con escopolamina: los tres procesados son familiares",
-   "resumen": "Los hermanos Nicolás y Carlos Giraldo y su primo Santiago Jiménez afrontan cargos por 10 hurtos de $80 millones en el Valle de Aburrá.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/23/6b2c2f7e7b896.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/revelan-nuevos-detalles-de-como-operaba-la-banda-que-usaba-apps-de-citas-en-medellin-para-robar-con-escopolamina-los-tres-procesados-son-familiares-3611564",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T20:52:26Z",
-   "id": "787634870cf8"
   },
   {
    "titulo": "Vigilante del C.C. El Puente en San Gil murió arrollado por un estadounidense que intentó fugarse",
@@ -319,17 +319,6 @@
    "id": "156fa46c8f1e"
   },
   {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc212SXZiaUp0TS1GdUNVZWxwZ1FzX3pkc0Vjdk5IUFNyZnNIUWY3N3NUZWlDVTNNb1Z0bHFrWDFjbi1zZ3diUTFBTWZ4ZHpPN2c1cVE1eVh4Z0tFMnRQeW9sMm1Ja0k3VTlCNjBVajNZQXBfS3I2aG02LW9IeFE5NlNqYVdzeGppV1dKUzJTMjExcXI1eE1weWRCRWVJM3RER01xRERLZnI1Ti1MbWhHUWdGNEVwWksyWEcw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T16:08:30Z",
-   "id": "480277a57d6e"
-  },
-  {
    "titulo": "Pico y placa en Bogotá: Así funcionará la medida durante el 24 y 31 de diciembre de 2026",
    "resumen": "",
    "imagen": "",
@@ -363,6 +352,17 @@
    "id": "a8b2a5e35a0e"
   },
   {
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEVCOVBBcGx5V09ZcWFJWU4yeXdXNnNxUlZibjA4UjBaUDlaNHhaTmMtWnhFOEoxRlVmZHkzNjBWdEoyN1Jkd2FxRGFiWFd0RE1Eck5FS3JhS0FRX0NQOHJCTVlSVUlRdmJxM2JIcERjV20zdkNrY3BzVE9xQ0JCOC1BWXV0S1VaSXJIZWJnUmdneTNQSU1zYU8xbUxsN2E1WHJFVl95ZWJsTjlwX1RnSWdqdlFxb0RNWU5yOFhR?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-23T11:26:52Z",
+   "id": "480277a57d6e"
+  },
+  {
    "titulo": "Tres muertos y seis heridos en dos accidentes en la vía Bucaramanga–San Gil",
    "resumen": "",
    "imagen": "",
@@ -372,17 +372,6 @@
    "region": "Santander",
    "fecha": "2026-12-23T10:36:28Z",
    "id": "9d6f02294a6c"
-  },
-  {
-   "titulo": "¿Desde qué edad puede un menor de edad viajar en moto como parrillero?: Esto dice la ley en Colombia",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNjYtalB2YmdSNFhjUFI4WnRib3pGamx1RHY3bUdxdm8taVBrMVoxR2U0RzZOZnN6SXBvUmcyUWFLa3J2dWRtN3R1bGp0R01OazMzUm1jMWw1ai1keUhLdUZBZ0ZxNGp1U0ZBZm8zc3JxSjlJeUp5Z1VoVzNFbGRJQzhWUXNXU0gyb18yd3N5WURqSFY1THZqUkgzREtxb1JLNURZWGF4dkpnRFNOakUtNVdGV3VaR3dLSkphMWIxeWNCZGpFV1pBMV92N2VKbzgzdnc?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T08:15:58Z",
-   "id": "bd0f0f74132a"
   },
   {
    "titulo": "Santander, en alerta roja por riesgo de incendios forestales",
