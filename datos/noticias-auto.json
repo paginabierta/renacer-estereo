@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T10:31:29Z",
+ "actualizado": "2026-12-24T17:44:37Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -12,10 +12,10 @@
   {
    "id": "provincia",
    "nombre": "Noticias de la provincia",
-   "ok": false,
+   "ok": true,
    "cantidad": 10,
-   "enlace": "",
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "enlace": "https://news.google.com/rss/search?q=(Suaita+OR+%22Vado+Real%22+OR+Socorro+OR+%22San+Gil%22+OR+G%C3%A1mbita+OR+Oiba)+Santander+when:3d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "error": ""
   },
   {
    "id": "caracol",
@@ -37,187 +37,275 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 7,
+   "cantidad": 8,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "Formulan cargos contra alcalde de Buriticá por presuntas irregularidades en alumbrado navideño",
-   "resumen": "La Procuraduría General de la Nación formuló pliego de cargos contra el alcalde de Buriticá, en el Occidente de Antioquia, José Luis Rodríguez Úsuga, y el entonces secretario de Planeación y Desarrollo Territorial, José…",
-   "imagen": "https://caracol.com.co/resizer/v2/D5OLN53QFVDUXOIYIBOD4ASLPM.jpg?auth=4a62b7b325aabb453243a8a1810efdf22ee1957fa88c370466bb700a287fdba1&smart=true&width=1000&height=667",
-   "enlace": "https://caracol.com.co/2026/12/24/formulan-cargos-contra-alcalde-de-buritica-por-presuntas-irregularidades-en-alumbrado-navideno/",
+   "titulo": "Cali cerrará su agenda deportiva 2026 con actividades para todos. ¡Conózcalas!",
+   "resumen": "Del 26 al 30 de diciembre, la Feria Deportiva 2026 ofrecerá una programación dirigida a todos los públicos, con espacios para disfrutar del deporte, la recreación, la inclusión y la integración familiar. Lea también…",
+   "imagen": "https://caracol.com.co/resizer/v2/IGHXOGGHDVGW7ONB7PPKG4TLNU.jpg?auth=47aaa5aaf53bad2b9a3b8482088e0986d094e0313a68fcb00a2f2ad1023be12d&smart=true&width=898&height=868",
+   "enlace": "https://caracol.com.co/2026/12/24/cali-cerrara-su-agenda-deportiva-2026-con-actividades-para-todos-conozcalas/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T10:23:02Z",
-   "id": "a9d73a6f7eaa"
+   "fecha": "2026-12-24T17:36:25Z",
+   "id": "d48399f217eb"
   },
   {
-   "titulo": "¿Cuál es su deseo de Navidad?",
+   "titulo": "Centro de Vida Marina alerta por nuevas obras irregulares en Playa Blanca y exige acciones",
+   "resumen": "El Centro de Vida Marina, antes Acuario del Rodadero, denunció públicamente la proliferación de construcciones presuntamente ilegales sobre terrenos de bajamar en Playa Blanca, Santa Marta. Según la organización, estas…",
+   "imagen": "https://caracol.com.co/resizer/v2/IPWYUKRYBBDFRJFLY3IFQ7337A.jpeg?auth=34b29b908276b7b301c1fcd68ee38a0652f60f8c18f7be469634dc3ee42648c8&smart=true&width=1600&height=1066",
+   "enlace": "https://caracol.com.co/2026/12/24/centro-de-vida-marina-alerta-por-nuevas-obras-irregulares-en-playa-blanca-y-exige-acciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T17:35:00Z",
+   "id": "bacffe31c2df"
+  },
+  {
+   "titulo": "Herramientas tecnológicas se convierten en pieza clave para fortalecer la seguridad en Medellín",
+   "resumen": "Con 612 dispositivos tecnológicos instalados en distintos sectores de la ciudad, Medellín reforzó su infraestructura de seguridad durante 2026. El despliegue incluye cámaras de vigilancia, alarmas comunitarias y botones…",
+   "imagen": "https://caracol.com.co/resizer/v2/OTQLHB5WQ5CVHFTVFSYR6B2JYE.jpeg?auth=eff752fedc3471259d13db509a63f4c109637d56d9ec3ddf93b92bdcc64390bc&smart=true&width=1170&height=662",
+   "enlace": "https://caracol.com.co/2026/12/24/herramientas-tecnologicas-se-convierten-en-pieza-clave-para-fortalecer-la-seguridad-en-medellin/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T17:33:20Z",
+   "id": "f36a58ee84b5"
+  },
+  {
+   "titulo": "Boxing Day de la Premier League 2026/27: siete partidos que marcarán la jornada del 26 de diciembre",
+   "resumen": "La Premier League se prepara para vivir una nueva edición del Boxing Day, una de las tradiciones más representativas del fútbol inglés. Para la temporada 2026/27, la competición tendrá siete partidos el sábado 26 de…",
+   "imagen": "https://caracol.com.co/resizer/v2/2A224QTKJBCIVHXPEB4BVN3ZWU.png?auth=c112933cdc22c054971b8b8b8d634f44fa8e295c565070e7ea3b76926e15b19e&smart=true&width=768&height=576",
+   "enlace": "https://caracol.com.co/2026/12/24/boxing-day-de-la-premier-league-202627-siete-partidos-que-marcaran-la-jornada-del-26-de-diciembre/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T17:11:32Z",
+   "id": "0664c6cca8e9"
+  },
+  {
+   "titulo": "Tras investigación de Caracol Radio, Fondo Milagro revisará contrato de demoliciones",
+   "resumen": "Tras las revelaciones realizadas por la Unidad Investigativa de Caracol Radio , donde se revelaron presuntas irregularidades en la contratación de asesorías técnicas para la reconstrucción tras el terremoto del 10 de…",
+   "imagen": "https://caracol.com.co/resizer/v2/YCIJK3IVNJB67M7U2PWU2RGZZ4.jpg?auth=279cea33a506b8aca3cd0916f2b2719ec4f759e72d89b4022b50f12f7656b946&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/24/tras-investigacion-de-caracol-radio-fondo-milagro-revisara-contrato-de-demoliciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T17:03:47Z",
+   "id": "f689e2f5875d"
+  },
+  {
+   "titulo": "El meteorólogo Max Henríquez alerta por mareas altas en Tumaco durante Navidad: advierte que el fenómeno podría repetirse en enero de 2027",
+   "resumen": "El experto pidió a los habitantes de ese municipio nariñense y de otras zonas costeras estar atentos entre el 24 y el 27 de diciembre.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b245a4769433.r_d.88-178-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-meteorologo-max-henriquez-alerta-por-mareas-altas-en-tumaco-durante-navidad-advierte-que-el-fenomeno-podria-repetirse-en-enero-de-3611688",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T17:01:57Z",
+   "id": "b4098313ec14"
+  },
+  {
+   "titulo": "La historia de Jesús, el joven santandereano que se convirtió en el primer ingeniero electricista en Colombia siendo sordoseñante, así lo logró",
+   "resumen": "Una compañera logró que sus compañeras aprendieran el lenguaje de señas y así todos los estudiantes se comunicaban con Jesús.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d4cfb423e3.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/santander/la-historia-de-jesus-el-joven-santandereano-que-se-convirtio-en-el-primer-ingeniero-electricista-en-colombia-siendo-sordosenante-asi-lo-logro-3611770",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T16:55:33Z",
+   "id": "e0222df32683"
+  },
+  {
+   "titulo": "¿Cuánto cuesta subir a Monserrate a ver luces esta Navidad 2026? Tarifas, horarios y recorrido",
    "resumen": "",
-   "imagen": "https://caracol.com.co/resizer/v2/NWGL7TPQ35DA7IQ6D2OF2PVG6M.jpg?auth=fb235bc5f7e4141ee2f7641b7f8bbb0725a48bf35738a39d7de0fdf10d6561f1&smart=true&width=2121&height=1414",
-   "enlace": "https://caracol.com.co/2026/12/24/cual-es-su-deseo-de-navidad/",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWjVnQTZmc1NVNndkQnlDal9PUzFfc251clRyaEJJZVRxT1hVU2Q3YzRFN2oxcVRkWTdQNmhtSDYzdF8tNHJxVjNaNzYteU9lem1aMDV3R0hvZldseUhNbGMwY0ZIM0ZqSVVMTi1wVHk2ZFFBZm9kRzFSZXZsamxrYkduWHNfM01oZTlNTHB1SmFDandBSHVRb1U5T0lTQWRBLU0wXy0tSlJaa3lKNnFmQzU4Y3JpbkYwQ2k0OUFicnlYNTFlXzkzYzZn?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-24T16:48:53Z",
+   "id": "422fe2d64cfb"
+  },
+  {
+   "titulo": "Carnaval de Barranquilla alerta por discotecas y bares que venden cupos para salir en la Guacherna y la Batalla de Flores 2027 sin tener autorización",
+   "resumen": "Quien compre esos paquetes puede perder la plata. Los grupos que incumplan las reglas se exponen a sanciones.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/02/12/65ca6d936a17d.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/carnaval-de-barranquilla-alerta-por-discotecas-y-bares-que-venden-cupos-para-salir-en-la-guacherna-y-la-batalla-de-flores-2027-sin-tener-autorizacion-3611768",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T16:44:55Z",
+   "id": "cf8a22170451"
+  },
+  {
+   "titulo": "Así fue como el Ejército evitó una tragedia a cinco kilómetros a la redonda en la vía Panamericana: halló 10 cilindros y 78 explosivos en un camión",
+   "resumen": "El Grupo de Manejo de Artefactos Explosivos Nº 3 neutralizó 13 medios de lanzamiento en un furgón ubicado en el sector La Reina, municipio de Patía.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d421acd097.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/asi-fue-como-el-ejercito-evito-una-tragedia-a-cinco-kilometros-a-la-redonda-en-la-via-panamericana-hallo-10-cilindros-y-78-explosivos-en-un-camion-3611756",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T16:20:17Z",
+   "id": "0e89c84d9eec"
+  },
+  {
+   "titulo": "¿Cuál será el clima en Navidad 2026?: IDEAM revela el pronóstico del clima en Colombia del 24 al 27 de diciembre",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdnl0a3FkeTZXZDVOamtHOFFvRHFYS1FIaTU2V21PMUNWQnI2RzJBaXFsODNad0hwaGNzX2d6ZXVSN3dUQ25JOXRtSkZ6RjNIQnpSNTdRTWhXZnlyQWZ0WXNpS0VscEN6by11anNJdWpac2xYZFVuaFVLdEE0ZkUyTEk0OUkxRy03MmtfMVM5WU1INEhHUFRmT2cxLUdXYXBObTJrMGRkcXd2cXpLQWtieHJmcTZCVFhSWnoyWWpZT29zSmt1dzlPcDZhU1oyOFBTLXhtWXFfRUs5QTMyM3I4bnJn?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-24T16:04:06Z",
+   "id": "d778e8cf7d51"
+  },
+  {
+   "titulo": "Navidad enlutada en Barranquilla: investigan crimen de adolescente de 14 años que intentó proteger a su madre de un ataque armado",
+   "resumen": "Investigan si el homicidio guarda relación con las disputas entre ‘Los Costeños’ y ‘Los Pepes’. Ya son 94 las mujeres asesinadas en el Atlántico.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/01/20/678eaf20574c0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/navidad-enlutada-en-barranquilla-investigan-crimen-de-adolescente-de-14-anos-que-intento-proteger-a-su-madre-de-un-ataque-armado-3611747",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T15:42:36Z",
+   "id": "1af50d8fd47a"
+  },
+  {
+   "titulo": "Explosión en zona de una estación de gasolina deja cuatro heridos en la vía Cali-Yumbo, en el Valle: lo que se sabe de la emergencia",
+   "resumen": "Los afectados fueron trasladados en ambulancia a Cali. Las autoridades abrieron investigación sobre lo ocurrido.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d3848e46e1.r_d.515-564-1.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/explosion-en-zona-de-una-estacion-de-gasolina-deja-cuatro-heridos-en-la-via-cali-yumbo-lo-que-se-sabe-de-la-emergencia-este-24-de-diciembre-3611743",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T15:33:30Z",
+   "id": "53c5748ec109"
+  },
+  {
+   "titulo": "Tragedia en Santander: madre e hija adolescente perdieron la vida en accidente de tránsito en la vía San Gil-Bucaramanga",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVp0T3lxd3U0QUlXTm8zVmtzTTRyaFprWEdWSDlMVzFSbkxnSzZLVlV6OWxrcG9RM05SX0stUHBVaVBmZE8xR0ZxR0lacExaMmlHbVhXUGxPaHJzRXlwMVo0a2lNQXNweXpTU0Q4aEpMdXdmOC1iaEMydHNLRGtYejVvV0MtT21aYzJ2VVZvOVdFMllOclJ6NDFrdFpfOWp0bzB3VXJ2YkVUNFJ6YnJaWkdkY0x3YlpvWTlIMFhTTndXLVFaQ1lHZl9QNFg5WTUwb05sakFtcDRBRVlU?oc=5",
+   "medio": "El Frente",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T15:28:43Z",
+   "id": "d12feb8fffe2"
+  },
+  {
+   "titulo": "Pelea por una herencia habría desatado el crimen en Medellín: una pareja fue capturada con arma y silenciador mientras huían en carro",
+   "resumen": "Cámaras rastrearon un carro rojo hasta Aranjuez; incautaron pistola Jericó, supresor y un vehículo, y la Fiscalía avanza en audiencias preliminares.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d34c6aa8ed.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/pelea-por-una-herencia-habria-desatado-el-crimen-en-medellin-una-pareja-fue-capturada-con-arma-y-silenciador-mientras-huian-en-carro-3611742",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T15:27:51Z",
+   "id": "dc6541891b47"
+  },
+  {
+   "titulo": "Murió David Manzur, referente de la pintura y el grabado en Colombia",
+   "resumen": "Este 24 de diciembre de 2026, se confirmó la muerte del maestro David Manzur por causas naturales. Su deceso ocurrió en el municipio de Barichara, en Santander, un territorio que el propio artista había elegido para…",
+   "imagen": "https://caracol.com.co/resizer/v2/SBZHINBIVFESFJMLEJI4GL3OX4.jpeg?auth=0f643923c9d70ab5752945cf32bcd385666db549fd6ed7f73531d999bbf08968&smart=true&width=992&height=558",
+   "enlace": "https://caracol.com.co/2026/12/24/murio-david-manzur-referente-de-la-pintura-y-el-grabado-en-colombia/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T10:09:55Z",
-   "id": "a2b2aa305d21"
+   "fecha": "2026-12-24T15:15:33Z",
+   "id": "d08831bcf6f6"
   },
   {
-   "titulo": "Valledupar estrena dos granjas solares que generarán energía para 34.000 hogares",
-   "resumen": "Dos nuevas granjas solares entraron en operación comercial en Valledupar , Cesar, con una capacidad conjunta de 39,8 megavatios y una generación estimada de 117,22 gigavatios hora al año , equivalente al consumo de…",
-   "imagen": "https://caracol.com.co/resizer/v2/CUHL7Z7C2FF7ZDQJ5GWISQIAV4.jpg?auth=980acbc786367cf8359205259bd4a8544df2538114f42f6dd6d557d055150216&smart=true&width=896&height=1098",
-   "enlace": "https://caracol.com.co/2026/12/24/valledupar-estrena-dos-granjas-solares-que-generaran-energia-para-34000-hogares/",
+   "titulo": "Horario de supermercados en Navidad 2026: Así funcionarán D1, Ara, Jumbo y Alkosto el 24 y 31 de diciembre",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcS12ZUpGcks4SnZtdXJobXZDbnNiSy0tQ0plNXFDR181ZXlGOEk5UWk0TjBXaGE4eDZmSDBJbzBiQ1l2QUduUlpDc1dPU0t1U1ZsbGNWSldiTjJ4MEtjdVhfd0ZDU3RJTC14MlR1OXo1U0N1ajJISTA5c2JrTXgtTDVzQlFtNHByQmc1SFNYdU5oS2ZyTUI5R0ItMnRNV0JBczdobTAyaG9COGNocXpCQVRac0I1VWN5MVl0ajVMRHhfR3A2LUw5OGVjRzY5S1pfVVJ0cU9KVFFXdw?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-24T15:11:11Z",
+   "id": "5d8b6b298e10"
+  },
+  {
+   "titulo": "¿Contratos hechos a la medida? La SIC investiga posible direccionamiento en convenios del Inder Medellín durante la alcaldía de Daniel Quintero",
+   "resumen": "La entidad analiza 53 convenios firmados en ese cuatrienio. El caso se suma al juicio penal que adelanta la Fiscalía contra exfuncionarios.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/01/14/6786ccf3e9550.r_d.521-805-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/contratos-hechos-a-la-medida-la-sic-investiga-posible-direccionamiento-en-convenios-del-inder-medellin-durante-la-alcaldia-de-daniel-quintero-3611733",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T14:58:34Z",
+   "id": "4ad3a5d396f5"
+  },
+  {
+   "titulo": "Recolección de basuras en Bogotá tendrá cambios este 24 de diciembre: Estos son los horarios por operador",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcVFMVW42dzJyT01xMjQ1dWRVOEFzWHlxQzZOYVAwR0pHTVpLbkp5SGF5M3JXNFg4TXhDWmxOeks1VEdTWVRrN2xsdW5PaEUzVUVGQ2RzTHh1UGZiRnJ3bXFvZi1KMU5jZmVVYlZXZmJiVHNSN1BFa21pSkFlc01RalAzMGxFNkYxT0ZLdXJOVEtEOERXcDhEUGVVcVcxV040WGZIZ0VKdUE4U1NIcFNOVVRPMDZPcnY2WXFnM20yYnJHX0ZJSkFxSWUzMmZpMUxJeG9sTWdPZ3FuRnc?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-24T13:55:54Z",
+   "id": "f79303ddcea9"
+  },
+  {
+   "titulo": "Recordando a David Manzur en 6AM W: las entrevistas del maestro con Julio Sánchez Cristo",
+   "resumen": "En 6AM W de Caracol Radio recordamos al maestro David Manzur, uno de los referentes de la pintura y grabado más importantes de Colombia, cuya obra dejó una huella imborrable en la historia del arte nacional e…",
+   "imagen": "https://caracol.com.co/resizer/v2/7IUPL2RM7RFRPJNQNMC6ZC32V4.jpeg?auth=56e4f82be26a49e5e4b1510edaf14e2e11bca3b6f750941ed8b83c0fa60acadb&smart=true&width=975&height=732",
+   "enlace": "https://caracol.com.co/2026/12/24/recordando-a-david-manzur-en-6am-w-las-entrevistas-del-maestro-con-julio-sanchez-cristo/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T10:07:21Z",
-   "id": "cdaebc7f2a3d"
+   "fecha": "2026-12-24T13:52:02Z",
+   "id": "4ef4ed93e4d0"
   },
   {
-   "titulo": "Terminal de Barranquilla espera movilizar 850 mil pasajeros en fin de año",
-   "resumen": "La Terminal de Transportes de Barranquilla proyecta movilizar más de 850.000 pasajeros durante la temporada de fin de año , lo que representa un incremento del 5 % frente a los 760.000 viajeros registrados durante el…",
-   "imagen": "https://caracol.com.co/resizer/v2/UBB4JMPD4JDYHKPAB5PCCJTC5A.jpg?auth=26ad323f5a52a1e0fee2ae7ac544282c821f6552334a99c72de4a16c86ce833d&smart=true&width=1536&height=864",
-   "enlace": "https://caracol.com.co/2026/12/24/terminal-de-barranquilla-espera-movilizar-850-mil-pasajeros-en-fin-de-ano/",
+   "titulo": "Así fue la última entrevista de David Manzur con Julio Sánchez Cristo dos días antes de su muerte",
+   "resumen": "Este 24 de diciembre de 2026 s e confirmó la muerte del maestro David Manzur, a los 97 años. El artista falleció por causas naturales en Barichara, Santander, donde vivía, según informó su equipo de trabajo. El maestro…",
+   "imagen": "https://caracol.com.co/resizer/v2/LMYEWTWHSZC3BABHI5LPV7TFSI.jpg?auth=302d7ad46ef082fceeadc22e9113d4ebe2a5e66053764caa1ff0a2be11464392&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/24/asi-fue-la-ultima-entrevista-de-david-manzur-con-julio-sanchez-cristo-dos-dias-antes-de-su-muerte/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T09:38:03Z",
-   "id": "b33ce9167aee"
+   "fecha": "2026-12-24T13:46:58Z",
+   "id": "bedc9248876e"
   },
   {
-   "titulo": "Cruce entre Petro y Gobierno por video de presidente De La Espriella: “Quizás estás borracho”",
-   "resumen": "Una polémica surgió este miércoles por un video difundido en redes sociales en el que Abelardo De La Espriella aparece hablando sobre el episodio del video del expresidente Petro recibiendo dinero en bolsas negras . El…",
-   "imagen": "https://caracol.com.co/resizer/v2/5UOEWGPMHJHIZAMDWGFKINFZHY.jpeg?auth=4caf65b24d10e822f8cb03284d164f5833f0bc92316ca2b3c3bd0116a3a8b428&smart=true&width=2560&height=1931",
-   "enlace": "https://caracol.com.co/2026/12/24/cruce-entre-petro-y-gobierno-por-video-de-presidente-de-la-espriella-quizas-estas-borracho/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T08:28:19Z",
-   "id": "4d8a84b53b3b"
+   "titulo": "Capturan a estadounidense por atropellar y causar la muerte de un vigilante en San Gil",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQazNpa0o4UWhjTTAtbUNrMWRZelNzVk1YSUliZkVFQ3BFZ1ZRVDJjRUxSREREQlF2a01pZ1drcjg4WEpsX2tWZnZIS3VIMFQ4aHRPc1d2M214OWxMOTU2UHV6Z2tDVVZVVzBzYjd0NEdJZU90Nm1qUmdxZFJYbHlfNVF6TnB2X1RtX1Z3Z0Vtc2c0RXYtdnA1cm1RQ0h4X0dUMTJPOGZIcUE3YWY1TmRMb2RUNU5QODd2djBsd0tMclAxYklaYzBvOUpjQU1ZMThZNDFz0gHgAUFVX3lxTE5vNE9PRTUyaUxNNHRpQWd0WkQzYU9EdFdtZmNKbDFaVUU1WnBYRWY4Y2dkUHcyb2EyTm1nYklET3E4UkxqRWhSOWRINTNSdG1IN0wxTzN4QkFvcHJXVGxZam92ZkhESlliM1BGYTQxdldQVmNzeVlXMFhsQWFmZ3FxTGNmSmk0ME5LR1dKcjVqa2E2bHA1bG02OUFDdGg0TE14UjhPNWdyWHBST1p1Q3dHMWxVc3M3ZExELVJNd05vRkFUcWlmWUVzU0JtR2pNZk5JMkUzdW9oeEdCN0JxYVdK?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T12:10:32Z",
+   "id": "3a05ff707508"
   },
   {
-   "titulo": "Pico y placa en Pereira este jueves 24 de diciembre de 2026: estos carros y motos tienen restricción en vísperas de Navidad",
-   "resumen": "La medida de movilidad se mantiene durante 14 horas continuas. Consulte las placas restringidas, los horarios y el calendario semanal.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/02/13/67ae9f4e6cbec.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/pico-y-placa-en-pereira-este-jueves-24-de-diciembre-de-2026-estos-carros-y-motos-tienen-restriccion-en-visperas-de-navidad-3611534",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T07:30:00Z",
-   "id": "12748f708aec"
+   "titulo": "Controlan incendio forestal que consumió cerca de 30 hectáreas de bosque en Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTRFNXVLejdUZEh3Rk1YdmVFV2NHQ3dFUE94c29hdzZRUWRpN1FVNXVkMDJDR0hTNXJnaEJBa1JDd1ZyTDhSYVdLemUteWk5T2tITzlYV0lCa0pwV2hETjZ0Rk9qZ3NoTW00ODhEVEV1Mm1IQWFJMVEyTFNxeUFKdnlWWDFOaHFrX2V0WXVsRXczLXpSdFhwcUZQVWZYU0Y4VnM5TEhhNlZxajI0S24wTkFLREtEbkpyUDNIWElzNlI2alVqYTRpclNvLVMxT0pxS3fSAd8BQVVfeXFMTzlTNHNuYTRuYjBiR2dNd2ZJSFRNd19SWldsM0hzb1BIVDZiZ0NJNGZLVjBueVdIcElLazNiMjRUMFpEYmJPeFJ4X3pkcmtHSkdaLU43VzN1SElEcDZzcXRiYWEza1VxXzYzaGc2UldLSnBONFFjN1JTMkxMSzg1UVctWmFiR2ZyN29mNkNBVGIwMmE0bUtQQXU0TEc1SkZUWVVINXNWbGVEWXZaVHh2U1lNSWVBX0ZONTVmVU0yeVk5WW15V1pva3dnQ2ZqcE9PdnlxbG1TWlQxZ3ZuUXR0SQ?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T11:52:02Z",
+   "id": "0c1f6f041da6"
   },
   {
-   "titulo": "Pico y placa en Bucaramanga este jueves 24 de diciembre de 2026: la medida sigue en vísperas de Navidad y se suspende a partir del próximo lunes",
-   "resumen": "La restricción vehicular se mantiene durante 14 horas este jueves. Tránsito anunció su suspensión temporal para carros particulares desde el 28.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/11/6a7b4eef0af1c.r_d.274-349-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/santander/pico-y-placa-en-bucaramanga-este-jueves-24-de-diciembre-de-2026-la-medida-sigue-en-visperas-de-navidad-y-se-suspende-a-partir-del-proximo-lunes-3611531",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "RCN Radio",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCYjZveExfZ3oxdzBseXdlYmtKSVBHUHdCQ1BrMUFjUHFtQUJVRy11RkZ3NHhDSFdfc2s4WnRZVEUxNWhsdmswci1WMFBkdDhEYWl5MFFiME9VQQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-24T07:30:00Z",
-   "id": "352fc1c670c1"
-  },
-  {
-   "titulo": "Pico y placa en Cali este jueves 24 de diciembre de 2026: la medida se mantiene en vísperas de Navidad; así opera la restricción",
-   "resumen": "La restricción vehicular continúa durante 13 horas. Conozca cuáles son los carros que no pueden circular, los horarios y las sanciones.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/05/27/66547c9eb48f3.r_d.349-213-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/pico-y-placa-en-cali-este-jueves-24-de-diciembre-de-2026-la-medida-se-mantiene-en-visperas-de-navidad-asi-opera-la-restriccion-3611525",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T07:30:00Z",
-   "id": "ae1907e521ae"
-  },
-  {
-   "titulo": "Autoridades frustran atentado con tres artefactos explosivos en Neiva",
-   "resumen": "Las autoridades de Neiva informaron que la Policía Metropolitana , en articulación con el Ejército Nacional , lograron prevenir un acto terrorista que se pretendía llevar a cabo en el sur de la ciudad . Unos sujetos…",
-   "imagen": "https://caracol.com.co/resizer/v2/5AXX7BSNNZDO5JC4YHNXV2AINE.jpeg?auth=e52d39e1902396e68637396da0792f856bdd423cc1bd0c28b49dbcb6e681f6ca&smart=true&width=1600&height=886",
-   "enlace": "https://caracol.com.co/2026/12/24/autoridades-frustran-atentado-con-tres-artefactos-explosivos-en-neiva/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T05:48:05Z",
-   "id": "740f69c8c2c1"
-  },
-  {
-   "titulo": "“Se mete conmigo”: presidente rechaza atentado contra presidenta de la SAE",
-   "resumen": "El presidente Abelardo De La Espriella se pronunció en rechazo al atentado contra la presidenta de la Sociedad de Activos Especiales (SAE), Diana Patricia Bravo , perpetrado la noche del pasado martes. Ordenó desplegar…",
-   "imagen": "https://caracol.com.co/resizer/v2/7VOX3GUBA5GIHEBGLGG5XHULXQ.jpg?auth=9a5e0dab3690501c9766b7779007a7c3c0e7d23eaf75b37e457ef165a39908ae&smart=true&width=1280&height=720",
-   "enlace": "https://caracol.com.co/2026/12/24/se-mete-conmigo-presidente-rechaza-atentado-contra-presidenta-de-la-sae/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T04:56:36Z",
-   "id": "1d9f2ce68f49"
-  },
-  {
-   "titulo": "Contaminación en el río Mapocho desata protestas en Santiago y alerta ambiental en Chile",
-   "resumen": "La situación comenzó el 25 de noviembre durante la madrugada, cuando una falla eléctrica provocó el rebalse de las piscinas de operación en la mina Los Bronces , yacimiento operado por la multinacional minera británica…",
-   "imagen": "https://caracol.com.co/resizer/v2/FS3XBWOMWJN6ZFRM7USF4HBR4M.jpg?auth=ad185c931ed9c1723f3965fb79b712698b0b0eb6afae91de92dcd58b3b57a965&smart=true&width=1080&height=625",
-   "enlace": "https://caracol.com.co/2026/12/24/contaminacion-en-el-rio-mapocho-desata-protestas-en-santiago-y-alerta-ambiental-en-chile/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T04:49:44Z",
-   "id": "e870bbfd40f6"
-  },
-  {
-   "titulo": "Frustran posible atentado terrorista en Neiva tras el hallazgo de 12 kilos de explosivos abandonados en una zona boscosa de la ciudad",
-   "resumen": "El alcalde de la capital huilense, Germán Casagua, informó que Policía y Ejército acordonaron el área y detonaron el material de forma controlada.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c9ad219af8.r_d.982-180-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/frustran-posible-atentado-terrorista-en-neiva-tras-el-hallazgo-de-12-kilos-de-explosivos-abandonados-en-una-zona-boscosa-de-la-ciudad-3611662",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T04:33:40Z",
-   "id": "d3dac1c3cfbd"
-  },
-  {
-   "titulo": "Reportan la muerte de cuatro adultos y un menor en naufragio de una lancha que cubría la ruta Buenaventura – López de Micay: Alcaldía se pronunció",
-   "resumen": "Por el momento se desconocen las causas de los hechos. En la lancha se desplazaban alrededor de 30 personas.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2024/09/10/66e08046dc602.r_d.420-218-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/reportan-la-muerte-de-cinco-personas-en-un-naufragio-de-una-embarcacion-que-cubria-la-ruta-maritima-buenaventura-lopez-de-micay-alcaldia-se-pronuncio-3611614",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T04:15:33Z",
-   "id": "46c0bdf413fc"
-  },
-  {
-   "titulo": "Dan de alta a Yahir Acuña, alcalde de Sincelejo, y será trasladado bajo custodia policial al Comando de la ciudad: audiencia fue aplazada",
-   "resumen": "El mandatario de la capital de Sucre enfrenta una investigación judicial por supuestas anomalías en contratos con el Cuerpo de Bomberos local.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/22/6b2a5346bcaa2.r_d.391-313-1.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/dan-de-alta-a-yahir-acuna-alcalde-sincelejo-sera-trasladado-bajo-custodia-policial-al-comando-de-la-ciudad-audiencia-fue-aplazada-3611616",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T01:52:06Z",
-   "id": "cf0895cdc788"
-  },
-  {
-   "titulo": "Transmetro cerrará más temprano el 24 y 31 de diciembre en Barranquilla: conozca a qué hora saldrán los últimos buses en Navidad y Año Nuevo",
-   "resumen": "La ruta A8-2 Vía 40 llegará todos los días al Gran Malecón hasta el 11 de enero. La Ruta Chévere también tendrá ajustes.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/11/6b1c1f6ee4119.r_d.677-512-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/transmetro-cerrara-mas-temprano-el-24-y-31-de-diciembre-en-barranquilla-conozca-a-que-hora-saldran-los-ultimos-buses-en-navidad-y-ano-nuevo-3611618",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T23:57:42Z",
-   "id": "0bf65f0a12ad"
-  },
-  {
-   "titulo": "Con 1.200 policías y apoyo del Ejército vigilarán Barranquilla y área metropolitana en Nochebuena y Navidad el fin de semana: así será el operativo",
-   "resumen": "Habrá uniformados en restaurantes, centros comerciales, aeropuerto y terminal. Piden revisar los sellos del licor.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c52e0d0358.r_d.675-369-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/con-1-200-policias-y-apoyo-del-ejercito-vigilaran-barranquilla-y-area-metropolitana-en-nochebuena-y-navidad-el-fin-de-semana-asi-sera-el-operativo-3611603",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-23T23:21:06Z",
-   "id": "b4a18347f41d"
+   "fecha": "2026-12-24T04:04:28Z",
+   "id": "480277a57d6e"
   },
   {
    "titulo": "Oiba enfrenta trancones de dos horas mientras Invías anuncia el fin de obras viales",
@@ -227,7 +315,7 @@
    "medio": "Corrillos",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-23T23:10:42Z",
+   "fecha": "2026-12-23T23:10:24Z",
    "id": "7e5caf170645"
   },
   {
@@ -286,6 +374,17 @@
    "id": "59ab29b0cc58"
   },
   {
+   "titulo": "Refuerzan atención en más de 60 municipios de Santander en alerta por incendios forestales",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3JIakJMc0I0ZjlFTTl1aUg3MlNQY1p1Z05zWmdYQ3RJeUFzZGdHaHE0R0drcEtFZEZhblFGMWdVZXFGbmhIZ196ZGVMSDAzSElfQUhpZVgxLUdGSXhDc0tvV3JwUV8tblN3b28zQVUzSWFhQmdJaFhrdEtMdF8yTVA1STlLdDhBNDhlcU9id1dQMnVaczJJT2taYWRfaEx5R1N3MkJVY0h5Yk9heGR6T0VIcVBweWdCLXBRWWZrQWNmM1Ntbm0yMjhB0gHeAUFVX3lxTE1KcTF4M29BZTM2TGlMVmdvX0FTSlltc0NsZ28telgxUFNLSjFrN1RJWEJfeW9TU2dwWjBjcXNqOVlxczFYZ3Q3MFN5S2c4ZTNFd3VFdnBuQXItM2MtVGxyWlI1UkR1cEpTN0JxN1VjSFlEZTNPdlB1c3hPOHBiY0VheWs4N0swVTA1V2J5akZqcWVsaFpXU05hOGxxY1hEMFk1dzZraU9aUkk2YVAxMWZIYy1LUTZkRGphN0lxalFuNFhkelRRd2FQc0thUktubGttTGpVcE5MNGpvRlhoZw?oc=5",
+   "medio": "Caracol Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-23T17:23:23Z",
+   "id": "3c2a53ac5709"
+  },
+  {
    "titulo": "Capturan a conductor que habría arrollado a motociclista y huido en San Gil",
    "resumen": "",
    "imagen": "",
@@ -308,39 +407,6 @@
    "id": "4783212f1cc2"
   },
   {
-   "titulo": "Impuesto vehicular 2027 en Colombia: Estos son los nuevos rangos y tarifas que deberán pagar los propietarios de carros",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMlBkMlo4aFRoT1hVMnJkMGp0VjhKUHlocG9sZWJMcy1MSUxhNVZJQmhEWVBmNjNuMWNYaThJX01ocGdlSGVzRmFzOW1raWp3UVZjR0F4WkpPXzlmN1lIdHZoWFpsS09rOXhocjhLZTUyWm1HWFlNMzRlUUg5WjN4STdHVjdkc0VKeC1XVUlpMy11VmdRdGg0dFZ1TDJIQ2xUWmZRc2YtRUpGQnB4WW5yZ0ZjRHVJbDE2NTNnaTB3eWFNTUlJcFp3Zm5ucElyVFMxWUpWbjB2NTRTNTQ3ME9BekRNSHhFcnMtVDU1NVR3?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T16:50:39Z",
-   "id": "156fa46c8f1e"
-  },
-  {
-   "titulo": "Pico y placa en Bogotá: Así funcionará la medida durante el 24 y 31 de diciembre de 2026",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGdRRGlMMDd5YlZzdjlLeDRmLXZHZ3RwUXZJMWJmUXpsLWVoY3BDa2R6alM5QUZIS0xRX3d6dEJCTlFBaUpBU0Q2cjdNUUdqczVEWUgyYVZyeHF5bmY3cWtyS2dPV2xoYS1QZWpLd1BTblRkcjJKcGlXWkhCOUFnellBeTJzYzJoQUtUZHNaV2p3R1dBLWl2YlllRmd0eHJ2b2J4dmhNdURSUHUyUlpzNkQ3UXBJR3c0RUcxRWlVeHFXdUx0?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T15:07:14Z",
-   "id": "5326409f4ab7"
-  },
-  {
-   "titulo": "Estos son los horarios de atención de los bancos en Navidad y Año Nuevo en Colombia",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRVpjYXhVdmN2NXU1X1QwbnE5VzI2N3owLU5mNUhYbFBHR3RIWjNuaHA3T0xXOFFsOXFHSGI1Y2E4SVd6eVNzSEJRMWRlQjBtSDd1S0I4bF9nYVBJcmNwcHdIa1dBeXFOenpkcmRKRXR2WEVCLUJQeDNINkhvYkM1Wi1VeUQ0TzM1MGVVTEk3LVB1MGxqOGVGYnhSREg5R3hSUHhHWkJ4VDRPc21TTU1QNFlaRFQ2MVZ1RnlUa3l5QQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T14:13:02Z",
-   "id": "79ab0cef8a97"
-  },
-  {
    "titulo": "Tragedia vial: Dos accidentes dejan tres fallecidos y seis heridos en la vía Bucaramanga-San Gil",
    "resumen": "",
    "imagen": "",
@@ -350,50 +416,6 @@
    "region": "Santander",
    "fecha": "2026-12-23T12:29:35Z",
    "id": "a8b2a5e35a0e"
-  },
-  {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEVCOVBBcGx5V09ZcWFJWU4yeXdXNnNxUlZibjA4UjBaUDlaNHhaTmMtWnhFOEoxRlVmZHkzNjBWdEoyN1Jkd2FxRGFiWFd0RE1Eck5FS3JhS0FRX0NQOHJCTVlSVUlRdmJxM2JIcERjV20zdkNrY3BzVE9xQ0JCOC1BWXV0S1VaSXJIZWJnUmdneTNQSU1zYU8xbUxsN2E1WHJFVl95ZWJsTjlwX1RnSWdqdlFxb0RNWU5yOFhR?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T11:26:52Z",
-   "id": "480277a57d6e"
-  },
-  {
-   "titulo": "Tres muertos y seis heridos en dos accidentes en la vía Bucaramanga–San Gil",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWhrUzM1OG15RFBEQ3pBYmxHSTI3YmtIQTAwd2VwenVxNVg0NzQxMkpSRjQyNFh6aWtYaXcwU3c4dHZWck9tOVBNQkFDZ1RhY1RvU3laUUlrd05idV9TaDA0VUV2a3h2eXd5UmtIczNHSEVjUFF0Z2d0RVgwOXJMeG4zaDF0WTdib01vOEdjNjJHNEEwLTJkaHhsWXFQWHVBVjltY3ZVTENVUUNNQi0ySHpjbk9PXzNnQnMyeVpnY0xsRC1hSERTc20yQmZRNTNLLWhONnk5WGXSAeYBQVVfeXFMTWlWeVA4UDlsdVRLVXVpTks4OGNucTFiZnhnQ0VvaXNqU2NxT3lEYWlHcDVmTzlJTnh4N0x2TGdFWDBWbHpVU0ZjUnNUMjNLeGQxamxIM1R1YzFoTTk0bS00V2RldWd6WURtMG56RFhmSzlYeTV0ank4TlhLN2pLX3VYTW8zYlN2V1l3cXdwR01KU1p2X0tRZnp5dnNUU0VETHZHMlB5b0VHckRlZHE5WWFsQktWQ3dnT3Y4NjFBVXFsdHk4YkN5a0E5TzRYcjB6M08zamFIQ3BCN1U5ZTh2YVUxVDN5SHc?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T10:36:28Z",
-   "id": "9d6f02294a6c"
-  },
-  {
-   "titulo": "Santander, en alerta roja por riesgo de incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVQwQjdPbVh4VmxKVXRiMWx1NHJBWFlTeHJ6bjkySXU5OUJpaHdncGlzeGVmbVJTZXh2dk1qRDVmZFVVaEc0QldtSFNOR3BUTXN1TGxRZHp1dy1GY1h5ZnJOYkdBV0hBaG1taXR4MEY0QmlCdFB3eGVfOElsUlkzcTRBRnZmbjBjRjdlYw?oc=5",
-   "medio": "El Frente",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-22T21:47:23Z",
-   "id": "8a5b93539bf0"
-  },
-  {
-   "titulo": "33 municipios de Santander están en alerta roja por incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdThGcm1GOV9EREEwXzQyZ0pqX0ZyYXFEZlYwQVVMS2NWZUJvM0xlT0d0amcyM3haSDUydWNqbGxRQ1lwcUJmQUVXSXZ4Wi1RamgxTVBXWWMxQ3k1OW1tdVRQdnpWeTZZY2l5MjFfU1lQWUZDMVR1Y3JNM2pqejAtZUtxd0xrbzUwWHBPbU5Hdks0dEtPNkVCYWZyTQ?oc=5",
-   "medio": "Yariguíes Stereo",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-22T15:51:21Z",
-   "id": "8b6e004dc371"
   },
   {
    "titulo": "Más de 120 mil propietarios pagaron valorización en Bucaramanga y la obra no arranca: ¿Qué pasará con el dinero?",
@@ -559,17 +581,6 @@
    "region": "Santander",
    "fecha": "2026-12-22T03:21:00Z",
    "id": "b5fe65df8539"
-  },
-  {
-   "titulo": "Aumenta el riesgo de incendios forestales en Santander: 58 municipios están en alerta roja",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNXZZZUZrOVJkZTRHRmdIQmxuLWJJeXVBWEF0THZldXdoWlJUVkcydlhtbFdBRFIzZlZSUVFlNFBDQUs2YkJvNnpSVmcxajVGMGFISS15eTNkdHhHQ3hRakxyRmt2N0kxR2RlWXRVWmVpZWtZUy1Kek10V011UFRjNTdkMHdsVDAzSF84RkVmZ2pSSTNiaGFmdkdRdUlPZ1Bla2F2RkM5U1Bwc3kwR0tkWnVxdTRiMzJ6SkdCZE1ldWg1d9IB1gFBVV95cUxOVXJkaWwxU3FUV1pYOXQtYm9EdlUtV2NDNVFoclpOUmFDYWhCTVdyRFktaGs1dUdFbFpNMjZEN1pEclFtQ0cyclFuVTN4M1VaVmk1MnRmTUJObHppQkNzTGhSbXpMWkp0N1ZhZTFPYm1aRWRldU4ySndjYmRBTUNNN0lJclZBSFhlM2xSQk11azV2TjJyNHlrZUVCZ3BkOGtvTV9pay1sX0twcW1HY3FaTHNDZHhBcE1nRHRRTUpjUlVDT2ZHbUxNT0l0aUo1SFNwc0gxeW9n?oc=5",
-   "medio": "Caracol Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-21T12:37:33Z",
-   "id": "e7b446f2fd08"
   }
  ]
 }
