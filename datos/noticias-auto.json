@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T17:44:37Z",
+ "actualizado": "2026-12-24T22:55:29Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -37,88 +37,385 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 8,
+   "cantidad": 7,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "Cali cerrará su agenda deportiva 2026 con actividades para todos. ¡Conózcalas!",
-   "resumen": "Del 26 al 30 de diciembre, la Feria Deportiva 2026 ofrecerá una programación dirigida a todos los públicos, con espacios para disfrutar del deporte, la recreación, la inclusión y la integración familiar. Lea también…",
-   "imagen": "https://caracol.com.co/resizer/v2/IGHXOGGHDVGW7ONB7PPKG4TLNU.jpg?auth=47aaa5aaf53bad2b9a3b8482088e0986d094e0313a68fcb00a2f2ad1023be12d&smart=true&width=898&height=868",
-   "enlace": "https://caracol.com.co/2026/12/24/cali-cerrara-su-agenda-deportiva-2026-con-actividades-para-todos-conozcalas/",
+   "titulo": "Feid sorprende a sus seguidores en Navidad y anticipa su esperado ‘The Green Star Tour 2027’",
+   "resumen": "La Navidad llegó con una sorpresa para los seguidores de Feid. El cantante colombiano aprovechó esta fecha especial para compartir un mensaje en sus redes sociales que rápidamente llamó la atención de sus fanáticos…",
+   "imagen": "https://caracol.com.co/resizer/v2/6WGCLEHI55BXRNKU5OJWXOUYPU.jpg?auth=848a2d86fc34bc336faa7babe3e50448eb2c2ec1ee8b6885c6c5593ca056edf7&smart=true&width=1024&height=683",
+   "enlace": "https://caracol.com.co/2026/12/24/feid-sorprende-a-sus-seguidores-en-navidad-y-anticipa-su-esperado-the-green-star-tour-2027/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-24T17:36:25Z",
-   "id": "d48399f217eb"
+   "fecha": "2026-12-24T22:52:44Z",
+   "id": "28258438e7da"
   },
   {
-   "titulo": "Centro de Vida Marina alerta por nuevas obras irregulares en Playa Blanca y exige acciones",
-   "resumen": "El Centro de Vida Marina, antes Acuario del Rodadero, denunció públicamente la proliferación de construcciones presuntamente ilegales sobre terrenos de bajamar en Playa Blanca, Santa Marta. Según la organización, estas…",
-   "imagen": "https://caracol.com.co/resizer/v2/IPWYUKRYBBDFRJFLY3IFQ7337A.jpeg?auth=34b29b908276b7b301c1fcd68ee38a0652f60f8c18f7be469634dc3ee42648c8&smart=true&width=1600&height=1066",
-   "enlace": "https://caracol.com.co/2026/12/24/centro-de-vida-marina-alerta-por-nuevas-obras-irregulares-en-playa-blanca-y-exige-acciones/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T17:35:00Z",
-   "id": "bacffe31c2df"
-  },
-  {
-   "titulo": "Herramientas tecnológicas se convierten en pieza clave para fortalecer la seguridad en Medellín",
-   "resumen": "Con 612 dispositivos tecnológicos instalados en distintos sectores de la ciudad, Medellín reforzó su infraestructura de seguridad durante 2026. El despliegue incluye cámaras de vigilancia, alarmas comunitarias y botones…",
-   "imagen": "https://caracol.com.co/resizer/v2/OTQLHB5WQ5CVHFTVFSYR6B2JYE.jpeg?auth=eff752fedc3471259d13db509a63f4c109637d56d9ec3ddf93b92bdcc64390bc&smart=true&width=1170&height=662",
-   "enlace": "https://caracol.com.co/2026/12/24/herramientas-tecnologicas-se-convierten-en-pieza-clave-para-fortalecer-la-seguridad-en-medellin/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T17:33:20Z",
-   "id": "f36a58ee84b5"
-  },
-  {
-   "titulo": "Boxing Day de la Premier League 2026/27: siete partidos que marcarán la jornada del 26 de diciembre",
-   "resumen": "La Premier League se prepara para vivir una nueva edición del Boxing Day, una de las tradiciones más representativas del fútbol inglés. Para la temporada 2026/27, la competición tendrá siete partidos el sábado 26 de…",
-   "imagen": "https://caracol.com.co/resizer/v2/2A224QTKJBCIVHXPEB4BVN3ZWU.png?auth=c112933cdc22c054971b8b8b8d634f44fa8e295c565070e7ea3b76926e15b19e&smart=true&width=768&height=576",
-   "enlace": "https://caracol.com.co/2026/12/24/boxing-day-de-la-premier-league-202627-siete-partidos-que-marcaran-la-jornada-del-26-de-diciembre/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T17:11:32Z",
-   "id": "0664c6cca8e9"
-  },
-  {
-   "titulo": "Tras investigación de Caracol Radio, Fondo Milagro revisará contrato de demoliciones",
-   "resumen": "Tras las revelaciones realizadas por la Unidad Investigativa de Caracol Radio , donde se revelaron presuntas irregularidades en la contratación de asesorías técnicas para la reconstrucción tras el terremoto del 10 de…",
-   "imagen": "https://caracol.com.co/resizer/v2/YCIJK3IVNJB67M7U2PWU2RGZZ4.jpg?auth=279cea33a506b8aca3cd0916f2b2719ec4f759e72d89b4022b50f12f7656b946&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/24/tras-investigacion-de-caracol-radio-fondo-milagro-revisara-contrato-de-demoliciones/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T17:03:47Z",
-   "id": "f689e2f5875d"
-  },
-  {
-   "titulo": "El meteorólogo Max Henríquez alerta por mareas altas en Tumaco durante Navidad: advierte que el fenómeno podría repetirse en enero de 2027",
-   "resumen": "El experto pidió a los habitantes de ese municipio nariñense y de otras zonas costeras estar atentos entre el 24 y el 27 de diciembre.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b245a4769433.r_d.88-178-0.png",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/el-meteorologo-max-henriquez-alerta-por-mareas-altas-en-tumaco-durante-navidad-advierte-que-el-fenomeno-podria-repetirse-en-enero-de-3611688",
+   "titulo": "Drama del hijo del cuidador de motos asesinado por bomba en Jamundí: no ha recibido auxilios y pide ayuda tras la muerte de su abuelita en Venezuela",
+   "resumen": "EL TIEMPO cuenta la historia de Ángel González, el joven que quedó solo en Colombia tras perder a su padre en el ataque terrorista de 2024.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d9ab17ed59.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/drama-del-hijo-del-cuidador-de-motos-asesinado-por-bomba-en-jamundi-no-ha-recibido-auxilios-y-pide-ayuda-tras-la-muerte-de-su-abuelita-en-venezuela-3611842",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-24T17:01:57Z",
-   "id": "b4098313ec14"
+   "fecha": "2026-12-24T22:52:39Z",
+   "id": "d6ce5bd566a9"
   },
   {
-   "titulo": "La historia de Jesús, el joven santandereano que se convirtió en el primer ingeniero electricista en Colombia siendo sordoseñante, así lo logró",
-   "resumen": "Una compañera logró que sus compañeras aprendieran el lenguaje de señas y así todos los estudiantes se comunicaban con Jesús.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d4cfb423e3.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/santander/la-historia-de-jesus-el-joven-santandereano-que-se-convirtio-en-el-primer-ingeniero-electricista-en-colombia-siendo-sordosenante-asi-lo-logro-3611770",
+   "titulo": "Alcalde Char rinde cuentas en Barranquilla: 129.533 estudiantes con alimentación escolar, 5.649 viviendas mejoradas y 60 buses nuevos en Transmetro",
+   "resumen": "El Distrito movió más de 2 billones de pesos en contratos durante 2025, según el informe entregado a la ciudadanía.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d9883a9084.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/alcalde-char-rinde-cuentas-en-barranquilla-129-533-estudiantes-con-alimentacion-escolar-5-649-viviendas-mejoradas-y-60-buses-nuevos-en-transmetro-3611846",
    "medio": "El Tiempo",
    "fuente": "eltiempo",
    "region": "Colombia",
-   "fecha": "2026-12-24T16:55:33Z",
-   "id": "e0222df32683"
+   "fecha": "2026-12-24T22:51:39Z",
+   "id": "56f58f85f2fd"
+  },
+  {
+   "titulo": "Paisita 2: resultado del sorteo del jueves 24 de diciembre de 2026",
+   "resumen": "¿Ganó el Paisita 2? Consulte el número ganador de hoy jueves 24 de diciembre de 2026 y revise si la suerte lo acompañó en el segundo sorteo de la jornada.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/LLBCXFF4JZAGJNMJ2T5FTYDWWQ.png?auth=5eb246b033dea603de849ea9c206acb59866fd098f9b5ef25e8b267c04e4f686&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/paisita-2-resultado-del-sorteo-del-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T22:51:00Z",
+   "id": "780b1cb283ec"
+  },
+  {
+   "titulo": "¿Qué pasa si un trabajador se incapacita en medio de las vacaciones?",
+   "resumen": "Los trabajadores en Colombia, tal como lo indica el capítulo 4 del Código Sustantivo del Trabajo, tienen derecho a unas vacaciones remuneradas cada año correspondiente a 15 días hábiles , que podrán ser disfrutadas en…",
+   "imagen": "https://caracol.com.co/resizer/v2/YGS2BFDH7JDHPJPS7S4WXFN2GQ.jpg?auth=43e82cabbf00de52dead70cc63a19b12218ecbebdd4808677deb3fd8fb6a195c&smart=true&width=8256&height=5504",
+   "enlace": "https://caracol.com.co/2026/12/24/que-pasa-si-un-trabajador-se-incapacita-en-medio-de-las-vacaciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T22:46:00Z",
+   "id": "ecdd39f5389d"
+  },
+  {
+   "titulo": "Petro pide al presidente De La Espriella retractarse sobre señalamientos de la campaña del 2022",
+   "resumen": "Sigue la polémica por el video de la campaña presidencial del 2022 y los señalamientos contra el expresidente Gustavo Petro. Se trata de un video en el que se observa al presidente Abelardo De La Espriella durante un…",
+   "imagen": "https://caracol.com.co/resizer/v2/DOOP2GGNEZASDPBFJNBJMVNOVM.jpg?auth=f3cffab6b8bb154017db27a629e2d819a8df488f93f10ae02801bcbde26f31c3&smart=true&width=2000&height=1300",
+   "enlace": "https://caracol.com.co/2026/12/24/petro-pide-al-presidente-de-la-espriella-retractarse-sobre-senalamientos-de-la-campana-del-2022/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T22:34:04Z",
+   "id": "52cdda7d30cf"
+  },
+  {
+   "titulo": "Aplazan nuevamente audiencia contra Yahir Acuña: continuará el 30 de diciembre",
+   "resumen": "Por segunda vez fue suspendida la audiencia de solicitud de medida de aseguramiento contra el alcalde de Sincelejo, Y ahir Acuña Cardales, y otros cuatro procesados por presuntas irregularidades en el manejo de recursos…",
+   "imagen": "https://caracol.com.co/resizer/v2/VBVDBDBQ5JH43C72Z2F5MAKHCA.jpg?auth=0311815c7d588c5406920138ad637c8749a8bfc9228931df495fa57de921f108&smart=true&width=2331&height=641",
+   "enlace": "https://caracol.com.co/2026/12/24/aplazan-nuevamente-audiencia-contra-yahir-acuna-continuara-el-30-de-diciembre/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T22:27:46Z",
+   "id": "58d569f83bde"
+  },
+  {
+   "titulo": "Temblor en Santander este 24 de diciembre: ¿dónde fue el epicentro?",
+   "resumen": "Los registros del Servicio Geológico Colombiano localizaron el evento sísmico en una zona cercana a Bucaramanga, en Santander.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/AW4SNFCBNNAIJD22WIQRJ4EUPE.webp?auth=8d037f548c94368ab49f1cb00c759e6decddf25b6e67ace5a60a308c85643e40&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/24/temblor-en-santander-este-24-de-diciembre-donde-fue-el-epicentro/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T22:25:44Z",
+   "id": "89216adb30ce"
+  },
+  {
+   "titulo": "Camión de carga cayó a un abismo en la vía entre San Gil y Bucaramanga: hay paso restringido cerca del Parque Nacional del Chicamocha, en Santander",
+   "resumen": "Las labores para extraer el automotor de la hondonada continúan en el sector mientras uniformados controlan el flujo de automotores.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d94c5a1e93.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/santander/camion-de-carga-cayo-a-un-abismo-en-la-via-entre-san-gil-y-bucaramanga-hay-paso-restringido-cerca-del-parque-nacional-del-chicamocha-en-santander-3611841",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T22:22:46Z",
+   "id": "8215388b23c5"
+  },
+  {
+   "titulo": "Suma máxima de efectivo que se puede transportar en Colombia: Evite sanciones",
+   "resumen": "En Colombia, a pesar de que cada vez es más frecuente el uso de pagos electrónicos y de billeteras digitales para hacer transacciones, el uso del dinero en efectivo sigue dominando. Una encuesta del Banco de la…",
+   "imagen": "https://caracol.com.co/resizer/v2/P6LAQ7N7HRDY3N7OAXQLOLZ7AQ.jpeg?auth=dd98f983ee9efc27bcc1d7c1200c9421dcbcb0a0f795256d198a8bbac9ebc85a&smart=true&width=1056&height=793",
+   "enlace": "https://caracol.com.co/2026/12/24/suma-maxima-de-efectivo-que-se-puede-transportar-en-colombia-evite-sanciones/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T22:11:22Z",
+   "id": "6ed91dc9459d"
+  },
+  {
+   "titulo": "Hallan cuerpo incinerado en zona boscosa de la vía Bucaramanga-Girón",
+   "resumen": "Las autoridades buscan establecer quién era la persona encontrada sin vida y en qué circunstancias ocurrió su muerte.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/QVCFMJHZV5FEZEVBRXX5XEE2MY.jpg?auth=aefd7290677a61532758665acf8a8c77f164c7cf8404add494db5cad2b2ed5fe&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/24/hallan-cuerpo-incinerado-en-zona-boscosa-de-la-via-bucaramanga-giron/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T21:55:50Z",
+   "id": "bd55d373df8f"
+  },
+  {
+   "titulo": "Sporting rechaza oferta de club de la Premier League por Luis Suárez",
+   "resumen": "Luis Javier Suárez vuelve a ser protagonista del mercado de fichajes europeo . El delantero colombiano , que atraviesa una destacada temporada con el Sporting de Lisboa , despertó el interés del Everton de Inglaterra…",
+   "imagen": "https://caracol.com.co/resizer/v2/JEWIEKYLWVFQBELYXVU3OJKFUE.jpg?auth=7fab885e31bf39d8031f79885d13bb0e1033038e5f7ea06e24fd73d1a99929c3&smart=true&width=1024&height=683",
+   "enlace": "https://caracol.com.co/2026/12/24/sporting-rechaza-oferta-de-club-de-la-premier-league-por-luis-suarez/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T21:47:46Z",
+   "id": "6c0ea5de93ec"
+  },
+  {
+   "titulo": "ÚNICO portal para pagar el pico y placa solidario 2026 ¿Cuánto vale y cómo saber si está activo?",
+   "resumen": "Los conductores de Bogotá que necesitan utilizar su vehículo particular durante los días de pico y placa pueden acogerse al permiso de Pico y Placa Solidario. Esta alternativa, habilitada por la Secretaría Distrital de…",
+   "imagen": "https://caracol.com.co/resizer/v2/6FHC4FWUZVECNFKJ5MXJB3HPGE.png?auth=1441f4e78e4af581dffea76c0a6466d1bbdc37d11ab1ca7d1684723ced2e8650&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/24/unico-portal-para-pagar-el-pico-y-placa-solidario-2026-cuanto-vale-y-como-saber-si-esta-activo/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T21:47:32Z",
+   "id": "c5e4ecc035b3"
+  },
+  {
+   "titulo": "Panachi, el mirador de 360 grados para contemplar el Cañón del Chicamocha para turistas durante las vacaciones de diciembre",
+   "resumen": "",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d6e3a33eb9.r_d.468-403-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/santander/panachi-el-mirador-de-360-grados-para-contemplar-el-canon-del-chicamocha-para-turistas-durante-las-vacaciones-de-diciembre-3611813",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T21:40:00Z",
+   "id": "63ab2ec9e378"
+  },
+  {
+   "titulo": "¿Cuánto pagan por trabajar el 25 de diciembre de 2026 en Colombia?",
+   "resumen": "La reforma laboral estableció cambios en el pago de los días festivos. Conozca cómo se calculan los recargos para quienes trabajen durante Navidad.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/CJXKW6H7SNFLLIKJAF4U3R4HZE.jpeg?auth=8aa9abf5c6f6ef540a99646bdc556b11573910c23e857b646131c165c5768de1&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/economia/2026/12/24/cuanto-pagan-por-trabajar-el-25-de-diciembre-de-2026-en-colombia/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T21:31:16Z",
+   "id": "eec6096d55f1"
+  },
+  {
+   "titulo": "Nochebuena en Barranquilla: cómo reconocer una botella de licor adulterado y por qué los síntomas de intoxicación pueden aparecer muchas horas después",
+   "resumen": "La Policía incautó 490 envases en Galapa a mediados de diciembre. El INS no reporta casos por metanol esta temporada.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d879374415.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/barranquilla/nochebuena-en-barranquilla-como-reconocer-una-botella-de-licor-adulterado-y-por-que-los-sintomas-de-intoxicacion-pueden-aparecer-muchas-horas-despues-3611837",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T21:07:47Z",
+   "id": "f70d1a2592f4"
+  },
+  {
+   "titulo": "El Jaragual abre sus puertas para contar las historias detrás de la salsa durante la Feria de Cali: se enmarca en el Encuentro de Melómanos",
+   "resumen": "La carpa académica del Encuentro de Melómanos y Coleccionistas 2026 reunirá a escritores, periodistas y músicos del 26 al 30 de diciembre.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d85046f889.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/el-jaragual-abre-sus-puertas-para-contar-las-historias-detras-de-la-salsa-durante-la-feria-de-cali-se-enmarca-en-el-encuentro-de-melomanos-3611836",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T21:00:24Z",
+   "id": "9819504bebf6"
+  },
+  {
+   "titulo": "Camión cayó a un abismo en la vía San Gil-Bucaramanga y el paso sigue restringido",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjNsMTFvMmF0OG5CNmw1dHpibmtWR2xDMVVJQmUyZlBFcG1fTUp1N0FwcGVheU9fM29oMnVvNDFhYzJxNl9NUXhpZFhtaGMwUEhpT1NOdVdFUjFESEtrQ3VreDZhU21xYm9zX2ktZFVjdXE0SUdTZHdQQ3RiYkt2czZzSzNZMEFHNHFXRjAtU3ZPNXJob0JjWV9UX091X2JHRzRiWlFQNDlHbDVVQWhsYkJZZVhZZw?oc=5",
+   "medio": "Minuto30",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T20:51:35Z",
+   "id": "e4928eff6302"
+  },
+  {
+   "titulo": "Capturaron a un estadounidense que habría arrollado a un motociclista en San Gil, Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV0h3c1RSeVJEZFI3dFJZaGVVVVRnWlVacjl4cEVYQU5ZLXVnek9SQ09JSUY3TXRVMEo3Y1pvNEROalJiQVdXbUk5X3c3LTFScEFoY0JWc19XS3UxX0w0bFlCVWgyNWxEd2ZrYlNMRVh3ZnNpNjZndDlKSUFpTUVtbzR0QUtSdHBtTHM0RUlsRkdMbThxaVpzeUFGbHlsT2RxYTBpX0JwYUNXYnFxbkpENDllYmc2WHRZUHNjWk1LRjd1R24xQUVGdnFrV0JOcUpRTmtMNzBLUzBiUdIB7gFBVV95cUxOWXkwYUJYMldUYzZoQ2RPSHhIRVNOcDB2QzBtcEhsb2tDZF9YZGNMRHN3aWpCcFZKQmxrd21waVFzV2llV29MSTQ0T0dwNUNKUnRiNkd6eFVXMXN5aEUweXlSZVVET2xIRnotUFlmZ3MtN1psZkM4UnZJMTY4MzJQaHFkd1FmT2hPYUx0SGdwaGZ4WUgzLWRjeVRWc014elBTVmZIbWRNd0IwTEd0NlNCQXoybk51eTlRV1FreGNiNktTekt2UEowcm5XTmJVbHJSM0R0aVY2c2dPRmY1c3JVQzZnc0RaVUVUY3hTUXdn?oc=5",
+   "medio": "El Espectador",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T20:51:33Z",
+   "id": "a040e453d7fb"
+  },
+  {
+   "titulo": "Súper Astro Sol: resultado del sorteo de hoy jueves 24 de diciembre de 2026",
+   "resumen": "¿Es uno de los ganadores? Este es el número ganador del último sorteo de Super Astro Sol del jueves 24 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/WKKIACZW5NCD5G5GEYR7WF3T7M.jpg?auth=296777dacbe2519e96a8dd4fc219d36340bcfca2729bc268690979b3214f1967&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/super-astro-sol-resultado-del-sorteo-de-hoy-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T20:51:00Z",
+   "id": "eb500f0af783"
+  },
+  {
+   "titulo": "Santa Marta cierra los lavaderos de carros y motos los miércoles y restringe el cambio de agua en piscinas por la sequía, en plena temporada turística",
+   "resumen": "El Dadsa anunció operativos con la Policía Ambiental y sanciones para quienes incumplan. La norma puede prorrogarse.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2020/03/09/5e6680c9c8454.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/santa-marta-cierra-los-lavaderos-de-carros-y-motos-los-miercoles-y-restringe-el-cambio-de-agua-en-piscinas-por-la-sequia-en-plena-temporada-turistica-3611835",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T20:40:33Z",
+   "id": "a33026355a33"
+  },
+  {
+   "titulo": "En video | Intolerancia en Antioquia: un grupo de personas atacó a machetazos un furgón en Bello",
+   "resumen": "Aunque este video se volvió viral, las autoridades confirman que no hay denuncias ni fecha exacta del ataque ocurrido en plena vía pública en Bello.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d7f000b25e.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/en-video-intolerancia-en-antioquia-un-grupo-de-personas-ataco-a-machetazos-un-furgon-en-bello-3611826",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-24T20:38:26Z",
+   "id": "33e0fd91979d"
+  },
+  {
+   "titulo": "Emergencia en Sopó por incendio forestal cerca de la Cabaña de Alpina",
+   "resumen": "Organismos de bomberos atienden la conflagración en una zona montañosa del municipio de Cundinamarca, mientras habitantes del sector reportan la presencia de humo y fuertes olores.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/2UNX6YSO5BBEROCAM4ICVS2HCQ.png?auth=b03c1229a9dbedc268e0a167d4fb71a1b6dab923de1841931c12447a9e2b77b9&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/24/emergencia-en-sopo-por-incendio-forestal-cerca-de-la-cabana-de-alpina/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T20:38:09Z",
+   "id": "912543b14cf6"
+  },
+  {
+   "titulo": "Dorado Tarde: resultado del sorteo del jueves 24 de diciembre de 2026",
+   "resumen": "Conozca el resultado del Dorado Tarde y La Quinta del jueves 24 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/ZUL72OLL25BAJPJ46EM2O3DWFQ.png?auth=0fce2485b55f58a3b91979e8e4a9794d121e1478449dccdd02041d8273252be2&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/dorado-tarde-resultado-del-sorteo-del-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T20:20:00Z",
+   "id": "dbac6156305e"
+  },
+  {
+   "titulo": "Regresan a Colombia 79 connacionales atrapados en Brasil tras una estafa; 50 son menores de edad",
+   "resumen": "Luego de dos días atrapados en Foz de Iguazú, Brasil, 79 colombianos regresan a Colombia en un vuelo humanitario, tras ser víctimas de una presunta estafa por parte de una agencia de viajes . Su regreso a casa se logra…",
+   "imagen": "https://caracol.com.co/resizer/v2/J4OL2GUMHNAARLYH4RHJKV3GTM.jpeg?auth=5019a5263f4fa694acc990517d03f85506f7446b9cce250d5c6e61a263347602&smart=true&width=1280&height=960",
+   "enlace": "https://caracol.com.co/2026/12/24/regresan-a-colombia-79-connacionales-atrapados-en-brasil-tras-una-estafa-50-son-menores-de-edad/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-24T19:54:45Z",
+   "id": "743bdaa6bf04"
+  },
+  {
+   "titulo": "Motilón Tarde: resultado del sorteo del jueves 24 de diciembre de 2026",
+   "resumen": "¿Ganó el Motilón Tarde? Consulte el número ganador del sorteo del jueves 24 de diciembre de 2026 y revise si es el nuevo afortunado del chance en la región.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/NZCVTNZUHNASXCYNJBUXMARNOE.png?auth=5dbb52dbf5a556dabbeff062cb301517e30b07a536f94536f295d9a1cac4805e&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/motilon-tarde-resultado-del-sorteo-del-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:54:00Z",
+   "id": "3333a5e974cc"
+  },
+  {
+   "titulo": "Fondo Milagro revisará contrato de asesoría para demoliciones",
+   "resumen": "Fondo Milagro revisará el contrato de asesoría para demoliciones tras una solicitud de la Procuraduría. La entidad pidió activar auditorías y verificar la idoneidad del contratista ahora.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/7NHHEJSUZNE4ZBBUK76LYRVZJQ.jpg?auth=e805adce2205b53bee50ef62dce6323599fbfeef4156e0d1101f5e303dcc10c4&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/colombia/2026/12/24/fondo-milagro-revisara-contrato-de-asesoria-para-demoliciones/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:48:58Z",
+   "id": "c9e88f9bfc74"
+  },
+  {
+   "titulo": "Los cuatro municipios del AMB suspenden el pico y placa en fin de año, pero no se unificó la medida",
+   "resumen": "El pico y placa se suspende desde este 24 de diciembre de 2026 en Floridablanca, Girón y Piedecuesta, mientras que en Bucaramanga se levantará el 28 de diciembre. La medida se restablecerá el 12 de enero de 2027.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/IXNYU3A4WRGDZFFPYN2FSOWREA.jpg?auth=b531058f502ab28eaeeba3e1b31557283685918ded915c6b324a93ddc46df5be&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/23/los-cuatro-municipios-del-amb-suspenden-el-pico-y-placa-en-fin-de-ano-pero-no-se-unifico-la-medida/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:47:42Z",
+   "id": "f89e270d7c36"
+  },
+  {
+   "titulo": "Claman por la libertad de seis policías secuestrados para que puedan regresar a casa",
+   "resumen": "Mientras sus familias exigen su libertad, la Policía Nacional aseguró que continúan las operaciones de búsqueda.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OXLNWR4KYBDU5PSLESNQ526HEM.png?auth=af47d3969c5dc9c43ea11fbd9aaaf5adda3046473dc6abad26524526f0b3ea12&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/judicial/2026/12/24/claman-por-la-libertad-de-seis-policias-secuestrados-para-que-puedan-regresar-a-casa/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:44:12Z",
+   "id": "d698d8f962e5"
+  },
+  {
+   "titulo": "Culona Día: resultado del sorteo de hoy jueves 24 de diciembre de 2026",
+   "resumen": "Conozca los resultados del último sorteo de Culona Día del jueves 24 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/F2Q6ZBJXKVBXTCSERXN25SH2LY.png?auth=060a26efb9ad96d4f2fdca7bdb6597d7983e2933c0cd085a3b20bd188609e35b&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/culona-dia-resultado-del-sorteo-de-hoy-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:40:47Z",
+   "id": "5e4cd54635cf"
+  },
+  {
+   "titulo": "Capturan a estadounidense por atropellar y causar la muerte de motociclista en San Gil | El Colombiano",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVBNZi1JNm14QkMxZXBLYmVLcUtXRDlyTjg3UDhEMzVIaVN4ZXU0aUJ6dHNPQ2RMYlFwVGxvLVV3a213aHhOZ0g5dExXNV9NVkU1dDFOQzlNZlRBXy1DU3NwNXBlVHYtaEUzVmtRSzZ0Q202a2l3VTJVeWlRSXVmekNRU2lEaTFEUGhrTTVMeEZsQmtPeU9GMTBmUl9PVkVCYzlfVGJWcHhoN1NQaHdCblhmMDM1MWF5SWNqcGxyWUhGemZzaFBGUGJ6VTJwZjBJZl9v0gHYAUFVX3lxTE9OeEh3SVZZakVJQnNCU200YkJLUGcyaXA5LVhFZE9pU0E4SWRmXzFsYjN5cGhNWllaQk9NRV9lLTBqLUtHTTRkc1pHSFI3VzloZ3ZQNnhKdmdGOFdXeVNOeVhNVGVPTHBZdVF3ZkljNjBLQlRYdzZ5cFlWa1VSTV9DWXhVV3dMZzMtRUFhSldXcXlrS1d2cTVPVEpFbUF2TVM3bGttSi1VT0hKa3hFRm92U2p4M2lHY1g5dllWQ1FMQUctRi16VXVGMHlzb0x2Z24yQ3Zkemphdg?oc=5",
+   "medio": "El Colombiano",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:25:46Z",
+   "id": "3a05ff707508"
+  },
+  {
+   "titulo": "Caribeña Día: resultado del sorteo del jueves 24 de diciembre de 2026",
+   "resumen": "Conozca el resultado del sorteo del chance La Caribeña Día de hoy jueves 24 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/JOLT6WFV2ZAFTGE7K5SQL7WAXM.png?auth=75d35e95caebace16a1513c42d9be7d481508fae38973d7a5fdccb5a44eb54b6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/caribena-dia-resultado-del-sorteo-del-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:24:00Z",
+   "id": "5e6b153a0063"
+  },
+  {
+   "titulo": "Sinuano Día: resultado del sorteo de hoy jueves 24 de diciembre de 2026",
+   "resumen": "Este juego, que goza de una gran popularidad en varias zonas del país, se juega dos veces al día durante toda la semana. Este es el resultado del sorteo de hoy jueves 24 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/ZYEGGCJK6ZECLDLQUHCJXAUCTA.jpg?auth=c27e9be91230c6dbba7b5a21cbbd79e6ba628fc15a5a1e69626377cd866ef7db&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/24/sinuano-dia-resultado-del-sorteo-de-hoy-jueves-24-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T19:21:00Z",
+   "id": "163008dbaf0a"
+  },
+  {
+   "titulo": "Auxilio de transporte 2027: ¿Cuánto representa por día y qué cantidad de pasajes de transporte público alcanza a cubrir?",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1ZscTJzbmg3SnE0Q0FoZDRCczNqRnlsUkh4aS1PUk9kWEZZZXB6LXlLWFBmY3lOU2RDOWthN0psUDhEMkFDZDlhOTZLVG1Fal9nbUVPUmJBQ0RFbmFGVFE4c1lXaHNCZkJwRmoweFQ0cTRydkNpSnZqR3VMNTBidG5iN1ZIaGVsVjg1Nzl6Rk5UUms2RUppcmlIYVBPbWVGamNDbmt4ZjF5M2Jzbm1pNHdyYWFVSHY3eERHeXZ5dS1YbVl0MENnUS05eUZRSDFVM1NrVXlBN0Via1ZsZldZaHF3eEV5RVRKN1ZtVA?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-24T18:08:13Z",
+   "id": "972779971cff"
   },
   {
    "titulo": "¿Cuánto cuesta subir a Monserrate a ver luces esta Navidad 2026? Tarifas, horarios y recorrido",
@@ -132,26 +429,15 @@
    "id": "422fe2d64cfb"
   },
   {
-   "titulo": "Carnaval de Barranquilla alerta por discotecas y bares que venden cupos para salir en la Guacherna y la Batalla de Flores 2027 sin tener autorización",
-   "resumen": "Quien compre esos paquetes puede perder la plata. Los grupos que incumplan las reglas se exponen a sanciones.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/02/12/65ca6d936a17d.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/carnaval-de-barranquilla-alerta-por-discotecas-y-bares-que-venden-cupos-para-salir-en-la-guacherna-y-la-batalla-de-flores-2027-sin-tener-autorizacion-3611768",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRLRkgtQm1DX0ZmdzdNWXZ3Z1JaTDJsZF9GWkdOSzVaUGE5NFhVWTNUbXVtTFhRWDhuLTBucVdNZEZhVG1UVHc5M19rZWpmcmRlT01Gc0FVZmQtY3V5bUo5R1Z6ZjZKREt2ZkF0aXVpbTk2bldnc3RDUjhCVVNycU5qSXR2blRFSnZHZ0Q2MVlyR0UzRWlfRU1qSjJVWDY4MTE3SDJudGlBeno5NnNZYl80YlFpRG1LR09wMHZSUjlXclE?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-24T16:44:55Z",
-   "id": "cf8a22170451"
-  },
-  {
-   "titulo": "Así fue como el Ejército evitó una tragedia a cinco kilómetros a la redonda en la vía Panamericana: halló 10 cilindros y 78 explosivos en un camión",
-   "resumen": "El Grupo de Manejo de Artefactos Explosivos Nº 3 neutralizó 13 medios de lanzamiento en un furgón ubicado en el sector La Reina, municipio de Patía.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d421acd097.png",
-   "enlace": "https://www.eltiempo.com/colombia/cali/asi-fue-como-el-ejercito-evito-una-tragedia-a-cinco-kilometros-a-la-redonda-en-la-via-panamericana-hallo-10-cilindros-y-78-explosivos-en-un-camion-3611756",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T16:20:17Z",
-   "id": "0e89c84d9eec"
+   "fecha": "2026-12-24T16:40:20Z",
+   "id": "0132025a58d4"
   },
   {
    "titulo": "¿Cuál será el clima en Navidad 2026?: IDEAM revela el pronóstico del clima en Colombia del 24 al 27 de diciembre",
@@ -165,26 +451,15 @@
    "id": "d778e8cf7d51"
   },
   {
-   "titulo": "Navidad enlutada en Barranquilla: investigan crimen de adolescente de 14 años que intentó proteger a su madre de un ataque armado",
-   "resumen": "Investigan si el homicidio guarda relación con las disputas entre ‘Los Costeños’ y ‘Los Pepes’. Ya son 94 las mujeres asesinadas en el Atlántico.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/01/20/678eaf20574c0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/navidad-enlutada-en-barranquilla-investigan-crimen-de-adolescente-de-14-anos-que-intento-proteger-a-su-madre-de-un-ataque-armado-3611747",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T15:42:36Z",
-   "id": "1af50d8fd47a"
-  },
-  {
-   "titulo": "Explosión en zona de una estación de gasolina deja cuatro heridos en la vía Cali-Yumbo, en el Valle: lo que se sabe de la emergencia",
-   "resumen": "Los afectados fueron trasladados en ambulancia a Cali. Las autoridades abrieron investigación sobre lo ocurrido.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d3848e46e1.r_d.515-564-1.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/explosion-en-zona-de-una-estacion-de-gasolina-deja-cuatro-heridos-en-la-via-cali-yumbo-lo-que-se-sabe-de-la-emergencia-este-24-de-diciembre-3611743",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T15:33:30Z",
-   "id": "53c5748ec109"
+   "titulo": "¿Cómo les fue a los siete representantes por Santander?",
+   "resumen": "Los siete congresistas de Santander sumaron 105 participaciones en proyectos de ley durante los primeros cinco meses de esta Legislatura. Sin embargo, las cifras evidencian diferencias en su actividad: mientras algunos…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/IX2TEGRWRZHQJPJ257KCRR5UVI.jpeg?auth=7713ec28a32186a8a6c2ca43866e4431340b49fe6c9dc120bd0037b23adb5db8&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/politica/2026/12/24/como-les-fue-a-los-siete-representantes-por-santander/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-24T15:32:00Z",
+   "id": "a3e729ae04b0"
   },
   {
    "titulo": "Tragedia en Santander: madre e hija adolescente perdieron la vida en accidente de tránsito en la vía San Gil-Bucaramanga",
@@ -198,28 +473,6 @@
    "id": "d12feb8fffe2"
   },
   {
-   "titulo": "Pelea por una herencia habría desatado el crimen en Medellín: una pareja fue capturada con arma y silenciador mientras huían en carro",
-   "resumen": "Cámaras rastrearon un carro rojo hasta Aranjuez; incautaron pistola Jericó, supresor y un vehículo, y la Fiscalía avanza en audiencias preliminares.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/24/6b2d34c6aa8ed.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/pelea-por-una-herencia-habria-desatado-el-crimen-en-medellin-una-pareja-fue-capturada-con-arma-y-silenciador-mientras-huian-en-carro-3611742",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T15:27:51Z",
-   "id": "dc6541891b47"
-  },
-  {
-   "titulo": "Murió David Manzur, referente de la pintura y el grabado en Colombia",
-   "resumen": "Este 24 de diciembre de 2026, se confirmó la muerte del maestro David Manzur por causas naturales. Su deceso ocurrió en el municipio de Barichara, en Santander, un territorio que el propio artista había elegido para…",
-   "imagen": "https://caracol.com.co/resizer/v2/SBZHINBIVFESFJMLEJI4GL3OX4.jpeg?auth=0f643923c9d70ab5752945cf32bcd385666db549fd6ed7f73531d999bbf08968&smart=true&width=992&height=558",
-   "enlace": "https://caracol.com.co/2026/12/24/murio-david-manzur-referente-de-la-pintura-y-el-grabado-en-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T15:15:33Z",
-   "id": "d08831bcf6f6"
-  },
-  {
    "titulo": "Horario de supermercados en Navidad 2026: Así funcionarán D1, Ara, Jumbo y Alkosto el 24 y 31 de diciembre",
    "resumen": "",
    "imagen": "",
@@ -231,17 +484,6 @@
    "id": "5d8b6b298e10"
   },
   {
-   "titulo": "¿Contratos hechos a la medida? La SIC investiga posible direccionamiento en convenios del Inder Medellín durante la alcaldía de Daniel Quintero",
-   "resumen": "La entidad analiza 53 convenios firmados en ese cuatrienio. El caso se suma al juicio penal que adelanta la Fiscalía contra exfuncionarios.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/01/14/6786ccf3e9550.r_d.521-805-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/contratos-hechos-a-la-medida-la-sic-investiga-posible-direccionamiento-en-convenios-del-inder-medellin-durante-la-alcaldia-de-daniel-quintero-3611733",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-24T14:58:34Z",
-   "id": "4ad3a5d396f5"
-  },
-  {
    "titulo": "Recolección de basuras en Bogotá tendrá cambios este 24 de diciembre: Estos son los horarios por operador",
    "resumen": "",
    "imagen": "",
@@ -251,50 +493,6 @@
    "region": "Colombia",
    "fecha": "2026-12-24T13:55:54Z",
    "id": "f79303ddcea9"
-  },
-  {
-   "titulo": "Recordando a David Manzur en 6AM W: las entrevistas del maestro con Julio Sánchez Cristo",
-   "resumen": "En 6AM W de Caracol Radio recordamos al maestro David Manzur, uno de los referentes de la pintura y grabado más importantes de Colombia, cuya obra dejó una huella imborrable en la historia del arte nacional e…",
-   "imagen": "https://caracol.com.co/resizer/v2/7IUPL2RM7RFRPJNQNMC6ZC32V4.jpeg?auth=56e4f82be26a49e5e4b1510edaf14e2e11bca3b6f750941ed8b83c0fa60acadb&smart=true&width=975&height=732",
-   "enlace": "https://caracol.com.co/2026/12/24/recordando-a-david-manzur-en-6am-w-las-entrevistas-del-maestro-con-julio-sanchez-cristo/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T13:52:02Z",
-   "id": "4ef4ed93e4d0"
-  },
-  {
-   "titulo": "Así fue la última entrevista de David Manzur con Julio Sánchez Cristo dos días antes de su muerte",
-   "resumen": "Este 24 de diciembre de 2026 s e confirmó la muerte del maestro David Manzur, a los 97 años. El artista falleció por causas naturales en Barichara, Santander, donde vivía, según informó su equipo de trabajo. El maestro…",
-   "imagen": "https://caracol.com.co/resizer/v2/LMYEWTWHSZC3BABHI5LPV7TFSI.jpg?auth=302d7ad46ef082fceeadc22e9113d4ebe2a5e66053764caa1ff0a2be11464392&smart=true&width=650&height=488",
-   "enlace": "https://caracol.com.co/2026/12/24/asi-fue-la-ultima-entrevista-de-david-manzur-con-julio-sanchez-cristo-dos-dias-antes-de-su-muerte/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-24T13:46:58Z",
-   "id": "bedc9248876e"
-  },
-  {
-   "titulo": "Capturan a estadounidense por atropellar y causar la muerte de un vigilante en San Gil",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQazNpa0o4UWhjTTAtbUNrMWRZelNzVk1YSUliZkVFQ3BFZ1ZRVDJjRUxSREREQlF2a01pZ1drcjg4WEpsX2tWZnZIS3VIMFQ4aHRPc1d2M214OWxMOTU2UHV6Z2tDVVZVVzBzYjd0NEdJZU90Nm1qUmdxZFJYbHlfNVF6TnB2X1RtX1Z3Z0Vtc2c0RXYtdnA1cm1RQ0h4X0dUMTJPOGZIcUE3YWY1TmRMb2RUNU5QODd2djBsd0tMclAxYklaYzBvOUpjQU1ZMThZNDFz0gHgAUFVX3lxTE5vNE9PRTUyaUxNNHRpQWd0WkQzYU9EdFdtZmNKbDFaVUU1WnBYRWY4Y2dkUHcyb2EyTm1nYklET3E4UkxqRWhSOWRINTNSdG1IN0wxTzN4QkFvcHJXVGxZam92ZkhESlliM1BGYTQxdldQVmNzeVlXMFhsQWFmZ3FxTGNmSmk0ME5LR1dKcjVqa2E2bHA1bG02OUFDdGg0TE14UjhPNWdyWHBST1p1Q3dHMWxVc3M3ZExELVJNd05vRkFUcWlmWUVzU0JtR2pNZk5JMkUzdW9oeEdCN0JxYVdK?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-24T12:10:32Z",
-   "id": "3a05ff707508"
-  },
-  {
-   "titulo": "Controlan incendio forestal que consumió cerca de 30 hectáreas de bosque en Santander",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYTRFNXVLejdUZEh3Rk1YdmVFV2NHQ3dFUE94c29hdzZRUWRpN1FVNXVkMDJDR0hTNXJnaEJBa1JDd1ZyTDhSYVdLemUteWk5T2tITzlYV0lCa0pwV2hETjZ0Rk9qZ3NoTW00ODhEVEV1Mm1IQWFJMVEyTFNxeUFKdnlWWDFOaHFrX2V0WXVsRXczLXpSdFhwcUZQVWZYU0Y4VnM5TEhhNlZxajI0S24wTkFLREtEbkpyUDNIWElzNlI2alVqYTRpclNvLVMxT0pxS3fSAd8BQVVfeXFMTzlTNHNuYTRuYjBiR2dNd2ZJSFRNd19SWldsM0hzb1BIVDZiZ0NJNGZLVjBueVdIcElLazNiMjRUMFpEYmJPeFJ4X3pkcmtHSkdaLU43VzN1SElEcDZzcXRiYWEza1VxXzYzaGc2UldLSnBONFFjN1JTMkxMSzg1UVctWmFiR2ZyN29mNkNBVGIwMmE0bUtQQXU0TEc1SkZUWVVINXNWbGVEWXZaVHh2U1lNSWVBX0ZONTVmVU0yeVk5WW15V1pva3dnQ2ZqcE9PdnlxbG1TWlQxZ3ZuUXR0SQ?oc=5",
-   "medio": "Blu Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-24T11:52:02Z",
-   "id": "0c1f6f041da6"
   },
   {
    "titulo": "RCN Radio",
@@ -330,72 +528,6 @@
    "id": "04e2ca6f80ae"
   },
   {
-   "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRLRkgtQm1DX0ZmdzdNWXZ3Z1JaTDJsZF9GWkdOSzVaUGE5NFhVWTNUbXVtTFhRWDhuLTBucVdNZEZhVG1UVHc5M19rZWpmcmRlT01Gc0FVZmQtY3V5bUo5R1Z6ZjZKREt2ZkF0aXVpbTk2bldnc3RDUjhCVVNycU5qSXR2blRFSnZHZ0Q2MVlyR0UzRWlfRU1qSjJVWDY4MTE3SDJudGlBeno5NnNZYl80YlFpRG1LR09wMHZSUjlXclE?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T21:44:01Z",
-   "id": "0132025a58d4"
-  },
-  {
-   "titulo": "Vigilante del C.C. El Puente en San Gil murió arrollado por un estadounidense que intentó fugarse",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLURSX1drR1dWRFhKb090bGhqQ2N0bnlRMjlJMVBZWVhvWm5rVVNYNDZWS2hMR3JmWVJkV18zNy1Ta24zcjU0WXNFR0FPQ0VUXzFUVm1fUUZPZWk2bHR1SFpvVG50WXFmclBmUEEwb0dBMlJuWXJfRWRyVVhpUTNUaGR4WEdaTTFQVGFLQ2lSM2JmX0FFMzkzamNqVkNFamltbDl4S2pwRGlKMFV1SHRBVHhIWWdaZXRROV9UdFRkUjdGRzZDc0NiYUhheEVZb1E?oc=5",
-   "medio": "Ke se dice",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T20:22:37Z",
-   "id": "a96b6001d3c0"
-  },
-  {
-   "titulo": "SOAT 2027: Estos serían los nuevos precios para motos, carros y camionetas en Colombia",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZXIxNklUMVJ4R2FXdDV5SlcweEFSTGlkUTBWb2drOWpibGN4TmVORkJWMXdJOHdQX0hCc3hVMVF1MWpKUVdrUTNaVkdtSnVIM3NlY1FWVmxXS3ZWNUo5cUlscGc3VjgzSnlKTk5nWGhuLUljRzkzbk1aQkFFU2pYSV9DSlFZazJ2REpmUXRxbk5OMDdNMzBhZFM3YjUwdUtMMm5mZ21zbEtlSndraWF4QXZVaE1mNjllZ0dDLUtnbkk?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T18:46:21Z",
-   "id": "4f7aa503f32a"
-  },
-  {
-   "titulo": "Renta Ciudadana y Devolución del IVA 2027: Prosperidad Social confirma fecha del primer pago en Colombia",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNazBSZjlaZi1lZENXMDNxSFI2ajdFNnF6YmxwdHlPRGxjYW56ZUxLa0dKWGxkZlJTaG03UEQ2S3RXN1VnV0dlakctdnhLa3RMNkpmdkIteTZsYi0xTVAtcWFUT0s2NFQtWDFZOVotbS0zMktIWm45NXZjMmEySE1DR1A1OTQtaFIyaVZhUG9ScHk2N2gyekcyaTgtMzNHQXBCU2lTcC1QZDlYcDNIdEpmQlllUkUwNGtrM3loUmpqYW8zdUp3M2dTWXBMOGF4Q1daLW94d2c4VjJ6Zw?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-23T17:53:14Z",
-   "id": "59ab29b0cc58"
-  },
-  {
-   "titulo": "Refuerzan atención en más de 60 municipios de Santander en alerta por incendios forestales",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR3JIakJMc0I0ZjlFTTl1aUg3MlNQY1p1Z05zWmdYQ3RJeUFzZGdHaHE0R0drcEtFZEZhblFGMWdVZXFGbmhIZ196ZGVMSDAzSElfQUhpZVgxLUdGSXhDc0tvV3JwUV8tblN3b28zQVUzSWFhQmdJaFhrdEtMdF8yTVA1STlLdDhBNDhlcU9id1dQMnVaczJJT2taYWRfaEx5R1N3MkJVY0h5Yk9heGR6T0VIcVBweWdCLXBRWWZrQWNmM1Ntbm0yMjhB0gHeAUFVX3lxTE1KcTF4M29BZTM2TGlMVmdvX0FTSlltc0NsZ28telgxUFNLSjFrN1RJWEJfeW9TU2dwWjBjcXNqOVlxczFYZ3Q3MFN5S2c4ZTNFd3VFdnBuQXItM2MtVGxyWlI1UkR1cEpTN0JxN1VjSFlEZTNPdlB1c3hPOHBiY0VheWs4N0swVTA1V2J5akZqcWVsaFpXU05hOGxxY1hEMFk1dzZraU9aUkk2YVAxMWZIYy1LUTZkRGphN0lxalFuNFhkelRRd2FQc0thUktubGttTGpVcE5MNGpvRlhoZw?oc=5",
-   "medio": "Caracol Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T17:23:23Z",
-   "id": "3c2a53ac5709"
-  },
-  {
-   "titulo": "Capturan a conductor que habría arrollado a motociclista y huido en San Gil",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSk03bU9CcmliNXlKalViYmhyVkFocS0xdVpCRFQ4SzlEb1BXMktZNFMwX3VMSXhUSEJsd1pGYlBJSTlaWUlhdTY5dHpSYUpmUlJfZTdGUkdqYVhCZDYxNF9POERjSG1mb1BLWWJQUUJZNWZ3UFZablJOblQ4R0JIT1MwSHFrZmtKQ3ZNVEx4UmdqRnE5NUpSSkxYOU4tc3ZGTzBZRk5ZTjYxNlhTYkpv?oc=5",
-   "medio": "Análisis Urbano",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T17:06:42Z",
-   "id": "f81d7ae85c70"
-  },
-  {
    "titulo": "Tragedia en Santander: madre de 51 años y una de sus hijas gemelas, de 16 años, murieron en accidente de tránsito en la vía San Gil-Bucaramanga",
    "resumen": "",
    "imagen": "",
@@ -416,171 +548,6 @@
    "region": "Santander",
    "fecha": "2026-12-23T12:29:35Z",
    "id": "a8b2a5e35a0e"
-  },
-  {
-   "titulo": "Más de 120 mil propietarios pagaron valorización en Bucaramanga y la obra no arranca: ¿Qué pasará con el dinero?",
-   "resumen": "Valorización en Bucaramanga: El Par Vial de la 54 sigue sin ser licitado y enfrenta un déficit financiero crítico. Un grupo de veedores y ciudadanos prepara una demanda para solicitar la devolución de lo pagado por…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/YO7IOMRCA5GLZMN5Z53YHCAPU4.jpeg?auth=6cc77f7afd7e2208a4c366f7424dd887fb00400b1fd7b4b0a424fd1ec6b808a7&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/20/mas-de-120-mil-propietarios-pagaron-valorizacion-en-bucaramanga-y-la-obra-no-arranca-que-pasara-con-el-dinero/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:21:10Z",
-   "id": "adf49824171a"
-  },
-  {
-   "titulo": "Contralor de Santander: Los antecedentes fiscales que afectarían el voto de 5 diputados",
-   "resumen": "Al menos cinco diputados de Santander podrían tener conflictos de intereses en la elección del próximo contralor departamental. Desde algunos sectores consideran que deberían declararse impedidos para votar.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/V5GXB3JU3NC3DDXM2WNHQRESJE.jpeg?auth=041a9e0013ec042e0b8c4012ae2d7876a16ce9938e9efe2a50b5da4bf347b0bf&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/politica/2026/12/20/contralor-de-santander-los-antecedentes-fiscales-que-afectarian-el-voto-de-5-diputados/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:20:30Z",
-   "id": "08111341f177"
-  },
-  {
-   "titulo": "Aún hay muchas dudas sobre la muerte del niño de Tona, Santander, 10 meses después",
-   "resumen": "Diez meses después, la falta de claridad en la muerte de Daniel Felipe Ballesteros Galvis, ocurrida en Tona, Santander, atormenta a la familia, en especial a Sandy Yuranni, su mamá. El dictamen forense tampoco señala…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SEZ32CYX3FGRPN3JKSNWC5A4QM.jpeg?auth=d91c6a93a26d00fb39e89e6829566100a2ee8714214cf1f40380bee0aebdb1ab&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/19/aun-hay-muchas-dudas-sobre-la-muerte-del-nino-de-tona-santander-10-meses-despues/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:19:58Z",
-   "id": "3ca4026155ab"
-  },
-  {
-   "titulo": "Atención conductores en Bucaramanga: se suspende el pico y placa, pero con una excepción",
-   "resumen": "El pico y placa se suspenderá en Bucaramanga durante las festividades de fin de año. La medida no cobijará a los taxis. Conozca en qué días se levantará la medida y en qué días sí habrá restricción del pico y placa.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/LPGZIVIGKREITJG4LMJJW3HQ64.jpeg?auth=8644d95269e82be7a41256a807066adaec7d2b184a63963ed29ba9b85ab48206&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/22/bucaramanga-suspendera-el-pico-y-placa-desde-el-28-de-diciembre-cuando-regresara-la-medida/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:17:55Z",
-   "id": "9bffa9547159"
-  },
-  {
-   "titulo": "Cuando en Bucaramanga el pasaje de bus costaba $45",
-   "resumen": "La década de los 90 se convirtió en la época dorada de los conductores de bus por la alta cantidad de pasajeros que transportaban en sus rutas. Además, el precio era bastante cómodo para los ciudadanos. Así era vivir en…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/55GXBHTAZ5GYLKNYES6DMJHPAI.jpg?auth=de04ea277c854bda87d77674e4b0c3e5377805089cd2ed55f34cb55b6a605a62&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2021/12/22/cuando-en-bucaramanga-el-pasaje-de-bus-costaba-45/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:15:58Z",
-   "id": "0da56852a939"
-  },
-  {
-   "titulo": "Del hospital inteligente al hospital agéntico",
-   "resumen": "No todas las aplicaciones de inteligencia artificial tienen el mismo nivel de riesgo y, por consiguiente, no deberían estar sometidas a las mismas exigencias regulatorias.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/VCVYPYMO6VAHZL6IX7R6R2VOEM.jpg?auth=bbd73176d9de98276758b343a8901da16ce9b18a504e625419df0771ab004e9c&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/22/del-hospital-inteligente-al-hospital-agentico/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T14:01:01Z",
-   "id": "874eaa6c3b0a"
-  },
-  {
-   "titulo": "Colombia expulsa a otros 80 ciudadanos venezolanos, 10 tenían órdenes de captura",
-   "resumen": "El grupo salió de Pereira y fue entregado en Norte de Santander, tras un operativo de cuatro instituciones que resaltó el presidente.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SFX2QO3OLNAGVEMZ6WTCZMMI6I.jpg?auth=52c1a5c75585aca708780aa311445760da084a6355652457965c3a983067cf39&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/22/colombia-expulsa-a-otros-80-ciudadanos-venezolanos-10-tenian-ordenes-de-captura/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:58:18Z",
-   "id": "281c4e783f2e"
-  },
-  {
-   "titulo": "Una profesora, siete estudiantes y una montaña de botellas: la historia que inspira en Santander",
-   "resumen": "Niños, docentes y familias de Oiba lograron aprovechar cerca de siete toneladas de residuos que dejaron de contaminar el ambiente.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/WLUATTACHVAYZDVYIESUGJA5BM.jpeg?auth=14486d58a69ee4867fd5bca53095d6d31e2d6928fb96b8a62c09693ed5d3355a&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/20/una-profesora-siete-estudiantes-y-una-montana-de-botellas-la-historia-que-inspira-en-santander/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:47:51Z",
-   "id": "f0dec6b8f788"
-  },
-  {
-   "titulo": "Grado de Ángela María Rueda Parra",
-   "resumen": "En ceremonia realizada en el Auditorio Luis A. Calvo, Ángela María Rueda Parra obtuvo el título de Bióloga y Médica Cirujana de la Universidad Industrial de Santander, UIS.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/VORIIQUZWNCF5HG3QZIPWJYHSE.jpg?auth=76814e8c218842b2c5661b49ab2d5c8e464297ad018540f8f7368f2013be887d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/sociales/2026/12/22/grado-de-angela-maria-rueda-parra/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:44:30Z",
-   "id": "222543adc66a"
-  },
-  {
-   "titulo": "Reconocimiento a colaboradores de Jardines La Colina S.A.S.",
-   "resumen": "Jardines La Colina S.A.S. celebró el reconocimiento a sus colaboradores por sus quinquenios de servicio, destacando su compromiso, trayectoria y dedicación durante estos años de trabajo.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/2QDLUXVEZFG57AJXP4CWPLZ5JE.jpg?auth=b232e5550ce033b318de2f977cd91847e94965cc84961d2d097f438e1ab20408&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/sociales/2026/12/22/reconocimiento-a-colaboradores-de-jardines-la-colina-sas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:41:22Z",
-   "id": "538498959b76"
-  },
-  {
-   "titulo": "Novena navideña del club rotario",
-   "resumen": "La magia de las fiestas de fin de año reunió a la comunidad rotaria. El Club Rotario Bucaramanga Ciudad de los Parques organizó la novena navideña en familia.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JTW7RYBY5ZB53K4HZ7BO4AVSFQ.jpg?auth=7ce3222c0d96faeb8a28187c76c5ae6838f991e29e1b73f498aa0ff51a3ed3fd&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/sociales/2026/12/22/novena-navidena-del-club-rotario/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:38:44Z",
-   "id": "2f12552a88b6"
-  },
-  {
-   "titulo": "Resultado de Baloto y Revancha: qué cayó hoy lunes 21 de diciembre de 2026",
-   "resumen": "¿Busca los resultados del Baloto? Consulte los números ganadores del sorteo más reciente y conozca el multimillonario acumulado para este lunes 21 de diciembre 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/BKAKR3JKJVHXFL4GOJNYH3VB5A.png?auth=24f7c941c4c8e09f888392756e0bd011a50bd3ca632221e107fa3c02746b7bdc&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/21/resultado-de-baloto-y-revancha-que-cayo-hoy-lunes-21-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:34:28Z",
-   "id": "5e051284ece1"
-  },
-  {
-   "titulo": "MiLoto: qué números cayeron en el sorteo del lunes 21 de diciembre de 2026",
-   "resumen": "Consulte los resultados del sorteo de MiLoto del lunes 21 de diciembre de 2026. Revise los números ganadores y entérese si cayó el gran acumulado millonario.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JXI3TWRDVFEQNPRKXYTAAKILDY.jpeg?auth=8e7f471edeea1e560b21c2cc56ec3e431dcbff4c7905a384dcd9bc8ab1762a74&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/21/miloto-que-numeros-cayeron-en-el-sorteo-del-lunes-21-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T13:23:42Z",
-   "id": "99dcbb87d364"
-  },
-  {
-   "titulo": "Bucaramanga cumple hoy 404 años, la ‘Ciudad Bonita’ que llena de orgullo a su gente",
-   "resumen": "Expedicionarios hallaron un territorio lleno de nacimientos de agua y así lo bautizaron. Conozca los relatos que guarda el archivo de Vanguardia.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/OW2QALD3WVH3HMP2FUSUE6XCSM.jpg?auth=d833f9288a00bb9c8bf3ffede6dcd506629b8fc408219583b1be96a68c9a1db5&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/22/bucaramanga-cumple-hoy-404-anos-la-ciudad-bonita-que-llena-de-orgullo-a-su-gente/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T11:57:56Z",
-   "id": "0f730327df11"
-  },
-  {
-   "titulo": "Lotería del Tolima: resultado del sorteo del lunes 21 de diciembre de 2026",
-   "resumen": "Consulte el resultado del último sorteo de la Lotería del Tolima del lunes 21 de diciembre de 2026. Conozca el número ganador del premio mayor y los secos.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JKV2VRUWRJE2LC5O7375PVMEFU.png?auth=685de1f53df04cfc90ae794f622774998943c4acccca2361491cd177f153d92b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/21/loteria-del-tolima-resultado-del-sorteo-del-lunes-21-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-22T03:21:00Z",
-   "id": "b5fe65df8539"
   }
  ]
 }
