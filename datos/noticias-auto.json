@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T22:55:31Z",
+ "actualizado": "2026-12-26T03:00:23Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -12,10 +12,10 @@
   {
    "id": "provincia",
    "nombre": "Noticias de la provincia",
-   "ok": false,
-   "cantidad": 8,
-   "enlace": "",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "cantidad": 10,
+   "enlace": "https://news.google.com/rss/search?q=(Suaita+OR+%22Vado+Real%22+OR+Socorro+OR+%22San+Gil%22+OR+G%C3%A1mbita+OR+Oiba)+Santander+when:3d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "error": ""
   },
   {
    "id": "caracol",
@@ -36,13 +36,266 @@
   {
    "id": "rcn",
    "nombre": "RCN Radio",
-   "ok": false,
-   "cantidad": 5,
-   "enlace": "",
-   "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "cantidad": 6,
+   "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
+   "error": ""
   }
  ],
  "noticias": [
+  {
+   "titulo": "MiLoto: qué números cayeron en el sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "Consulte los resultados del sorteo de MiLoto del viernes 25 de diciembre de 2026. Revise los números ganadores y entérese si cayó el gran acumulado millonario.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/7FHPUXGCFVABLLFBCBZCT5JMLQ.png?auth=6647c577356ce1db318882fb467b8a8227867ef65c8dd2a36d11fad60d81affb&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/miloto-que-numeros-cayeron-en-el-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T02:51:00Z",
+   "id": "4192958f127d"
+  },
+  {
+   "titulo": "Motilón Noche: resultado del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "¿Ganó El Motilón Noche? Consulte el número ganador del sorteo de hoy viernes 25 de diciembre de 2026 y revise si es el nuevo afortunado del chance.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/WMHTZNUABZDAPBC34QV67RBYKE.png?auth=46bfdbf5e316b03b44925deed4bb360507320928ba7b15e16f7041080a77e7c6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/motilon-noche-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T01:51:00Z",
+   "id": "d99a7149156a"
+  },
+  {
+   "titulo": "El Valle y Cali registran nuevos lesionados por pólvora durante la noche de Navidad: ya son 62 casos",
+   "resumen": "Durante la noche de Navidad, el Valle del Cauca registró cuatro nuevas personas lesionadas por pólvora, por lo que la cifra de afectados ascendió a 29 casos en el departamento durante la temporada decembrina . De…",
+   "imagen": "https://caracol.com.co/resizer/v2/D42POPZ3UVDABEGZPCDAEUUYUM.png?auth=c67be78d6b91e50da2e4e5c07030b8702eec18253e0405f2185a44d8700248fd&smart=true&width=1920&height=1080",
+   "enlace": "https://caracol.com.co/2026/12/26/el-valle-y-cali-registran-nuevos-lesionados-por-polvora-durante-la-noche-de-navidad-ya-son-62-casos/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:42:42Z",
+   "id": "da3962942f93"
+  },
+  {
+   "titulo": "Salario mínimo 2027 en Colombia: empresarios y centrales obreras revelan sus propuestas, ¿en cuánto quedaría este?",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2dnNTlmc05teVgzZ1h2RkhPcU5MUFIxLUdKelpWSWdLdl9lREE3aDlXenQwQVIyZDM0NW1aSUt1VU12MG1Wa3VLVDFlMmk4M1pqS3FXeXh0dzVTLW51TXRuN3hqQnhPUDF6U2xuOWhKUFloZ3k1VkZjSHRMajNYM0l2WnFSTkNJSmRrRzJ3SEs1WEtyYndvR3hDdnd5eGRVNzhoX2RGclJjRnBHU002ejlqb0NTNjMzRm9MLU1wTDhSQmpSOU0xRktFeXI1VERKUThYZ1VaVTdha3ZZWUFJSGEzMA?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:42:34Z",
+   "id": "e6e053d6f561"
+  },
+  {
+   "titulo": "Lo que se sabe de la embarcación que naufragó y dejó seis muertos, entre ellos tres menores de edad",
+   "resumen": "La Dirección General Marítima (Dimar) alertó sobre la emergencia, lo que motivó el despliegue de unidades de la Estación de Guardacostas de Buenaventura hacia el lugar del naufragio. La motonave habría salido de…",
+   "imagen": "https://caracol.com.co/resizer/v2/FOO46FMLJBF37EZK4PPEMZH2LQ.jpeg?auth=f09cf3c56371b590fcc5ace95671f651e80b76c195adcbcfe21135215cb086d2&smart=true&width=1179&height=645",
+   "enlace": "https://caracol.com.co/2026/12/26/lo-que-se-sabe-de-la-embarcacion-que-naufrago-y-dejo-seis-muertos-entre-ellos-tres-menores-de-edad/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:38:50Z",
+   "id": "3d8998b0f26d"
+  },
+  {
+   "titulo": "Desde Nueva Zelanda hasta Cali, siete bailarines cruzaron el mundo para participar en el Salsódromo",
+   "resumen": "",
+   "imagen": "https://caracol.com.co/resizer/v2/DGT6AEPRQFHXBLTB4HVUEFKOHE.png?auth=93fb748d08b8ce46ab87f37bf48d78af38655f239f81abb00710692caadfbb6b&smart=true&width=1920&height=1080",
+   "enlace": "https://caracol.com.co/2026/12/26/desde-nueva-zelanda-hasta-cali-siete-bailarines-cruzaron-el-mundo-para-participar-en-el-salsodromo/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:25:17Z",
+   "id": "f26b2ef45dcd"
+  },
+  {
+   "titulo": "Caribeña Noche: resultado del sorteo de hoy viernes 25 de diciembre de 2026",
+   "resumen": "Resultados del último sorteo de La Caribeña Noche del viernes 25 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/BLVBXNCVKJDMXLASP6PBWOLHH4.png?auth=3a92ada82fd5f9f04d66ef06ed7a25e39e9a2358083f64d49190fe67654b4235&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/caribena-noche-resultado-del-sorteo-de-hoy-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T01:24:00Z",
+   "id": "0ab61c96ec1c"
+  },
+  {
+   "titulo": "Super Astro Luna: resultado del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "¿Se volvió millonario hoy? Consulte el resultado del Super Astro Luna de este viernes 25 de diciembre de 2026 y revise si su número y signo fueron los ganadores.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/74CS4GWN6VBGLMU2HMT5O62NYM.png?auth=b17ea28d9b295c479aad3aabfb224b2c5acb846a5223285ec3047f07e32e8c1a&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/super-astro-luna-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T01:22:00Z",
+   "id": "0d9346bb774d"
+  },
+  {
+   "titulo": "Sinuano Noche: resultado del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "¿La suerte lo acompañó esta noche? Conozca el número ganador del Sinuano Noche de hoy viernes 25 de diciembre de 2026 y revise si su tiquete es el premiado.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/EITLVY2TGJCL3E7TRWXG2MROGY.png?auth=ea923d983933f5cbb1ce6f497d6ad74dc8221f0c20cf7a8ec853fca3d0d52099&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/sinuano-noche-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T01:21:00Z",
+   "id": "e7da58a5a396"
+  },
+  {
+   "titulo": "Extinguen por completo el incendio forestal en Sopó, confirmó el gobernador de Cundinamarca Jorge Emilio Rey",
+   "resumen": "En el operativo participaron 95 personas y se descargaron 3.850 galones de agua desde un helicóptero para frenar las llamas.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/25/6b2f12b242b6c.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/extinguen-por-completo-el-incendio-forestal-en-sopo-confirmo-el-gobernador-jorge-emilio-rey-3611947",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:13:25Z",
+   "id": "7c090035bbe2"
+  },
+  {
+   "titulo": "A 26 se elevó la cifra de quemados por pólvora en Córdoba: cinco son menores de edad",
+   "resumen": "A veintiséis se elevó la cifra de quemados por pólvora en Córdoba. Las autoridades reportaron nueve casos durante la celebración de Navidad en el departamento. “ Las celebraciones de Nochebuena y Navidad dejan un…",
+   "imagen": "https://caracol.com.co/resizer/v2/LPHQAD7MPRHJFAUETFN7YRGOOE.jpg?auth=791b959f8d6704d0e2b5f5b3fc4ff0fc80e01461543d266267568ce7783dd260&smart=true&width=2121&height=1414",
+   "enlace": "https://caracol.com.co/2026/12/26/a-26-se-elevo-la-cifra-de-quemados-por-polvora-en-cordoba-cinco-son-menores-de-edad/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:06:23Z",
+   "id": "012c5c730b14"
+  },
+  {
+   "titulo": "¿Cuáles son las divisas más caras del mundo? No son el dólar ni el euro: así está el listado",
+   "resumen": "En la actualidad cada país necesita una forma práctica de ponerle precio a las cosas, pagar salarios y mover su economía. Es por esto que existen las monedas o divisas, las cuales funcionan como el idioma financiero de…",
+   "imagen": "https://caracol.com.co/resizer/v2/KDXIKKFAJND5ZKOOWCCRV3FMP4.jpg?auth=58b46cfe7af194803d6d6d331bf52b3d309cb3bfdb83e570210fb6745606feae&smart=true&width=6000&height=3964",
+   "enlace": "https://caracol.com.co/2026/12/26/cuales-son-las-divisas-mas-caras-del-mundo-no-son-el-dolar-ni-el-euro-asi-esta-el-listado/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T01:03:58Z",
+   "id": "4ec380b9cc83"
+  },
+  {
+   "titulo": "¿Cuánto te deben pagar por trabajar el 25 de diciembre y el 1 de enero en Colombia?: Así se calcula el recargo festivo",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ1p1cVd6anU3cnlLVC16cFdld2o2SldaZGExQllROGZBanpwSU53MEduRl9ydUtRaGZUSXJtOU5oeERJcFZWMlR6ZXoyazdIQlZiOHZDOHhNQk9QM1QzUi0xNkpQREFiaDNrTEtrQU5XZWlVZHpRN2hoV2p2XzhJRXJCVjVPUWY3SzBSUlg5U0pFRGpFRVdYd0puRUE3UWZhRWJXSWxFN2FxMVcycUFnRTVLZHpsYzl0cDRhRmVGaWRZNHhDcU5SSGxYLVhKbVlYOHlNRDVRVXBlcXlHQjNIQVRVVXRlMkdVbHc?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-26T00:58:41Z",
+   "id": "9389772e2a71"
+  },
+  {
+   "titulo": "Chontico Noche: resultado del sorteo de hoy viernes 25 de diciembre de 2026",
+   "resumen": "Resultado del último sorteo del Chontico Noche del viernes 25 de diciembre de 2026. ¡Felicitaciones al ganador.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/YIAK7RU6JNC6RI2NQJS3CN27TY.png?auth=7a27344a03dfca0462b21feb3ebbf8d986689b231764a4cb5f5d7cd41599ebfc&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/chontico-noche-resultado-del-sorteo-de-hoy-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T00:54:00Z",
+   "id": "b67b06aa9e76"
+  },
+  {
+   "titulo": "Diez municipios de Colombia superaron los 36 °C en Navidad: Bolívar registró la temperatura más alta del país",
+   "resumen": "El Guamo alcanzó los 38,7 °C, según el reporte preliminar del Ideam con corte a las 2:00 de la tarde.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/09/09/6aa174f3c0e16.r_d.600-267-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/diez-municipios-de-colombia-superaron-los-36-c-en-navidad-bolivar-registro-la-temperatura-mas-alta-del-pais-3611948",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-26T00:52:22Z",
+   "id": "8cf47bb09d86"
+  },
+  {
+   "titulo": "Paisita 2: resultado del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "¿Ganó el Paisita 2? Consulte el número ganador de hoy viernes 25 de diciembre de 2026 y revise si la suerte lo acompañó en el segundo sorteo de la jornada.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/LLBCXFF4JZAGJNMJ2T5FTYDWWQ.png?auth=5eb246b033dea603de849ea9c206acb59866fd098f9b5ef25e8b267c04e4f686&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/paisita-2-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T00:52:00Z",
+   "id": "d4ebb621f5c9"
+  },
+  {
+   "titulo": "Culona Noche: número ganador del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "Conoce los resultados del último sorteo de La Culona Noche del viernes 25 de diciembre de 2026.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/HYOI5FRP2NDUTK4KHF4BSJ3AOA.png?auth=e0477fe2521cda42d8002164e1c1426d415246cee619c62d86b38bffce755e8f&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/culona-noche-numero-ganador-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T00:51:00Z",
+   "id": "145f25aca7f6"
+  },
+  {
+   "titulo": "¿Cuál es la profundidad real del océano? Así es el punto más hondo del planeta que se conoce hoy",
+   "resumen": "Actualmente en el mundo se conoce más sobre la superficie de la Luna o de Marte que sobre el fondo de los océanos . Aunque los mares y cubren más del 70 % de la superficie de la Tierra, cerca del 80 % de ese territorio…",
+   "imagen": "https://caracol.com.co/resizer/v2/EMAYFVBX45FP7NKS3BNCSOGYMQ.jpg?auth=f693f234449fe3ead8dbd0df78125d34cd418a1a0437d4711553db7bc8fccf64&smart=true&width=7952&height=5304",
+   "enlace": "https://caracol.com.co/2026/12/26/cual-es-la-profundidad-real-del-oceano-asi-es-el-punto-mas-hondo-del-planeta-que-se-conoce-hoy/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T00:38:44Z",
+   "id": "b08a68e4447a"
+  },
+  {
+   "titulo": "Un motociclista en presunto estado de embriaguez perdió la vida entre Manizales y Pereira",
+   "resumen": "El 25 de diciembre un motociclista falleció cuando perdió el control de su vehículo e impactó contra el separador de la carretera que conduce de Manizales a la capital del departamento de Risaralda, exactamente en el…",
+   "imagen": "https://caracol.com.co/resizer/v2/UCCU66NCWJENHMVXO3XRVADX6M.jpeg?auth=c70bd09350a253a78f66859b256e85fd1248d85b0a525917b04853acb2699ff8&smart=true&width=501&height=900",
+   "enlace": "https://caracol.com.co/2026/12/26/un-motociclista-en-presunto-estado-de-embriaguez-perdio-la-vida-entre-manizales-y-pereira/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T00:38:08Z",
+   "id": "3ef34b5decdd"
+  },
+  {
+   "titulo": "¿Qué significan los colores en los cables eléctricos?",
+   "resumen": "Si usted ha visto dispositivos que utilizan electricidad o corriente eléctrica , seguramente ha visto cables de diferentes colores. Pero ¿alguna vez se ha hecho la pregunta de por qué cada color está asignado a un cable…",
+   "imagen": "https://caracol.com.co/resizer/v2/O2MKEFENJ5A6JOINJJXADHOWUE.jpg?auth=9c60d11231be3200b9cecae324f7be7cbb25343029a4cb49a94606291d59cb13&smart=true&width=2121&height=1414",
+   "enlace": "https://caracol.com.co/2026/12/26/que-significan-los-colores-en-los-cables-electricos/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-26T00:26:03Z",
+   "id": "a5d13b36992c"
+  },
+  {
+   "titulo": "32 quemados con pólvora esta Navidad en el área metropolitana de Bucaramanga",
+   "resumen": "Se duplicaron los lesionados con pólvora en los cuatro municipios metropolitanos. Hay reportes de daño auditivo y ocular.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/OIATFYWJ6RBEVOLMSAJJCHWDPA.jpg?auth=a85b5b322156ae63efb76f27632b103956ff8a328ddb102651eec9d3ef375b97&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/2026/12/25/32-quemados-con-polvora-esta-navidad-en-el-area-metropolitana-de-bucaramanga/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T00:21:49Z",
+   "id": "5779e2fa6007"
+  },
+  {
+   "titulo": "Dorado Noche: resultado del sorteo del viernes 25 de diciembre de 2026",
+   "resumen": "La expectativa crece hoy viernes 25 de diciembre de 2026 entre miles de apostadores en todo el país por el sorteo de El Dorado Noche.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/GQN6S5FDSZCXJBRWUNOAASIY2A.png?auth=6413824002bdd2a6723d5cc80fdd8d1321e05ba4a7fdd65b0ca66c0cd3c9d20f&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/dorado-noche-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-26T00:20:00Z",
+   "id": "40e2614352d4"
+  },
+  {
+   "titulo": "Ferias y fiestas en Santander: 5 municipios tendrán celebraciones de fin de año",
+   "resumen": "Barbosa, Coromoro, Simacota, Contratación y Suaita, tendrán ferias, festivales y encuentros culturales entre el 29 de diciembre y el 4 de enero. Conozca la programación completa.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/QOG5HJ7XUNE6XPOIKDLKAASE7E.jpg?auth=873321231b562a8f681d45a03ab528386d73f937d12792d6c73da05894b2fb06&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-25T23:13:48Z",
+   "id": "c2304d715603"
+  },
   {
    "titulo": "Bucaramanga pasó a alerta roja por incendios forestales, según reporte de Asocapitales",
    "resumen": "La organización también advirtió sobre las altas temperaturas y los posibles riesgos de desabastecimiento de agua y restricciones en el suministro de energía.",
@@ -51,85 +304,8 @@
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-25T22:48:36Z",
+   "fecha": "2026-12-25T23:10:56Z",
    "id": "36869a184fe1"
-  },
-  {
-   "titulo": "Boyacense de 21 años, entre los dos policías asesinados en ataque armado en Cauca",
-   "resumen": "Un hecho de violencia contra la Fuerza Pública enluta a la Policía Nacional . Los patrulleros Sebastián Libardo Espitia Jiménez, de 21 años, e Ingrid Julieth Daza López fueron asesinados durante un ataque armado…",
-   "imagen": "https://caracol.com.co/resizer/v2/NSMLXWDHTFCDDE4D5QUMXIWWAQ.jpg?auth=a15fde1669600c233bd9bb7aa91f1f71a074e5a5bdc5c4d41829d612f634a7a8&smart=true&width=1169&height=1345",
-   "enlace": "https://caracol.com.co/2026/12/25/boyacense-de-21-anos-entre-los-dos-policias-asesinados-en-ataque-armado-en-cauca/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:43:33Z",
-   "id": "35ba3f98f001"
-  },
-  {
-   "titulo": "Radican proyecto de ley para frenar la privatización de las playas en Colombia",
-   "resumen": "Desde Cartagena, el Representante Óscar Benavides, de la Circunscripción Especial de Comunidades Afrodescendientes, del Partido Libres, presento el proyecto de Ley 538 ‘Playas Libres’ que busca regular el uso privado de…",
-   "imagen": "https://caracol.com.co/resizer/v2/HVI44VOT45BDFH33CI4O2PCBPQ.jpg?auth=d587325ebb73fdc0e91f9a6897ca29747c367d37518bd7e52089ca57362d8fcc&smart=true&width=1344&height=756",
-   "enlace": "https://caracol.com.co/2026/12/25/radican-proyecto-de-ley-para-frenar-la-privatizacion-de-las-playas-en-colombia/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:38:33Z",
-   "id": "3ee8187884e6"
-  },
-  {
-   "titulo": "Calendario tributario enero 2027: fechas de vencimiento para declarar y pagar impuestos",
-   "resumen": "Desde fin de año, la Dirección de Impuestos y Aduanas Nacionales (Dian) dio a conocer los plazos máximos en que se deben presentar las obligaciones tributarias del calendario tributario 2026. Lea aquí: Si recibe este…",
-   "imagen": "https://caracol.com.co/resizer/v2/WITWXA4UVJAR3LQOFUBKOEXSJQ.jpg?auth=eece66f4f050db3ac20dc8b762ee6e991a9fcd6188d31644dbab381ee4f4141f&smart=true&width=2121&height=1414",
-   "enlace": "https://caracol.com.co/2026/12/25/calendario-tributario-enero-2027-fechas-de-vencimiento-para-declarar-y-pagar-impuestos/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:36:45Z",
-   "id": "68d61269fd5e"
-  },
-  {
-   "titulo": "¿Qué significa el código de barras de un producto y qué muestra?",
-   "resumen": "La mayoría de las personas se preguntarán qué finalidad tiene este curioso patrón a blanco y negro que aparece en diferentes empaques o presentaciones de alimentos, electrodomésticos, prendas y demás bienes dentro de…",
-   "imagen": "https://caracol.com.co/resizer/v2/CH7YDAVD3RG3BEBH2C7UT7HJCQ.jpg?auth=df01453cf83c9d639f50f3711e9965d0a68b02bbae52c706dad93d7a7f685ddc&smart=true&width=3888&height=2592",
-   "enlace": "https://caracol.com.co/2026/12/25/que-significa-el-codigo-de-barras-de-un-producto-y-que-muestra/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:30:35Z",
-   "id": "0216e30694e4"
-  },
-  {
-   "titulo": "Capturan en Itagüí a presunto responsable del homicidio de una mujer en Navidad",
-   "resumen": "Una mujer murió y su hijo resultó agredido durante un hecho de violencia ocurrido en la madrugada del 25 de diciembre en la comuna 5 de Itagüí, Antioquia . Las autoridades capturaron al presunto responsable, quien sería…",
-   "imagen": "https://caracol.com.co/resizer/v2/BB6KF447JNFMDCAROL5OCZVMVQ.jpeg?auth=660852ffc4e424572ece629cc529633aaab0d1fd6764020571838c965d567212&smart=true&width=1277&height=721",
-   "enlace": "https://caracol.com.co/2026/12/25/capturan-en-itagui-a-presunto-responsable-del-homicidio-de-una-mujer-en-navidad/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:24:00Z",
-   "id": "5a6a7e625dfb"
-  },
-  {
-   "titulo": "Santa Marta reporta cuatro quemados con pólvora en diciembre; dos son menores de edad",
-   "resumen": "Santa Marta tiene un balance de cuatro personas quemadas por pólvora en lo que va de diciembre de 2026, según información reportada por la Secretaría de Salud Distrital. De los casos reportados, dos corresponden a…",
-   "imagen": "https://caracol.com.co/resizer/v2/UGKNL7XEHNCSVPU6L7Y5H6AGA4.jpg?auth=77ebd9e79d5711f8f02ce1c431494a19c0555e19238810ed8829df475a073fac&smart=true&width=1200&height=650",
-   "enlace": "https://caracol.com.co/2026/12/25/santa-marta-reporta-cuatro-quemados-con-polvora-en-diciembre-dos-son-menores-de-edad/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:20:24Z",
-   "id": "1a63a50c5529"
-  },
-  {
-   "titulo": "Policía recapturó a uno de los 18 fugados de centro de detención en Riohacha",
-   "resumen": "La Policía Nacional logró la recaptura de uno de los 18 privados de la libertad que se fugaron del Centro de Atención Inmediata para Menores y Establecimiento de Gestión (CAIMEG) , en Riohacha, La Guajira, el pasado 14…",
-   "imagen": "https://caracol.com.co/resizer/v2/CGSKHWJL35FOFOQ7XGZDQQW6MI.jpeg?auth=1a6bf1338dc594181b2a615c0e07beacc2febb7a620f4be97c94c7bae51ea9fd&smart=true&width=1280&height=975",
-   "enlace": "https://caracol.com.co/2026/12/25/policia-recapturo-a-uno-de-los-18-fugados-de-centro-de-detencion-en-riohacha/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:18:40Z",
-   "id": "f9384eb605e4"
   },
   {
    "titulo": "Este es el calendario de los nuevos impuestos en 2027 con la tributaria",
@@ -143,17 +319,6 @@
    "id": "3860d162091e"
   },
   {
-   "titulo": "De La Espriella invita a denunciar casos de corrupción y tráfico de influencias",
-   "resumen": "El Presidente, Abelardo De La Espriella, envío un contundente mensaje contra la corrupción y tráfico de influencias que se puedan generar alrededor y dentro de su gobierno. El mandatario habilitó el correo…",
-   "imagen": "https://caracol.com.co/resizer/v2/3MXJ5RIJQVEETMP2C3JSWW2DLU.jpg?auth=a1699870c72a24670009c3ced7c04a514c2eaad161a4392b9e255bb1e698fc03&smart=true&width=4500&height=2995",
-   "enlace": "https://caracol.com.co/2026/12/25/de-la-espriella-invita-a-denunciar-casos-de-corrupcion-y-trafico-de-influencias/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-25T22:09:14Z",
-   "id": "a4f5e8ca7a3a"
-  },
-  {
    "titulo": "Adulta mayor murió tras ser arrollada por motociclista en Barrancabermeja",
    "resumen": "Caminaba con su hija la mañana de Navidad. Un trayecto cotidiano hacia un puesto de fritos terminó en tragedia.",
    "imagen": "https://www.vanguardia.com/resizer/v2/Y5D2WGGF2NH6VFNZF2XPSCDTAU.jpg?auth=de74d207a03bf5f306bc951fe8c9ccebf2b382ee6fd5079db66db91dda5090b3&smart=true&width=900&height=600",
@@ -165,70 +330,37 @@
    "id": "56989668da0e"
   },
   {
-   "titulo": "Ferias y fiestas en Santander: 5 municipios tendrán celebraciones de fin de año",
-   "resumen": "Barbosa, Coromoro, Simacota, Contratación y Suaita, tendrán ferias, festivales y encuentros culturales entre el 29 de diciembre y el 4 de enero. Conozca la programación completa.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/QOG5HJ7XUNE6XPOIKDLKAASE7E.jpg?auth=873321231b562a8f681d45a03ab528386d73f937d12792d6c73da05894b2fb06&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/25/ferias-y-fiestas-en-santander-5-municipios-tendran-celebraciones-de-fin-de-ano/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
+   "titulo": "Estadounidense ebrio atropelló a motociclista y huyó: la víctima murió en Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ONnlEZ1UyNlV2SmF5aWR4Nk8zSW51QnZ2M013X0t1VmdBSld1NzlIZkdNaTBHc0lsRXNFanNhc1BNdm5aZ2xhaUJB?oc=5",
+   "medio": "Soacha Ilustrada",
+   "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-25T22:03:32Z",
-   "id": "c2304d715603"
+   "fecha": "2026-12-25T21:23:32Z",
+   "id": "aa617e5fbba7"
   },
   {
-   "titulo": "Cerca de 17 mil vehículos se mueven por Santander esta Navidad",
-   "resumen": "La Terminal de Bucaramanga registra alta afluencia y las autoridades refuerzan controles en el área metropolitana.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JX3IHNDW7JFPPEKWSAUZI4LIY4.jpeg?auth=65c98fb79b2b1308297b16c7178641c1996071585abf4f2c5756f5840d1c35f9&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/2026/12/25/cerca-de-17-mil-vehiculos-se-mueven-por-santander-esta-navidad/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T21:46:29Z",
-   "id": "df031d1c3b1f"
+   "titulo": "Carnaval de Negros y Blancos en Pasto 2027: Estas son sus fechas oficiales y costos para asistir",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR2gzUGNUU0h0enJOVkY2NWZRdmxJVU1JZ0dUaHNsQUduQ1c0OWJYRHFXWFhDa0JFUEhadG1LV0NvREN1c0NLUi1zQk5BdURRVU9abFU2bklFZmFINHQzOGlkZWpNNWJkd3ByV1hVcFNtNzlVRDNiUDBBRnp2dGdQTlFSeUlBVXBYaFA5alZGZnloeHJXamdNWHd1d0FIYXcxY3hNLWpFRUxCTWJiaW51aE1VbjFTdVVCX1FySFBKbjMyV19xN0I5QW1sMnNhMm8?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
+   "region": "Colombia",
+   "fecha": "2026-12-25T21:01:15Z",
+   "id": "fc6ca2651d87"
   },
   {
-   "titulo": "Banco Caja Social y Colmena Seguros fueron hackeados: no se afectaron operaciones",
-   "resumen": "Aunque las entidades reconocieron el incidente, aseguraron que no hubo afectación de claves, credenciales ni de la operación de sus servicios.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/2H77BCURTZCXPG6IUX46QGZZVA.jpg?auth=0dd39ab8a269a1f424211830699fe80c9f98b0eb13072da7c01ec4a5732efe13&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/25/banco-caja-social-y-colmena-seguros-fueron-hackeados-no-se-afectaron-operaciones/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
+   "titulo": "Un camión cayó por un barranco en la vía San Gil-Bucaramanga",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR09Bekl2QWRjQXYwZ1VvVjA0bDB2TUpqTVRMUExsbGE3OVdwRV9CbU5UTkZwSnB1TmEzZm9GbXREbUdLSnQyVFNWVlFZcW1yYzZGZzFtbF80VFhiM29ZblA4azIwWjl6aVUxR0l1Y3ZoaVZfZFBrNFRVYzZpSGIwbEt2M24wangxVjlELW1aUDZLRGhLTUFXVlhkaVZhdWlob1VFVXJMSU41WXRhV3hxZFdn0gHGAUFVX3lxTE9tWGFfMWtCTEhTdHNMNjlUdE5aSk5FRkZZb0VMYTBSMHpCdjY4X2VyLV91OFFwZktBYnh1aTFMMHRyV0RTb2c0NHJRbDQ2NXJzRko5NklLVU5iSnlwNjcxY0NzaTVTTFZiaU1xYXZ6bzlzbk5lV05YQ0ZSbVNLOE5RTUhaNHIzXzB1VEJRX0t4d0lBclVfZG5yZFFERHVqR3hDQmZhZ3lTamtDZEZhUGZmLVFLUVZFX3BEN1BKTWJfd2NkdGp6dw?oc=5",
+   "medio": "El Espectador",
+   "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-25T21:15:03Z",
-   "id": "52c15b7bca1a"
-  },
-  {
-   "titulo": "Incendio forestal en Sopó está controlado, pero se mantiene alerta por altas temperaturas",
-   "resumen": "Más de 90 personas, entre integrantes de los cuerpos de bomberos de Gachancipá, Guatavita y Tocancipá y otros organismos trabajaron para contener la emergencia.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/7AY5TK7F3VC3DEUVJVTSCMS4TM.webp?auth=172433632f4ce086603409cdbf9e8437f94595d79112bdd2f5d9b1de25d048ca&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/25/incendio-forestal-en-sopo-esta-controlado-pero-se-mantiene-alerta-por-altas-temperaturas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T21:11:56Z",
-   "id": "939411e05dd5"
-  },
-  {
-   "titulo": "Elevan a seis los muertos en un naufragio de una embarcación en el Pacífico colombiano",
-   "resumen": "El naufragio de una embarcación que cubría la ruta entre Buenaventura y López de Micay dejó seis personas fallecidas, entre ellas tres menores de edad.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/FYYLQO6FOVGFRPOR55LZ6NR3XI.jpg?auth=38640362f7d38ceabfabd662b76c99546b600cf3fa9fca686a579074cf511f87&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/25/elevan-a-seis-los-muertos-en-un-naufragio-de-una-embarcacion-en-el-pacifico-colombiano/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T20:31:53Z",
-   "id": "0391b8bb1a64"
-  },
-  {
-   "titulo": "Motilón Tarde: resultado del sorteo del viernes 25 de diciembre de 2026",
-   "resumen": "¿Ganó el Motilón Tarde? Consulte el número ganador del sorteo del viernes 25 de diciembre de 2026 y revise si es el nuevo afortunado del chance en la región.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/NZCVTNZUHNASXCYNJBUXMARNOE.png?auth=5dbb52dbf5a556dabbeff062cb301517e30b07a536f94536f295d9a1cac4805e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/motilon-tarde-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T19:52:00Z",
-   "id": "43a44d04fbf2"
+   "fecha": "2026-12-25T20:27:27Z",
+   "id": "d7e18a23492d"
   },
   {
    "titulo": "Ocho personas quemadas en Navidad: la pólvora no da tregua en Antioquia y mantiene en alerta a los hospitales",
@@ -240,39 +372,6 @@
    "region": "Colombia",
    "fecha": "2026-12-25T19:51:27Z",
    "id": "9030586fc5e1"
-  },
-  {
-   "titulo": "Incendios marcan la Navidad en Bucaramanga: La Joya, Gaitán y Morrorico",
-   "resumen": "El fuego en La Joya quedó controlado, pero el Cuerpo de Bomberos combate más incendios en Gaitán y Morrorico.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/OEEITT7KXRCB3GBMIVAHO2MKTY.png?auth=c9bfe7c64cabb036dd01af89c33a4b1ed571b098018ab9bf29822491ca33a394&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/area-metropolitana/2026/12/25/incendios-marcan-la-navidad-en-bucaramanga-la-joya-gaitan-y-morrorico/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T19:49:22Z",
-   "id": "56309b0db826"
-  },
-  {
-   "titulo": "Culona Día: resultado del sorteo de hoy viernes 25 de diciembre de 2026",
-   "resumen": "Conozca los resultados del último sorteo de Culona Día del viernes 25 de diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/F2Q6ZBJXKVBXTCSERXN25SH2LY.png?auth=060a26efb9ad96d4f2fdca7bdb6597d7983e2933c0cd085a3b20bd188609e35b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/culona-dia-resultado-del-sorteo-de-hoy-viernes-25-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T19:21:00Z",
-   "id": "08952625094a"
-  },
-  {
-   "titulo": "Sinuano Día: resultado del sorteo de hoy viernes 25 de diciembre de 2026",
-   "resumen": "Este juego, que goza de una gran popularidad en varias zonas del país, se juega dos veces al día durante toda la semana. Este es el resultado del sorteo de hoy viernes 25 de diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/ZYEGGCJK6ZECLDLQUHCJXAUCTA.jpg?auth=c27e9be91230c6dbba7b5a21cbbd79e6ba628fc15a5a1e69626377cd866ef7db&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/sinuano-dia-resultado-del-sorteo-de-hoy-viernes-25-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T19:21:00Z",
-   "id": "e4f181e820bf"
   },
   {
    "titulo": "Santander registra 10 casos más de quemados con pólvora que en 2025",
@@ -295,17 +394,6 @@
    "region": "Colombia",
    "fecha": "2026-12-25T18:55:20Z",
    "id": "e8f076a1f1ed"
-  },
-  {
-   "titulo": "Paisita 1: número ganador del sorteo del viernes 25 de diciembre de 2026",
-   "resumen": "¿Ganó el Paisita 1? Consulte el número ganador de hoy viernes 25 de diciembre de 2026 y revise si la suerte lo acompañó en el primer sorteo de la jornada.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/6LTVVR2P4FG6NBUFPI4XHB34AY.png?auth=13ca6d70c43fed56a1529e53223de2163c0f1ce51b00451f0cc9c49a17e47552&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/paisita-1-numero-ganador-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T18:53:00Z",
-   "id": "95fa2c979cde"
   },
   {
    "titulo": "Así golpeó la violencia a la Navidad en el Caribe: cinco personas asesinadas durante Nochebuena en Barranquilla, Santa Marta y Cartagena",
@@ -352,26 +440,26 @@
    "id": "fcda5dfc9264"
   },
   {
-   "titulo": "Noche de Navidad en Medellín y el Valle de Aburrá: dos homicidios por intolerancia y más de 11.000 riñas atendidas",
-   "resumen": "La Policía desplegó más de 900 uniformados en la subregión, logrando 7 capturas y el decomiso de 100 armas cortopunzantes durante las festividades.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2e9d9772ff1.r_d.800-533-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/noche-de-navidad-en-medellin-y-el-valle-de-aburra-dos-homicidios-por-intolerancia-y-mas-de-11-000-rinas-atendidas-3611899",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-25T16:50:36Z",
-   "id": "2adc2bc15112"
+   "titulo": "Estadounidense habría matado a motociclista en Santander: conducía borracho y huyó",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXhCdjA0ZnVjdEgwY2h4NVZEdjRmZ093TVZTZDM1d3dab0pGWVl6T2lRUk16YU8zejU2Um53bHIzU0VENXJ1aDUyN0wtUzRqeE9nY2tENThRbVFrajY4REJ3VTZvMFpodGx1RHd6R09aWHNFdF9CUTRpNzhwUDlzUFNuV1hleldUNjdvSmZfdUVlVnRLN09DRVBBZkJQWGdGSXZXd0czZlJfTzh0cEEzY2Rn0gG3AUFVX3lxTE4ydWFLaVA4RE9VWGNMbEFRZC1rVHFZVFIwdGpTWDdHdWozX2J2VkloOG1pdlhESUU5dm9VX01ZLXllbjVmYjBWa2psb0J2OUhBVURobzhibHJ5ZEpJU3NzeENKWVl5ejFVSnBXYzI4T081cmVrLUlCek9WQXdFeHRSTk03SE5iMFVCU1ZOV3gyamNnNEFIZHg5dFRZRGdXWTFFOEhoQmtKTFA1d0g3VDVEWHJPRDEwTQ?oc=5",
+   "medio": "Pulzo",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-25T15:30:11Z",
+   "id": "dfc2e9799f31"
   },
   {
-   "titulo": "‘Que no haya elecciones en 2027’: alcalde de Cartagena Dumek Turbay propone ampliar periodos de alcaldes y gobernadores hasta 2030",
-   "resumen": "El mandatario planteó unificar las elecciones presidenciales y territoriales mediante una reforma constitucional.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2025/03/14/67d44f079ef73.r_d.1574-925-0.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/que-no-haya-elecciones-en-2027-alcalde-de-cartagena-dumek-turbay-propone-ampliar-periodos-de-alcaldes-y-gobernadores-hasta-3611902",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-25T16:01:00Z",
-   "id": "fca614e32f1f"
+   "titulo": "Tres incendios forestales se registraron en Santander durante la celebración de Navidad",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLUJOWjNoZnQ4dl82ZEZCNTZ5cEpZLXBpT296a2dxWlFuTUNTUFAtWTdtMnNDVC1PUkpxS2lmV0llZEhWcVA4VWMyZkktVk1Nb2NkN1BrSXpsNXJqaDZxSGF6bER6TEhhTk9Qdl9MWnlPdzk2Wmw1N1lvS1A1clQzenBURlczS1AwbkN3TS01MDdXSU5VeEdVdU5sZEVLbEZtUFpnZWlMRHJoZ1NaYjd4WmpCMWMxQkgxRjU4d2V5T3dhV21Sc2JPTi1nenlXcDJXcmJwNtIB4gFBVV95cUxPVDVmS25mdG0tNXB6Yldub0FhVTU0VDdBZDZtTUQ2UDBxb1pZRldrU3VBaHRSOWVBZHpwcmFkQ0p1MDFfN0w5WE1aUmdmdW1xVlowdFY3SXRTbS1Sa3JiSk9aOEN5aUNlejloM1J1M0FEbDAydTNLMnlUVEltczEyc2ZITDN5Mk8tUGR0ZnhPdXQ4LUpiQ0dubEpqV0ZSbm1UaWdTeXVKVGRjX0phZDFuOW02NWZrVVplQUpDV05sQllGeWpGMVYwY2NKSnY4NTBvMHo5Z3FaTlFXLVM2VjJoVmdB?oc=5",
+   "medio": "Blu Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-25T14:05:39Z",
+   "id": "3c61fce6e9f5"
   },
   {
    "titulo": "Valor de la cuota alimentaria para 2027 en Colombia: Este sería el valor que deberán pagar los padres tras el aumento del salario mínimo",
@@ -381,8 +469,19 @@
    "medio": "RCN Radio",
    "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2026-12-25T14:04:56Z",
+   "fecha": "2026-12-25T14:04:39Z",
    "id": "bc07c6ca93a2"
+  },
+  {
+   "titulo": "Un ciudadano estadounidense fue capturado tras embestir a un motociclista y huir en San Gil, Santander",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcGV5T1dVVDJNUFMwMzRUTUhrSThsTzY0eWFTeTh1eG8teUhfcE03QUdjZ25abDZDM3V4TVVHRVh5NmFMcFVPYjFHajExeDAzbk1zQzR4SmR6UUNIdjFsc1dpLVBNY1hJRWp2UjVGVWxMamQxaG5DWlVLd180TFBGU0taNng5a0kwdkdGT2w3ekluRXQ3SFZod3N2b3Y5aUF2Q1FFYzVOVVFncDg4cHNtUWh5OXBMU2RURm1iRXp2VmhKX2Z5WGRPVUdHNVBIUU16LW1IbVlTcGFuWURtUG5j0gH6AUFVX3lxTE4xcXdXQ0Q1OWhfbFFQc3oyb1Z5dDJHaHhLRU5xSi02Mjhnc295QUIwNFE1b1IyRUxsamNoajhHTkpiSi0yNlY5VVh1cjF2M3ppTnJpb1NpRlk0S3BZbi1vSGZkRm9XUkJlNXJLU2ZweWd6MGo3RjJIZGJtMVRjTEt2T0NWaHBibnRlcDI1Y0R4UWZUcFZNQnVUenowZnJJZkdCNWgtLW9HZWF1NUwwZG52QUlJdnRMZkdlRHMxM1hRQTQ2djI2cmhOcWhVajIwd1AxTWdhTklUdDNFTlB0MnRONmhaV2p0MFhFM3NCUnJkTmFVWU9Oc0dTc2c?oc=5",
+   "medio": "Infobae",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-25T12:33:00Z",
+   "id": "4aa37056ab23"
   },
   {
    "titulo": "Ley de rescate fiscal: Así aumentaría el aporte obligatorio a salud en Colombia durante 2027",
@@ -407,17 +506,6 @@
    "id": "0132025a58d4"
   },
   {
-   "titulo": "Caribeña Día: resultado del sorteo del viernes 25 de diciembre de 2026",
-   "resumen": "Conozca el resultado del sorteo del chance La Caribeña Día de hoy viernes 25 de diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/JOLT6WFV2ZAFTGE7K5SQL7WAXM.png?auth=75d35e95caebace16a1513c42d9be7d481508fae38973d7a5fdccb5a44eb54b6&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/25/caribena-dia-resultado-del-sorteo-del-viernes-25-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-25T07:24:00Z",
-   "id": "81478d90c17a"
-  },
-  {
    "titulo": "Camión de carga cayó a un abismo en la vía San Gil–Bucaramanga",
    "resumen": "",
    "imagen": "",
@@ -438,28 +526,6 @@
    "region": "Santander",
    "fecha": "2026-12-25T00:50:11Z",
    "id": "bced726fb5e3"
-  },
-  {
-   "titulo": "Confirman que el estadounidense que causó un fatal accidente en San Gil iba borracho",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTXpXSHJ0Skw0WmtfbWFHVlc2Y1A3Q2M3dnVUZTNZd2Vkbkw0TjM5YXlmMmhlaElXVVBYRWU5SXVuRG94a3hQMGl3Tjl5YlE1SG9ETk9wRGo0ZUZYamxUOWVZQXBmRWhWWmtNOU1wck5iTGdUQUMydFM3ajFIOGs0empsYzlOU2RCTmpWdU1EWVY2bmNHQVE1RHdPalVZLXlEelJReXB2YW15UkRTMkt2aEN2ZHd0TmNCbTJpWmNrSFM?oc=5",
-   "medio": "Ke se dice",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-25T00:37:40Z",
-   "id": "5dac3bc4ebb3"
-  },
-  {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHNhTmwtNXFnZ0liRFV3ZEx4blFNT3gzN0hMYzFoaDh4VXgwaHBQdko3VllwTW1wN1RhQWFtczdGeDJWSWZCTldZNUVYTHVNRmZaZGFnZUpkajY0bjZfM1c0RVlWV0lpM2VOc1NoWUU5eG5jcjJ2ZzUtY1loWkRtLXZjVXFsaVZRLUt5Q05mdW4yT1p1a0ZvSUF5Sk1pcmN2X0F2SjZ0ZXdGWDVY?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-24T22:00:42Z",
-   "id": "480277a57d6e"
   },
   {
    "titulo": "Camión cayó a un abismo en la vía San Gil-Bucaramanga y el paso sigue restringido",
@@ -491,41 +557,8 @@
    "medio": "El Colombiano",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-24T20:07:42Z",
+   "fecha": "2026-12-24T19:28:51Z",
    "id": "3a05ff707508"
-  },
-  {
-   "titulo": "Auxilio de transporte 2027: ¿Cuánto representa por día y qué cantidad de pasajes de transporte público alcanza a cubrir?",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS1ZscTJzbmg3SnE0Q0FoZDRCczNqRnlsUkh4aS1PUk9kWEZZZXB6LXlLWFBmY3lOU2RDOWthN0psUDhEMkFDZDlhOTZLVG1Fal9nbUVPUmJBQ0RFbmFGVFE4c1lXaHNCZkJwRmoweFQ0cTRydkNpSnZqR3VMNTBidG5iN1ZIaGVsVjg1Nzl6Rk5UUms2RUppcmlIYVBPbWVGamNDbmt4ZjF5M2Jzbm1pNHdyYWFVSHY3eERHeXZ5dS1YbVl0MENnUS05eUZRSDFVM1NrVXlBN0Via1ZsZldZaHF3eEV5RVRKN1ZtVA?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-24T18:08:13Z",
-   "id": "972779971cff"
-  },
-  {
-   "titulo": "Tragedia en Santander: madre e hija adolescente perdieron la vida en accidente de tránsito en la vía San Gil-Bucaramanga",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQOVp0T3lxd3U0QUlXTm8zVmtzTTRyaFprWEdWSDlMVzFSbkxnSzZLVlV6OWxrcG9RM05SX0stUHBVaVBmZE8xR0ZxR0lacExaMmlHbVhXUGxPaHJzRXlwMVo0a2lNQXNweXpTU0Q4aEpMdXdmOC1iaEMydHNLRGtYejVvV0MtT21aYzJ2VVZvOVdFMllOclJ6NDFrdFpfOWp0bzB3VXJ2YkVUNFJ6YnJaWkdkY0x3YlpvWTlIMFhTTndXLVFaQ1lHZl9QNFg5WTUwb05sakFtcDRBRVlU?oc=5",
-   "medio": "El Frente",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-24T15:28:43Z",
-   "id": "d12feb8fffe2"
-  },
-  {
-   "titulo": "Tragedia vial: Dos accidentes dejan tres fallecidos y seis heridos en la vía Bucaramanga-San Gil",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVUtTVFk0b3duVkw2d3VJN0pCbmlQUktWcENMdFdYajdFTnl1LS1MYk56SEZSQWExM0xyM1ZYSDZCRmg3Y2x0ZDNRcnFZc3QtakpVSEFFYmlBTTR1MnlLWUNwbmNCbUcya1FVeFRLd1JORDdJZnVWZ1NaMHlNbmM3MENPMzczWFBUNlgzZXc3MF9MREVtY18xRllzaklNZlZwX2RncWZQeEZ6MFB1Z2pHM3NnY0NoNkV0VzJIdFNYd3ZBbk9oYlloNHVWQ2PSAeABQVVfeXFMT0hrMHRIcnVBV0tFSnhrSW96ZVduRXlmamUzTXEyMWhVeENFSG9KNUIxQ0tMSmttMUdwWG1CLWZINzBMOFlkOVA2TU5MdWFVdy1JZ0JKOU1WMGVTZUg0NWtxcmRHXzRDd3VLejNZVDZOVC0yOFpqT05YdmQ2bnd3VVJEOEUwRF9BemdfVU13cjV3VWU0M1Nxb3l0TUFzQ1dZX2JSa3VoaURWV20xRjI3M2FhVE45Z201MlVic1hUd0d0MlR3SkN2UGloN3RyVFJ1alNCQzVYdjBBZDFaWmlrS24?oc=5",
-   "medio": "Caracol Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-23T12:29:35Z",
-   "id": "a8b2a5e35a0e"
   }
  ]
 }
