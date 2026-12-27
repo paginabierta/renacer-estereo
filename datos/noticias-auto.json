@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:49:08Z",
+ "actualizado": "2026-12-27T07:15:21Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -37,77 +37,308 @@
    "id": "rcn",
    "nombre": "RCN Radio",
    "ok": true,
-   "cantidad": 7,
+   "cantidad": 4,
    "enlace": "https://news.google.com/rss/search?q=site:rcnradio.com+when:1d&hl=es-419&gl=CO&ceid=CO:es-419",
    "error": ""
   }
  ],
  "noticias": [
   {
-   "titulo": "Celebración de la Navidad no presentó homicidios en el Quindío",
-   "resumen": "En efecto el balance que entregan las autoridades tras la celebración de la Navidad es positivo porque no se registraron casos de homicidio debido al despliegue establecido en los 12 municipios del departamento. El…",
-   "imagen": "https://caracol.com.co/resizer/v2/OIKFOSN2MBBQLMA5DXWMAD6CEI.jfif?auth=951130fe97de879d01032e3c926eb0829bf08448c9f8c0299692806d0fb4b6de&smart=true&width=1280&height=960",
-   "enlace": "https://caracol.com.co/2026/12/27/sin-homicidios-en-el-quindio-tras-la-celebracion-de-la-navidad/",
+   "titulo": "Hezbolá confirma que Israel mató a su jefe de Estado Mayor, Bilal Abu Isa",
+   "resumen": "Jerusalén, 27 dic (EFE).- El grupo chií libanés Hezbolá confirmó este domingo que el jefe de su estado mayor, Bilal Abu Isa, murió en un ataque realizado por el Ejército de Israel en la zona de Monte Líbano, en el…",
+   "imagen": "https://caracol.com.co/resizer/v2/BCVFDFOUQNDLRK3QBMEYSZ55PU.png?auth=61104847780ae917daf397ab4c9bdcedf34b0d43c6a47829d37c424980cd2989&smart=true&width=5737&height=3817",
+   "enlace": "https://caracol.com.co/2026/12/27/hizbula-confirma-que-israel-mato-a-su-jefe-de-estado-mayor-bilal-abu-isa/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-27T00:11:47Z",
-   "id": "846ee5fbe833"
+   "fecha": "2026-12-27T06:26:16Z",
+   "id": "49695efa902a"
   },
   {
-   "titulo": "Ola de calor en Bolivia deja 13 muertos y temperaturas superiores a los 40 grados",
-   "resumen": "En el norte del país, miles de familias enfrentan las consecuencias de las inundaciones.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/DTWBSDEG3VAJXNJYPYGJA4LUHY.jpg?auth=92ff766c385ba40036da875bbefbc386c62af2b3190258b22a8137d38bec348d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2026/12/26/ola-de-calor-en-bolivia-deja-13-muertos-y-temperaturas-superiores-a-los-40-grados/",
+   "titulo": "DLE, DIH y conflicto armado",
+   "resumen": "De la Espriella sostuvo que en Colombia “no hay conflicto armado”, que hablar de conflicto es parte de una “narrativa mentirosa de la izquierda” y que lo que hay es una “guerra del narcot",
+   "imagen": "https://www.vanguardia.com/resizer/v2/X4WI3YKCN5ERBHI2MWQT42DCEQ.jpg?auth=94dbcf2b07bfa644c9112ae30e59015ed85efc5f8c748cd4585581547b2c40b9&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/rafael-nieto-loaiza/2026/12/27/dle-dih-y-conflicto-armado/",
    "medio": "Vanguardia",
    "fuente": "vanguardia",
    "region": "Santander",
-   "fecha": "2026-12-26T23:59:39Z",
-   "id": "4db0f03ea4aa"
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "d8c6e8bd26bc"
   },
   {
-   "titulo": "¿Qué ejercicios hacer en casa después de los 40 años? Las rutinas recomendadas según la OMS",
-   "resumen": "A partir de los 40 años y dada la rutina diaria que muchas personas se enfrentan, no queda tiempo ni energía para ir al gimnasio o a un centro especializado a realizar algún deporte. Sin embargo, esto, sumado a malos…",
-   "imagen": "https://caracol.com.co/resizer/v2/GUGFOKRW7FB3REO2TWZHQIASM4.jpg?auth=85c6b9bcebfa903f0914355f03a2e525a9f4e272fda014b7c4b58470802598e0&smart=true&width=8032&height=5357",
-   "enlace": "https://caracol.com.co/2026/12/26/que-ejercicios-hacer-en-casa-despues-de-los-40-anos-las-rutinas-recomendadas-segun-la-oms/",
+   "titulo": "Los ‘paganinis’ de siempre: los empresarios",
+   "resumen": "Esto vuelve a poner sobre la mesa una pregunta existencial: ¿qué sentido tiene arriesgar el capital, el patrimonio y el trabajo de toda una vida para hacer empresa en Colombia?",
+   "imagen": "https://www.vanguardia.com/resizer/v2/H5NLOQ6XCVCTDICB75NJUUN2XM.jpg?auth=5d8276504e33c900409be3ef7d211f964698342fb02d03ffbfc0b29815063954&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/27/los-paganinis-de-siempre-los-empresarios/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "a4f807c04b19"
+  },
+  {
+   "titulo": "¿Puede un campesino perder su finca con escrituras? El caso de San Vicente de Chucurí en Santander",
+   "resumen": "As",
+   "imagen": "https://www.vanguardia.com/resizer/v2/GHXCYM7V5ZFQFGK2JXQ2UGF2GE.jpeg?auth=254f6accfdd283b8c29a83a3a55d403ffacaad6bc3f157d0810d6b6c468dc45f&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2026/12/27/puede-un-campesino-perder-su-finca-con-escrituras-el-caso-de-san-vicente-de-chucuri-en-santander/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "6cfd9858eac5"
+  },
+  {
+   "titulo": "Regalos de Navidad",
+   "resumen": "En 2021 se entregó un cuadro del artista cubano radicado en Bucaramanga, Fidel Castro Cabello. Cada cuadro era una obra única que hacía alusión al trabajo en equipo de las abejas, inspirándose en la actividad de las…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RO32U7E6XZHFTIOWA45JH4CCXU.jpg?auth=5aed626c5724e276a0e7710d7269edd3211c51fc979a413db6459a27e9293ca7&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/juan-pablo-remolina/2026/12/27/regalos-de-navidad/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "5e2b25bb72f2"
+  },
+  {
+   "titulo": "El complejo de ser santandereano",
+   "resumen": "No se trata de desconocer el talento de quienes llegan de otras regiones. Bienvenidos sean todos los que quieran aportar a nuestro desarrollo. El problema comienza cuando confundimos lo foráneo con lo superior.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/6C7QC4KSZZBCNELOBKO3RPCDWI.jpg?auth=b2d4d981546dbef2beab982ff3990351c6db4cf9a12e5ddd436db836902c3324&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/maria-juliana-acebedo/2026/12/27/el-complejo-de-ser-santandereano/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "55c9216885fe"
+  },
+  {
+   "titulo": "Hablemos de geopolítica (XI): Por qué Putin no puede retirarse de Ucrania",
+   "resumen": "Si se me permite generalizar, Rusia ha perdido mucho en esta guerra, más que Ucrania, y, si la pierde, se acabará el régimen de Putin. Por eso este no ha dado marcha atrás en este conflicto que no tiene forma de ganar.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RJMIAIAC55COZB5VZ23T4VTTJU.jpeg?auth=7fe3bc9023a9343126392d2248649c85649c331e7cf37961ee6b772454398cb3&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/27/hablemos-de-geopolitica-xi-por-que-putin-no-puede-retirarse-de-ucrania/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "c6b8f8f3cef9"
+  },
+  {
+   "titulo": "Sociedad y deporte",
+   "resumen": "Nuestra nación debe reforzar el apoyo al deporte, formando niños y adolescentes con el enfoque de Atenas en el culto armónico entre mente y cuerpo humano, objetivo más valioso incluso que el de la competencia militar de…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/HEZBFYGOONAP5MJXMIVUFE7TRE.jpeg?auth=21e24d017a3ae803ad59fc09ee87e9c3baff62371a7daff7e58947c5e588e433&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/27/sociedad-y-deporte/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "dd0e64df969a"
+  },
+  {
+   "titulo": "Obras sin terminar y promesas pendientes: la deuda vial con Santander",
+   "resumen": "Santander paga las consecuencias de una infraestructura vial que no corresponde a su peso económico. La falta de ejecución, los problemas contractuales y la desarticulación de sus liderazgos han prolongado el atraso de…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/2KIDO4BGBZCTLNG5BAUK6ZGEFU.jpg?auth=e5897592e01db36fa04dd12ebcf4cc8c8b0a9f53a278ddd8eba110e1bc2b2f9c&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/editorial/2026/12/27/obras-sin-terminar-y-promesas-pendientes-la-deuda-vial-con-santander/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "18239a968202"
+  },
+  {
+   "titulo": "Elecciones 2027: los pendientes de Santander",
+   "resumen": "El 31 de octubre de 2027 serán las elecciones regionales, en las que se elegirán, por un período de cuatro años, gobernadores, alcaldes, diputados, concejales y ediles. Será un año propicio para hacerles seguimiento a…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/YR3NKICGCFFU7NJ7APMUCGZGWQ.jpg?auth=d6ec142837f90620fa0c083e3b451fde945ae8f5ca1466869a69ab49e4c773fe&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/27/elecciones-2027-los-pendientes-de-santander/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "21b616598671"
+  },
+  {
+   "titulo": "Cabañuelas",
+   "resumen": "La agenda electoral nos exigirá depurar esa interminable lista de precandidatos que aparecen en el sonajero para tener una conversación seria con candidatos que acrediten experiencia en la ejecución de proyectos, la…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/FBGT6DENTZFMZGEGRWAZWBFHEQ.jpg?auth=0a807c81c17d04c31f94bdf939c8534d45d203c154baf2fda2c55d03ec60cca9&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/hernan-clavijo-granados/2026/12/27/cabanuelas/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "f0fc8f6e9fed"
+  },
+  {
+   "titulo": "Katerin Arévalo: La mujer que convirtió una cantina en colegio",
+   "resumen": "Katerin fue elegida como la Mujer Cajasan 2026. Pero ese título le queda chiquito.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/SZTFGRSGHNC6LIL5TTSQGEUUIA.jpg?auth=2517543f9ffd1912b3648a8d5a3d563829bf61d5d80585f51cfea8b8856a505e&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/felipe-zarruk/2026/12/27/katerin-arevalo-la-mujer-que-convirtio-una-cantina-en-colegio/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "40bff717b848"
+  },
+  {
+   "titulo": "¡La ciudad que se quedó en el pasado!",
+   "resumen": "El plan que contemplaba la antigua AMAB venció, lo mismo que el Área Metropolitana como institución.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RDFS7ZRT3ZBETIN64QTSFOM6FQ.jpeg?auth=1d447165e6a6bdac5ad78d047d383f1ecb72f3aba808e905e34f25b066db6d52&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2026/12/27/la-ciudad-que-se-quedo-en-el-pasado/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "a4be7bb74c67"
+  },
+  {
+   "titulo": "Investigación: Mito o realidad: ¿le sale más caro contratar al Estado?",
+   "resumen": "Las compras del Estado permanecen bajo la lupa de veedurías, expertos y ciudadanos por sus costos. La falta de planeación y los estudios de mercado deficientes, en ocasiones, se traducen en mayores costos para el…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/YX6UFCZSZ5FITOUWTJL34D6Q54.jpeg?auth=b369978676feacf2fc5aa54451ab5821f942039be6b1d8967aa1a6232b466ea0&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/27/mito-o-realidad-le-sale-mas-caro-contratar-al-estado/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "bec5cd0e91af"
+  },
+  {
+   "titulo": "Análisis: Trancones en Bucaramanga, hay quienes pierden más de un mes al año viajando",
+   "resumen": "Los largos desplazamientos, el costo del transporte y la falta de articulación metropolitana evidencian los desafíos de movilidad que enfrentan Bucaramanga y los municipios vecinos.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/NURYQRUISBB5HOHFL5TXLL5ZDY.JPG?auth=574500d03e0cd414cf910e933b4cc400bd8e68dbda568dcd2b7b72501e3a3295&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/area-metropolitana/bucaramanga/2026/12/27/analisis-trancones-en-bucaramanga-hay-quienes-pierden-mas-de-un-mes-al-ano-viajando/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2026-12-27T06:00:00Z",
+   "id": "4dd3e1de74fd"
+  },
+  {
+   "titulo": "Secuestro de adolescente de 17 años en Ocaña: dos hombres se lo llevaron en una camioneta blanca",
+   "resumen": "La Defensoría del Pueblo pidió acelerar las labores de búsqueda para lograr el regreso del menor de edad.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b3099cf973fb.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/secuestro-de-adolescente-de-17-anos-en-ocana-dos-hombres-se-lo-llevaron-en-una-camioneta-blanca-3612083",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-27T04:54:32Z",
+   "id": "9f4b0feb3fc3"
+  },
+  {
+   "titulo": "Así enfrentan las principales ciudades de Colombia la ola de calor",
+   "resumen": "En el Caribe aumentaron las consultas médicas, mientras 494 municipios permanecen en alerta por incendios forestales.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/05/20/6a0e0db3a9c3d.r_d.657-597-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/asi-enfrentan-las-principales-ciudades-de-colombia-la-ola-de-calor-3612020",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-27T04:51:00Z",
+   "id": "72ef7835485d"
+  },
+  {
+   "titulo": "Atacar la minería ilegal y cerrar Caregato: inicia el plan integral para salvar la Mojana del Gobierno de Abelardo De La Espriella",
+   "resumen": "Desde Bolívar, el mandatario anunció $5,3 billones para el Plan Integral de La Mojana y $184.600 millones para el cierre gradual de Caregato.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/05/20/664b6cc0a47b4.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/atacar-la-mineria-ilegal-y-cerrar-caregato-inicia-el-plan-integral-para-salvar-la-mojana-del-gobierno-de-abelardo-de-la-espriella-3611590",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-27T04:30:00Z",
+   "id": "e5cf51ea1f69"
+  },
+  {
+   "titulo": "‘Unidos logramos soluciones de fondo’: el llamado del empresariado tras el devastador terremoto del 10 de agosto en el Valle del Cauca",
+   "resumen": "En diálogo con EL TIEMPO, la directora ejecutiva de ProPacífico, María Isabel Ulloa, explica cómo es la proyección de $220.000 millones hasta 2029.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b304ab3ead04.r_d.640-426-0.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/cali/unidos-logramos-soluciones-de-fondo-el-llamado-del-empresariado-tras-el-devastador-terremoto-del-10-de-agosto-en-el-valle-del-cauca-3612048",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-27T04:30:00Z",
+   "id": "c3280e72e2c0"
+  },
+  {
+   "titulo": "Súper Concierto de la Feria de Cali 2026: estos son los artistas confirmados",
+   "resumen": "La música será una de las grandes protagonistas de la Feria de Cali 2026. El próximo domingo 27 de diciembre se realizará el Súper Concierto de la edición número 69 de esta celebración, un espectáculo que reunirá…",
+   "imagen": "https://caracol.com.co/resizer/v2/4MZ4RAGIBZBYJM5U66CK4OGJTE.png?auth=77993126679354985649b5a966c57e07402be26b461bbe63efd42095ec082346&smart=true&width=1212&height=1298",
+   "enlace": "https://caracol.com.co/2026/12/27/super-concierto-de-la-feria-de-cali-2026-estos-son-los-artistas-confirmados/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-26T23:55:18Z",
-   "id": "e3d85566b541"
+   "fecha": "2026-12-27T04:17:51Z",
+   "id": "ebd51ef42025"
   },
   {
-   "titulo": "96 municipios en alerta por incendios forestales en Boyacá",
-   "resumen": "La preocupación por los incendios forestales aumenta en Boyacá. La Gobernación departamental, a través de la Unidad Administrativa Especial para la Gestión del Riesgo de Desastres (UAEGRD), advirtió que 96 municipios se…",
-   "imagen": "https://caracol.com.co/resizer/v2/ZE7RK4GEOVE7XCZKNTKNNZNSBI.jpg?auth=845b9e66cf6b972f882e481d2fd40af9818191830279f0e812e21f4b98c100a1&smart=true&width=300&height=168",
-   "enlace": "https://caracol.com.co/2026/12/26/96-municipios-en-alerta-por-incendios-forestales-en-boyaca/",
+   "titulo": "Rescatan a cuatro animales en Albán, Cundinamarca, tras denuncia de presunta zoofilia; veterinarios encontraron lesiones genitales",
+   "resumen": "Un video difundido en redes sociales alertó sobre el posible caso de maltrato animal.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b308a170f84b.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/rescatan-a-cuatro-animales-en-alban-cundinamarca-tras-denuncia-de-presunta-zoofilia-veterinarios-encontraron-lesiones-genitales-3612082",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2026-12-27T03:59:46Z",
+   "id": "7cb4e47caafc"
+  },
+  {
+   "titulo": "Juan Felipe Castro pone en alto nombre de Colombia en el III Galardón Interamericano Sin Fronteras",
+   "resumen": "Juan Felipe Castro encontró en las redes sociales una manera de sacar el derecho migratorio de los despachos y ponerlo al alcance de la gente. Abogado de la Universidad Sergio Arboleda y especialista en Derecho…",
+   "imagen": "https://caracol.com.co/resizer/v2/N7V3ZRELYVG3TBK46YEZMOQT6I.jpg?auth=e8a5d4458883175213d00d8d9aa4a32626c08ee93e3a7b526e5d843128a31ecf&smart=true&width=1600&height=1293",
+   "enlace": "https://caracol.com.co/2026/12/27/juan-felipe-castro-pone-en-alto-nombre-de-colombia-en-el-iii-galardon-interamericano-sin-fronteras/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-26T23:35:37Z",
-   "id": "e0084612c8d6"
+   "fecha": "2026-12-27T03:44:00Z",
+   "id": "8ed3f9cd6507"
   },
   {
-   "titulo": "Pupitres calcinados y tejas en el piso: así quedó una escuela en El Tarra tras un ataque con drones",
-   "resumen": "Pupitres calcinados, sillas retorcidas, paredes ennegrecidas por el fuego y tejas esparcidas entre los escombros. Así quedó la escuela de la vereda San Isidro de Orú Alto, zona rural de El Tarra, Norte de Santander…",
-   "imagen": "https://caracol.com.co/resizer/v2/42WOZZSF5RC2JI2Z5DP2YDMXUQ.jpeg?auth=e4f2a0eadd214959e9aea92d0232ec82287d1602995fb899baf285691837ffa1&smart=true&width=1199&height=1023",
-   "enlace": "https://caracol.com.co/2026/12/26/pupitres-calcinados-y-tejas-en-el-piso-asi-quedo-la-escuela-atacada-en-el-tarra/",
+   "titulo": "Al menos seis incendios forestales se han registrado en Santander en medio de la temporada seca",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQW85UE9VWndpVUdnQ3JnOTg5dXJEWHJtYnZIaTY0TkNDa05ZeWVYbEc0eUNrQlpzY0F2ZGRQOEZtcUMzVXAweVEyNllNcnpHX2I5OU9xRFYxQjBvanNDdmdwM2JPdl9KRXZvSFVhRkRpd1JNU0FqS0M3SzhUZ3k1b1J3ZzhjaHJ0MWtvSDZCWmJxZzRYZnktVUg0OWdlSS1EanRKcWVhYlp1R1Z6STRUaFN2ZXI2TXhoMG9Yc0lSUkRCbDhKOXZ4RDZ30gHeAUFVX3lxTFBoaGxlaXNJRGowdDdtS2FxbFoyZ2Z1dkZzU09ZTm9odHJaUUgzdjhFNjdsVnRkM3pqb1RUOS0xbHdOZTBuTG1aU1FQRHJfZXQ3cmhPOFlsbW1lbTZleDR6UG5DY3d6U3BpeTFZTkptUWx1ZzlLWUw1dHA4U2R2S1pEZ0l1Z1FzMDd5WWdaOEN3YmJCTkhWQ2JqWHFxS2lhc05rTTNxSVJZNmVTM01Qa0FnSllSX1c5YnVVbGdoMVluNTlJZkctUGd1Y1JURDZrakpNOEhmalhkNnJmOHphdw?oc=5",
+   "medio": "Caracol Radio",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2026-12-27T02:51:41Z",
+   "id": "bb818366fca5"
+  },
+  {
+   "titulo": "Fuerzas Armadas citan a Fidel Castro tras amenazas de Estados Unidos: Cuba vencerá “una agresión”",
+   "resumen": "Las Fuerzas Armadas Revolucionarias de Cuba (FAR) recuperaron este sábado una frase de Fidel Castro (1926-2016) para insistir en que la isla será capaz de “resistir” y “vencer una agresión” militar, en medio de la…",
+   "imagen": "https://caracol.com.co/resizer/v2/I4KVBLTUFBDRFBJTGKTJHTNCBM.jpg?auth=67116e9f05739a7b4a128b5e94fd9266f855e1a51ff863392ac8566f2ddd6125&smart=true&width=1024&height=668",
+   "enlace": "https://caracol.com.co/2026/12/27/fuerzas-armadas-citan-a-fidel-castro-tras-amenazas-de-estados-unidos-cuba-vencera-una-agresion/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-26T23:32:21Z",
-   "id": "6ba6fb1de49e"
+   "fecha": "2026-12-27T02:11:26Z",
+   "id": "3c4d6b4819e5"
   },
   {
-   "titulo": "Manchester United busca un goleador colombiano para zafar del descenso en la Premier League",
-   "resumen": "Manchester United sigue peleando por mantenerse en la primera división del fútbol inglés ( Premier League ) y por tal motivo ha empezado a buscar jugadores que potencien su nómina en el mercado invernal. Según el Daily…",
-   "imagen": "https://caracol.com.co/resizer/v2/NYW5N3HC4BE4VLDGVRXZASO2RE.jpg?auth=2662f09c53f9b33291777bc51e0584c63cba89bae6d83494d6918ba239a802c2&smart=true&width=2947&height=1966",
-   "enlace": "https://caracol.com.co/2026/12/26/manchester-united-busca-un-goleador-colombiano-para-zafar-del-descenso-en-la-premier-league/",
+   "titulo": "Siete menores de edad entre los 44 lesionados por pólvora en Santander",
+   "resumen": "Aumentó a 44 el número de lesionados por pólvora en Santander durante la temporada decembrina. Entre los afectados hay siete menores de edad, incluido un niño menor de cinco años en el municipio de Floridablanca. De…",
+   "imagen": "https://caracol.com.co/resizer/v2/OCQ3352QZNF3DH4NL5U4J27IIM.jpg?auth=d1d4838a6905f7533ced5225a824960f791d55f4d0b3176b21e7fb9f8e8660c0&smart=true&width=889&height=500",
+   "enlace": "https://caracol.com.co/2026/12/27/siete-menores-de-edad-entre-los-44-lesionados-por-polvora-en-santander/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2026-12-26T23:27:01Z",
-   "id": "b8cd90d60903"
+   "fecha": "2026-12-27T02:01:44Z",
+   "id": "3159a50964df"
+  },
+  {
+   "titulo": "Más de 62.000 vehículos se movilizaron por las vías de Santander durante Navidad",
+   "resumen": "Durante el 24 y 25 de diciembre se movilizaron 62.543 vehículos por las carreteras de Santander. Según la Policía de Tránsito y Transporte, esta cifra representa una reducción del 67 % frente al mismo periodo del año…",
+   "imagen": "https://caracol.com.co/resizer/v2/AWABYJH5YBGBLP5CMIBLZBUSCE.jpg?auth=5eab356170a0caf66a02bec6359bc9ab8135b9ce5b141b8780cc794c7232ef75&smart=true&width=650&height=488",
+   "enlace": "https://caracol.com.co/2026/12/27/mas-de-62000-vehiculos-se-movilizaron-por-las-vias-de-santander-durante-navidad/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-27T01:39:11Z",
+   "id": "5b0a7701d5be"
+  },
+  {
+   "titulo": "Sin homicidios pero con siete heridos con arma blanca transcurrió la Navidad en Santander",
+   "resumen": "Los hechos de intolerancia dejaron a siete personas heridas de arma blanca durante las celebraciones navideñas en Santander. Aunque no se registraron homicidios, las riñas y los casos de violencia intrafamiliar…",
+   "imagen": "https://caracol.com.co/resizer/v2/YW6265FAYJDOJO5ZDDNYEA4T2I.jpg?auth=4ea3de9bd115d9e3f5ddddc3a7e3fc5444653b84acebeef3bf36773d5e3ac396&smart=true&width=650&height=466",
+   "enlace": "https://caracol.com.co/2026/12/27/sin-homicidios-pero-con-siete-heridos-con-arma-blanca-transcurrio-la-navidad-en-santander/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2026-12-27T01:23:29Z",
+   "id": "d6f81c163ea7"
   },
   {
    "titulo": "Atacaron con una granada estación de Policía de Saravena, Arauca; el artefacto fue lanzado desde un dron y no explotó",
@@ -121,138 +352,6 @@
    "id": "ddaa2281b097"
   },
   {
-   "titulo": "Ladrones asesinaron un hombre a disparos tras bajar de su vehículo en Norte de Santander",
-   "resumen": "El crimen ocurrió en medio de las celebraciones navideñas. Las autoridades buscan identificar a los delincuentes que escaparon en motocicleta.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/M62CGPTWKBDURLQKKEYAPH7T4I.png?auth=350d8d1d69347011cce89a773e30694d9d38493bb19e37af4539a030c6751a7e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/26/ladrones-asesinaron-un-hombre-a-disparos-tras-bajar-de-su-vehiculo-en-norte-de-santander/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T23:21:37Z",
-   "id": "cf24969e57e8"
-  },
-  {
-   "titulo": "Hallaron sin vida a los dos mineros que quedaron atrapados en una mina de Hatillo de Loba",
-   "resumen": "La búsqueda de dos trabajadores mineros que permanecían atrapados en un socavón del corregimiento de Juana Sánchez , jurisdicción de Hatillo de Loba, Bolívar , terminó en tragedia. Los organismos de socorro confirmaron…",
-   "imagen": "https://caracol.com.co/resizer/v2/3PPJ7DM3IFGD3N5INQWG3OVIY4.jpeg?auth=557445ebbc736e119adf4f886e15461ae1e0924986efbabb8e04227f0d425502&smart=true&width=768&height=630",
-   "enlace": "https://caracol.com.co/2026/12/26/hallaron-sin-vida-a-los-dos-mineros-que-quedaron-atrapados-en-una-mina-de-hatillo-de-loba/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-26T23:04:49Z",
-   "id": "98e2a8d439c3"
-  },
-  {
-   "titulo": "Bayern Múnich se interesa en una estrella de Premier League: ¿en duda la continuidad de Luis Díaz?",
-   "resumen": "Bayern Múnich ha empezado a buscar variantes en zona ofensiva de cara al mercado de fichajes invernal y en carpeta aparece Marcus Rashford , delantero británico que destacó la temporada pasada en el FC Barcelona, pero…",
-   "imagen": "https://caracol.com.co/resizer/v2/TGEXA4OLH5BKDDLF4OGWNLLYAE.jpg?auth=95b17cf4430caab046810992f21c99c161f97ccc5a0e6094b019b207aee4d6c0&smart=true&width=6000&height=4000",
-   "enlace": "https://caracol.com.co/2026/12/26/bayern-munich-se-interesa-en-una-estrella-de-premier-league-en-duda-la-continuidad-de-luis-diaz/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-26T22:55:26Z",
-   "id": "478b75222065"
-  },
-  {
-   "titulo": "Paisita 2: resultado del sorteo del sábado 26 de diciembre de 2026",
-   "resumen": "¿Ganó el Paisita 2? Consulte el número ganador de hoy sábado 26 de diciembre de 2026 y revise si la suerte lo acompañó en el segundo sorteo de la jornada.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/LLBCXFF4JZAGJNMJ2T5FTYDWWQ.png?auth=5eb246b033dea603de849ea9c206acb59866fd098f9b5ef25e8b267c04e4f686&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/26/paisita-2-resultado-del-sorteo-del-sabado-26-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T22:54:00Z",
-   "id": "07c2c6b8a787"
-  },
-  {
-   "titulo": "¿Cómo está repartida la fortuna de las personas más ricas del mundo? Así se divide su dinero",
-   "resumen": "El patrimonio de las personas con más dinero rara vez se encuentra en cuentas bancarias o en efectivo . En la mayoría de los casos, ese capital está vinculado al valor de las acciones de las compañías que fundaron…",
-   "imagen": "https://caracol.com.co/resizer/v2/GDGNWOL24BDRPHU4TK6AYO6QXQ.jpg?auth=df67e783d701a71f50e84a9ca3de0e396c721335db943daf742b629e280a1032&smart=true&width=8192&height=5464",
-   "enlace": "https://caracol.com.co/2026/12/26/como-esta-repartida-la-fortuna-de-las-personas-mas-ricas-del-mundo-asi-se-divide-su-dinero/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2026-12-26T22:48:42Z",
-   "id": "c780a0aa6d63"
-  },
-  {
-   "titulo": "Cayó el señalado agresor de Cindy Oviedo, asesinada durante la Navidad en Santa Marta",
-   "resumen": "Cindy Paola Oviedo Rodríguez, recibió dos heridas en el tórax y llegó sin signos vitales a la clínica Los Nogales. Trabajaba en la estación de servicio Bomba Zuca.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/FXIBWD2L5JDEJHE7FLXSGSCCZY.jpg?auth=6247067092c2e9f4cb7d2126878f5c9002916e4ee42bb2e02a0af8d90155dbe6&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/26/cayo-el-senalado-agresor-de-cindy-oviedo-asesinada-durante-la-navidad-en-santa-marta/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T22:45:22Z",
-   "id": "8b5f4f6cdca6"
-  },
-  {
-   "titulo": "Iván Cepeda arremetió contra el Gobierno por la polémica de Pegasus: “Cortinas de humo”",
-   "resumen": "La controversia surgió después de que el senador asegurara tener información sobre la presunta reactivación del software israelí. El Gobierno, por su parte, le pidió presentar pruebas.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/7TITV5TPHBFWDKRQ5HSVSD6LOA.jpeg?auth=7e30cf0ce0333f172a7bae8256f4c0edbf7467d5713a003c3ac43f098d15119d&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/26/ivan-cepeda-arremetio-contra-el-gobierno-por-la-polemica-de-pegasus-cortinas-de-humo/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T22:28:44Z",
-   "id": "34b912745f02"
-  },
-  {
-   "titulo": "Ferias y fiestas de Santander: seis municipios celebran este fin de semana",
-   "resumen": "Macaravita, El Guacamayo, Aguada, El Playón, Valle de San José y Cepitá tendrán ferias, encuentros culturales y fiestas del 24 y el 28 de diciembre.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/BKWHILFZGNB2FM4AIDRJPYTFHE.jpeg?auth=571db1ead58328a303dd98753bde4f49c0b99ee5c606a24130ab2ab1f1db7d09&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/26/ferias-y-fiestas-de-santander-seis-municipios-celebran-este-fin-de-semana/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:58:58Z",
-   "id": "3b3a1429cc2f"
-  },
-  {
-   "titulo": "Municipios de Santander en calamidad pública suben a 13 por el fenómeno de El Niño",
-   "resumen": "Cabrera, Aratoca y Sabana de Torres solicitaron de nuevo carrotanques. A Vélez será enviada una planta potabilizadora ante el desabastecimiento.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/2HMN4CE6EFEFDBXHFLLKP55DTQ.jpg?auth=a10b68f0be984d445138a75bb470ce32ce6e1bca8750eee133a88b384555fb02&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/26/municipios-de-santander-en-calamidad-publica-suben-a-13-por-el-fenomeno-de-el-nino/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:58:33Z",
-   "id": "0606328c9707"
-  },
-  {
-   "titulo": "De La Espriella inició su gran reforma al Estado: estos son los recortes que contempla",
-   "resumen": "La reforma, además, busca eliminar la duplicidad de funciones y modificar la estructura con la que opera el Estado colombiano.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/MDDCO66GCNHZ7A47FF6H76HQ7E.png?auth=0c4e565cbdbd47475c39fda7d43a4dced3f5fff9aefa5888480fbc926334ac8a&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/26/de-la-espriella-puso-en-marcha-su-gran-reforma-al-estado-estos-son-los-recortes-que-contempla/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:54:01Z",
-   "id": "80fc7f4b621d"
-  },
-  {
-   "titulo": "De Avengers a Shrek 5: las 22 películas que llegarán a los cines en 2027",
-   "resumen": "El próximo año estará marcado por el regreso de grandes franquicias cinematográficas, nuevas aventuras de superhéroes y producciones dirigidas por reconocidos cineastas como Martin Scorsese, Ridley Scott y Greta Gerwig.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/S6XAPGIKMND7VB6FBJXA2L2VJU.jpg?auth=511584e492355d708eb50bde49c118967f01e1dff28867c57f6bf12ad902660e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/entretenimiento/cine/2026/12/26/de-avengers-a-shrek-5-las-22-peliculas-que-llegaran-a-los-cines-en-2027/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:51:03Z",
-   "id": "cde5581e311c"
-  },
-  {
-   "titulo": "Balance de Navidad en Santander deja siete heridos con arma blanca y 33 llamadas por riñas",
-   "resumen": "Uniformados impusieron 100 comparendos y lograron seis capturas en flagrancia. En Vélez, una persona resultó lesionada por pólvora.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/ZIVMQONAEJAM3ET2O4XMYWIFJA.jpg?auth=f43be153c3dd8f5fb94509c1382d6d6280abc64031cc2633de424db7af65b9b4&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2026/12/26/balance-de-navidad-en-santander-deja-siete-heridos-con-arma-blanca-y-33-llamadas-por-rinas/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:47:27Z",
-   "id": "f2a476a5b274"
-  },
-  {
    "titulo": "¡Honor en vida! El artista Bobby Cruz recibió escultura y máxima distinción en la Feria de Cali",
    "resumen": "El alcalde Eder le entregó la Cruz de Caballero Sebastián de Belalcázar al maestro y la escultura de Rosana Lombana en el barrio Obrero.",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b30345748608.r_d.670-361-0.jpeg",
@@ -264,50 +363,6 @@
    "id": "e730fde9017a"
   },
   {
-   "titulo": "Carolina Corcho lanzó fuerte acusación tras imputación a equipo de Iván Cepeda: esto dijo",
-   "resumen": "La exministra aseguró que existe un trato desigual en las investigaciones judiciales y recordó otros casos que, según dijo, siguen sin producir resultados.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/CMS7L2I7SNCKRFY3H6ITSSXKUI.jpg?auth=679d20766a6481b8d20ada51fe458926b63a4eaec5cfedef5d1c8d6675c4be37&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/26/carolina-corcho-lanzo-fuerte-acusacion-tras-imputacion-a-equipo-de-ivan-cepeda-esto-dijo/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:18:29Z",
-   "id": "e72609c0102e"
-  },
-  {
-   "titulo": "Hasta $5.300 millones por su captura: así quedó la lista de los más buscados en Colombia",
-   "resumen": "Las autoridades publicaron la lista de los más buscados en Colombia y ofrecen recompensas de hasta $5.300 millones por información que permita capturarlos.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/XV6VLKQTEBG7FODSFACTGQZ2XI.png?auth=eadca5ddfa46ab89a3150dffedbd5d84bfc3ac8a4650647599ae93f32cfcb8ea&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2026/12/26/hasta-5300-millones-por-su-captura-asi-quedo-la-lista-de-los-mas-buscados-en-colombia/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:14:09Z",
-   "id": "3943b15bf7b7"
-  },
-  {
-   "titulo": "Súper Astro Sol: resultado del sorteo de hoy sábado 26 de diciembre de 2026",
-   "resumen": "¿Es uno de los ganadores? Este es el número ganador del último sorteo de Super Astro Sol del sábado 26 de diciembre de 2026.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/WKKIACZW5NCD5G5GEYR7WF3T7M.jpg?auth=296777dacbe2519e96a8dd4fc219d36340bcfca2729bc268690979b3214f1967&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/loterias/2026/12/26/super-astro-sol-resultado-del-sorteo-de-hoy-sabado-26-de-diciembre-de-2026/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T21:11:01Z",
-   "id": "0c34ca9782de"
-  },
-  {
-   "titulo": "Incendios forestales en San Gil, Santander, afectan cultivos de caña y bosque nativo",
-   "resumen": "Las emergencias ocurrieron en las veredas Jaral, Cañaveral y Buenos Aires. Piden no quemar basuras y evitar el uso desmedido de pólvora.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/NAQXT6YLXZB4VJ7D7YAGJCWKEM.jpg?auth=249f51c9606fafe5f187556436adae78076974d9811844100e7fa394ba20514b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2026/12/26/incendios-forestales-en-san-gil-santander-afectan-cultivos-de-cana-y-bosque-nativo/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2026-12-26T20:52:54Z",
-   "id": "1c0b071b76cc"
-  },
-  {
    "titulo": "Jornada violenta en Medellín: cuatro homicidios con arma blanca el 25 de diciembre y una captura",
    "resumen": "El balance anual suma 246 casos, 193 días sin homicidios y una captura en San Antonio de Prado, mientras avanza la indagación en comunas y barrios.",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/05/17/6a09f62931547.r_d.158-244-0.jpeg",
@@ -317,61 +372,6 @@
    "region": "Colombia",
    "fecha": "2026-12-26T20:18:14Z",
    "id": "c7b7ec82e80f"
-  },
-  {
-   "titulo": "¿Despido en Navidad o trámite judicial? La tensión entre el Metro de Medellín y uno de los sindicatos de la empresa",
-   "resumen": "La empresa acudirá a un juez para pedir el levantamiento del fuero de los directivos; mientras no haya fallo, los vínculos laborales siguen vigentes.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/12/16/6941c985ceb3c.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/despido-en-navidad-o-tramite-judicial-la-tension-entre-el-metro-de-medellin-y-uno-de-los-sindicatos-de-la-empresa-3612024",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-26T20:04:12Z",
-   "id": "e6dded721191"
-  },
-  {
-   "titulo": "Hasta 400 familias están afectadas por la escasez de agua en Barichara, Santander",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbzhuUzFKLVYzYzFmeXJJaXRtQ2hpbV9ncnBLSE52Q0wxOFBOLUFLd0RETHJhV1g3bXZXRHdUWngxdnF6UWJJZlN3TFdRa2tLajVOYlNFR2xDa3ZlWlJMUXZrenZITUhTam1CM1JJMWNjUjFzc1RNMzlkXzJqR0hSaU83SFpfQ2FsLTMxa0Z1b29kWjJhbHpDd0JmcjBWUld5N0s0Y2F6VS0zRDBycHJDNTJtWG45d9IBygFBVV95cUxNcWIyVTFEQi1aZmJlTjdPWmdWMjhDN1l2b1h2R0M4cXNub01hS2t4UHFNZERCOG1pY0N1VmVmT3V4dmdrODNhZXRTLXBENVphR2hyRzM3c0pkZ1VOMmd0a1EtTkFOUE5aT084RGYwWXEyZVVyRzVqdVhhQW5WYndySVZ2bVJYMkk5YmNnWnF5NGdDYnlOWEVUVWtlU3ZULURfdmZobWdFVnFnSy1WSnQ1S2h6Yi0xMmV1d3Nlc3dWRHlJOE9Sbm5EWkhR?oc=5",
-   "medio": "Caracol Radio",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-26T20:02:36Z",
-   "id": "981237c98244"
-  },
-  {
-   "titulo": "Fuertes vientos causan emergencias en Barranquilla y ponen en alerta al Caribe: muros desplomados, viviendas destechadas y daños eléctricos",
-   "resumen": "El Ideam mantiene alerta naranja por vientos de hasta 44 km/h y oleaje elevado en sectores de Atlántico, Magdalena, Bolívar y La Guajira.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b3014127c3e2.png",
-   "enlace": "https://www.eltiempo.com/colombia/barranquilla/fuertes-vientos-causan-emergencias-en-barranquilla-y-ponen-en-alerta-al-caribe-muros-desplomados-viviendas-destechadas-y-danos-electricos-3612012",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-26T19:25:00Z",
-   "id": "5bfea766e9ec"
-  },
-  {
-   "titulo": "Desarticulan en Medellín red de atracos a comercios vinculada a 31 robos y $71 millones",
-   "resumen": "Allanamientos, capturas y notificación en prisión dejaron a los procesados tras las rejas por hurto calificado y agravado, informó la Policía.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b3007bcd5b41.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/desarticulan-en-medellin-red-de-atracos-a-comercios-vinculada-a-31-robos-y-71-millones-3612008",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-26T18:37:30Z",
-   "id": "51d8ce5602dd"
-  },
-  {
-   "titulo": "Continúa la búsqueda de pescador desaparecido tras volcamiento de lancha en La Guajira: tres personas ya fueron rescatadas",
-   "resumen": "La embarcación había zarpado el 24 de diciembre con cuatro ocupantes y se volcó dos horas después cerca del Cabo de la Vela.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/01/10/659f39a73b86b.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/continua-la-busqueda-de-pescador-desaparecido-tras-volcamiento-de-lancha-en-la-guajira-tres-personas-ya-fueron-rescatadas-3612006",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-26T18:20:00Z",
-   "id": "f56a0ebda488"
   },
   {
    "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
@@ -394,17 +394,6 @@
    "region": "Colombia",
    "fecha": "2026-12-26T17:22:00Z",
    "id": "bb4c853f3311"
-  },
-  {
-   "titulo": "En plena celebración de la Navidad, fue liberado un joven que había sido secuestrado en Nariño hace más de dos meses",
-   "resumen": "En el municipio de Nariño hay regocijo por el regreso al hogar de Sebastián Burbano Muñoz.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/26/6b2ff46bcf651.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/en-plena-celebracion-de-la-navidad-fue-liberado-un-joven-que-habia-sido-secuestrado-en-narino-hace-mas-de-dos-meses-3612001",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2026-12-26T17:21:51Z",
-   "id": "3fcff7f5b072"
   },
   {
    "titulo": "Matrículas y pensiones de colegios privados subirán en 2027: Este es el incremento máximo autorizado",
@@ -449,39 +438,6 @@
    "region": "Santander",
    "fecha": "2026-12-26T06:00:00Z",
    "id": "e33657889f7d"
-  },
-  {
-   "titulo": "RCN Radio",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NRUtpdGpuVktnY0YxWlV5UmpOX0FvSWFlYjc1SHBEMkg4THQxMHRVTHMzYktmNnRqNnltaC1xN3IyajFTZE10eWF1c0ZZYTVnRGtaelJJOTY3QQ?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-26T03:45:44Z",
-   "id": "480277a57d6e"
-  },
-  {
-   "titulo": "Salario mínimo 2027 en Colombia: empresarios y centrales obreras revelan sus propuestas, ¿en cuánto quedaría este?",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc2dnNTlmc05teVgzZ1h2RkhPcU5MUFIxLUdKelpWSWdLdl9lREE3aDlXenQwQVIyZDM0NW1aSUt1VU12MG1Wa3VLVDFlMmk4M1pqS3FXeXh0dzVTLW51TXRuN3hqQnhPUDF6U2xuOWhKUFloZ3k1VkZjSHRMajNYM0l2WnFSTkNJSmRrRzJ3SEs1WEtyYndvR3hDdnd5eGRVNzhoX2RGclJjRnBHU002ejlqb0NTNjMzRm9MLU1wTDhSQmpSOU0xRktFeXI1VERKUThYZ1VaVTdha3ZZWUFJSGEzMA?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-26T01:42:34Z",
-   "id": "e6e053d6f561"
-  },
-  {
-   "titulo": "¿Cuánto te deben pagar por trabajar el 25 de diciembre y el 1 de enero en Colombia?: Así se calcula el recargo festivo",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ1p1cVd6anU3cnlLVC16cFdld2o2SldaZGExQllROGZBanpwSU53MEduRl9ydUtRaGZUSXJtOU5oeERJcFZWMlR6ZXoyazdIQlZiOHZDOHhNQk9QM1QzUi0xNkpQREFiaDNrTEtrQU5XZWlVZHpRN2hoV2p2XzhJRXJCVjVPUWY3SzBSUlg5U0pFRGpFRVdYd0puRUE3UWZhRWJXSWxFN2FxMVcycUFnRTVLZHpsYzl0cDRhRmVGaWRZNHhDcU5SSGxYLVhKbVlYOHlNRDVRVXBlcXlHQjNIQVRVVXRlMkdVbHc?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2026-12-26T00:58:41Z",
-   "id": "9389772e2a71"
   },
   {
    "titulo": "Estadounidense ebrio atropelló a motociclista y huyó: la víctima murió en Santander",
