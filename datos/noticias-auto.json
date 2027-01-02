@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T23:38:02Z",
+ "actualizado": "2027-01-02T06:16:18Z",
  "fuentes": [
   {
    "id": "vanguardia",
@@ -44,26 +44,301 @@
  ],
  "noticias": [
   {
-   "titulo": "Estados Unidos e Israel lanzan múltiples bombardeos sobre Irán",
-   "resumen": "Varias explosiones se escucharon a primera hora de la mañana del sábado en Teherán y en varias otras ciudades de Irán. En la capital, la onda expansiva de las detonaciones hizo temblar las ventanas de los edificios…",
-   "imagen": "https://caracol.com.co/resizer/v2/KBRA5UYQRNCHJAPFIUY4Q7PYLM.jpg?auth=07d29e3094893c2e6e5f29524e16818f09a7d6f74003e2d44554d6c3dd0f2375&smart=true&width=4622&height=2938",
-   "enlace": "https://caracol.com.co/2027/01/01/estados-unidos-e-israel-lanzan-multiples-bombardeos-sobre-iran/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T23:26:29Z",
-   "id": "37a471c8cdea"
+   "titulo": "El diálogo entre las palabras y las imágenes",
+   "resumen": "Del lápiz y el papel a las herramientas digitales, el ilustrador Julián David Rincón Silva explica cómo encuentra en la literatura las ideas para sus trabajos en el Magazín Cultural.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/4AIYH4AO4FFM7HHJHUHMD24CGE.jpg?auth=ad04e452541ce2f9e3639d599259463695f18f6f0d300875b0ac0e2f8f089ae6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/entretenimiento/cultura/magazin-cultural/2027/01/02/el-dialogo-entre-las-palabras-y-las-imagenes/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:05:00Z",
+   "id": "8ab4e17909a2"
   },
   {
-   "titulo": "Policía reportó 128 capturados durante diciembre en Ibagué y reducción en varios delitos",
-   "resumen": "La Policía Metropolitana de Ibagué entregó el balance de seguridad correspondiente a diciembre de 2026, periodo en el que reportó la captura de 128 personas por diferentes delitos , un incremento del 39 % frente al…",
-   "imagen": "https://caracol.com.co/resizer/v2/XE6ESAGK7NEFPKLKJMZ44XJP3U.jpeg?auth=04c8ea3ed5a7493bac17677bcb8291c1372b7d690cfb96fe48bd6da3b59b514c&smart=true&width=1280&height=720",
-   "enlace": "https://caracol.com.co/2027/01/01/policia-reporto-128-capturados-durante-diciembre-en-ibague-y-reduccion-en-varios-delitos/",
+   "titulo": "El renacer de Colombia",
+   "resumen": "Hoy, al comenzar un nuevo año, quiero mirar hacia adelante con esperanza y optimismo, convencido de que tenemos todas las condiciones para construir un futuro extraordinario.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/VCVYPYMO6VAHZL6IX7R6R2VOEM.jpg?auth=bbd73176d9de98276758b343a8901da16ce9b18a504e625419df0771ab004e9c&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/victor-castillo/2027/01/02/el-renacer-de-colombia/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "87e94d554f53"
+  },
+  {
+   "titulo": "La politiquería frente a la responsabilidad fiscal",
+   "resumen": "La propuesta inicial buscaba un ajuste de ochenta billones de pesos, pero las presiones políticas lo redujeron a unos cincuenta y dos billones. El Gobierno abandonó la firmeza mostrada en campaña y cedió ante la amenaza…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/MUXIKLIEUFDL3GXOLY6Q2QTLZE.jpg?auth=a205aebe1c097c90561b69ead67dc4cf4f40cc8c173af5fe75f772fe6de45359&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/isnardo-jaimes-jaimes/2027/01/02/la-politiqueria-frente-a-la-responsabilidad-fiscal/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "0278a832102d"
+  },
+  {
+   "titulo": "Así cambió el mapa político durante este 2026",
+   "resumen": "No fue un año fácil en materia política. Colombia estuvo rodeada de jornadas electorales, peleas entre partidos y alianzas poco visibles, pero contundentes. Este es un balance de los hechos más importantes durante este…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/3KUTABG7FBGARFLHUSSU7VLC6Y.jpeg?auth=9c57de8218714192212981e2439367ee24862908af385d021e82b0d0aff83c95&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/politica/2027/01/02/asi-cambio-el-mapa-politico-durante-este-2026/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "fba1046c029d"
+  },
+  {
+   "titulo": "¿Cómo cumplir los propósitos de Año Nuevo sin terminar frustrado? Cinco claves para empezar 2027",
+   "resumen": "Sylvia Ramírez comparte cinco claves de liderazgo personal para que los propósitos de 2027 no se conviertan en frustraciones.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/SOG7QHCNANDNVLH2XZVGSOPISI.jpeg?auth=674c4ca7f2f8cf1ef8873306bf333a1fd0548a739f98672a14aa1208ef680da4&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/entretenimiento/cultura/magazin-cultural/2027/01/02/como-cumplir-los-propositos-de-ano-nuevo-sin-terminar-frustrado-cinco-claves-para-empezar-2027/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "49c937b50ba2"
+  },
+  {
+   "titulo": "Las experiencias que Santander venderá al mundo en 2027",
+   "resumen": "El Cañón del Chicamocha busca abrirse camino hacia la Unesco. Topocoro prepara 16 circuitos turísticos para el mercado internacional. Las aves, los caminos históricos y las rutas de turismo comunitario serán las…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/E5R34XRVNVHV3DQOLFHQEEALZU.jpg?auth=75d392d4a029f4baf1eff83448a9b65c3a73e0a6f52f21fce74236a5da6f4019&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2027/01/03/las-experiencias-que-santander-vendera-al-mundo-en-2027/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "6e9c66f14705"
+  },
+  {
+   "titulo": "2027 sí será diferente.",
+   "resumen": "En lo nacional, los anuncios de la reconformación del Estado también generan expectativa. Muchos esperamos la reducción de costos que plantea el gobierno, no solo por ahorro burocrático, sino por eficiencia.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/Y7IXZPG5GFGNDDZMUTXU4BL2BE.jpg?auth=a301586bc87b8293d1035c29c8d1609d712b24d4925fb9fd361254f92bf02d90&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/consuelo-ordonez/2027/01/02/2027-si-sera-diferente/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "d20e94b4fed5"
+  },
+  {
+   "titulo": "El problema del otro",
+   "resumen": "Que entre los propósitos de este nuevo año, además de alcanzar nuestras metas, esté el de ser mejores seres humanos. Que no tengamos que padecer el problema del otro para que este nos importe.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/FJTJDBNWFNGB7MI5ZX3HX4LK2Y.jpg?auth=d3ac1ac90f31b9680cc2e032ea5652c886e8afae30d2507effbac316e3aa58ce&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2027/01/02/el-problema-del-otro/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "92b691245c6d"
+  },
+  {
+   "titulo": "Artesanos de Santander: las manos que tejen y pintan la memoria del departamento",
+   "resumen": "Lana, fique, caolín y café dan vida a las artesanías de Santander, que buscan nuevos mercados con Artesanos en Ruta.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/HQO3VL52OVFXDMKPV25Q2NFKYU.jpeg?auth=bec92402b0ba635aa5285b5efc7c22563b91045dc45c2adbaa69aff25d0c92ec&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2027/01/02/artesanos-de-santander-las-manos-que-tejen-y-pintan-la-memoria-del-departamento/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "118f885bfd2f"
+  },
+  {
+   "titulo": "Pausa al ruido",
+   "resumen": "Entonces la lectura es la oportunidad del pensamiento ante la crisis del ruido. Anteponer la lectura pausada al mensaje fugaz de las redes, como espacio para la dialéctica.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/IK7LLVMGLRCN5HOJMQOJLVL25Q.jpg?auth=788854f8a038563a84c2a5060040824af074d863f569e79f62ea267cb9ffa8b6&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/samuel-chalela/2027/01/02/pausa-al-ruido/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "536f7d7edda6"
+  },
+  {
+   "titulo": "¿Cuál es su momento feliz?",
+   "resumen": "La naturaleza humana se regocija al meter el hocico en la memoria para rastrear esos lugares de dicha o de pena, y en medio de esos destellos luminosos solemos hacernos preguntas que nos sobresaltan: ¿acaso la soberbia…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/AHGS5RS2Y5EJ3AX2PVJA6F2DM4.jpg?auth=b360f717127d01d878ef45420b9b49ceeb2d1b0860b37f9e89d8232ed253095a&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2027/01/02/cual-es-su-momento-feliz/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "a464bb656324"
+  },
+  {
+   "titulo": "Retro: cuando la tecnología mira al pasado",
+   "resumen": "En una era dominada por las pantallas, las aplicaciones y las notificaciones, crece el interés por dispositivos sencillos, físicos y con identidad propia. La industria responde recuperando formatos que parecían…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/NLXBZVQU2FCBPDVZR754MUXIOY.jpeg?auth=d19733cc4741ea2efa9896825f77ab5bc7425f90d6425342131f9dbaf1266a1b&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/mundo/tecnologia/2027/01/02/retro-cuando-la-tecnologia-mira-al-pasado/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "641aada2d06f"
+  },
+  {
+   "titulo": "Fríjoles, antojos ácidos y amargos: así ‘sabrá’ 2027",
+   "resumen": "Los frijoles saltarán del plato a las pizzas y postres y el ácido y amargo se convertirán en unos de los favoritos. Los informes anticipan un año en el que los ingredientes tradicionales llegan en nuevas presentaciones…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/RNYIS4CXDFF7NJLVL3D3IR5TOY.jpg?auth=353b170164ca457c4b4c789ac26083b1a6745210fb3b391a59f6628812fb8c93&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/santander/2027/01/02/frijoles-antojos-acidos-y-amargos-asi-sabra-2027/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "871b9d5f7fc9"
+  },
+  {
+   "titulo": "Provinciano, con mucho orgullo",
+   "resumen": "Desde Santander hemos aportado al país con historia, economía, cultura, ciencia, deportes, emprendimiento y trabajo. Nuestra identidad no necesita pedir permiso ni compararse permanentemente con Bogotá para sentirse…",
+   "imagen": "https://www.vanguardia.com/resizer/v2/5TOYNIW3ZFC2JNTWEO6ZKER2CY.jpg?auth=19af5629051263d89d2f43016aa6bde977f5b0dade0ac258ffb67737f09d260d&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/opinion/columnistas/2027/01/02/provinciano-con-mucho-orgullo/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "51fbc52e84c6"
+  },
+  {
+   "titulo": "Doris Vargas: artista santandereana encuentra en las huellas de la migración historias de vida y resistencia",
+   "resumen": "La artista visual ha encontrado en el arte una manera de escuchar, reconocer y visibilizar las experiencias de quienes han tenido que abandonar sus territorios.",
+   "imagen": "https://www.vanguardia.com/resizer/v2/2HJS6TUTHVGOVIOANVS36BKD4I.jpeg?auth=6f918df1701ac0dbf6f93009240b40a18b5517035be4e65bf2c86e96e186941f&smart=true&width=900&height=600",
+   "enlace": "https://www.vanguardia.com/entretenimiento/las-santandereanas/2027/01/02/doris-vargas-artista-santandereana-encuentra-en-las-huellas-de-la-migracion-historias-de-vida-y-resistencia/",
+   "medio": "Vanguardia",
+   "fuente": "vanguardia",
+   "region": "Santander",
+   "fecha": "2027-01-02T06:00:00Z",
+   "id": "2b1940d25507"
+  },
+  {
+   "titulo": "Avión de JetBlue que salió de Cartagena aterriza de emergencia en el aeropuerto de Fort Lauderdale",
+   "resumen": "El vuelo B6 1784 de JetBlue , que salió de Cartagena (Colombia) con 135 pasajeros y seis tripulantes , aterrizó de emergencia sin el tren delantero en el Aeropuerto Internacional de Fort Lauderdale-Hollywood (Florida)…",
+   "imagen": "https://caracol.com.co/resizer/v2/MSROA3YN5FGUTKTQ2QJ63UBCQA.jpg?auth=375491380e9f6b074af3e485d29439ce843cc7a1034bbb0e607f0d1b73ee4838&smart=true&width=1200&height=879",
+   "enlace": "https://caracol.com.co/2027/01/02/avion-de-jetblue-que-salio-de-cartagena-aterriza-de-emergencia-en-el-aeropuerto-de-fort-lauderdale/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2027-01-01T23:25:10Z",
-   "id": "9794a853f52c"
+   "fecha": "2027-01-02T05:50:53Z",
+   "id": "0714f943d7eb"
+  },
+  {
+   "titulo": "Trump convoca rueda de prensa en Mar-a-Lago para detallar el ataque contra Irán",
+   "resumen": "El presidente de Estados Unidos, Donald Trump, anunció este viernes una rueda de prensa para el sábado a las 9:00 horas locales (14:00 GMT) en su residencia de Mar-a-Lago (Florida) , con el fin de “discutir y…",
+   "imagen": "https://caracol.com.co/resizer/v2/AA4E5XWQIVHY7AQUIRU32BBL4M.jpg?auth=8f6c118d122ad9d9dd576fa7edcaa84f054e94b887392dcd81d52bcc95b962f9&smart=true&width=3000&height=2250",
+   "enlace": "https://caracol.com.co/2027/01/02/trump-convoca-rueda-de-prensa-en-mar-a-lago-para-detallar-el-ataque-contra-iran/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-02T05:36:41Z",
+   "id": "be8526e3c275"
+  },
+  {
+   "titulo": "Durante bombardeos conjuntos de EEUU e Israel contra Irak murió el líder supremo iraní Said Yalili",
+   "resumen": "El político ultraconservador iraní Said Yalili, representante del líder supremo de Irán, Mojtaba Jameneí, en el Consejo Supremo de Seguridad Nacional, murió junto a su hijo en los nuevos ataques aéreos de Estados Unidos…",
+   "imagen": "https://caracol.com.co/resizer/v2/SP63KSJPMBCMHJYVDQQGZTNIQA.jpeg?auth=328000f2c889adca2804b38d85b7eb7b9ed616769af903caa24a99cdf0f0a76d&smart=true&width=800&height=557",
+   "enlace": "https://caracol.com.co/2027/01/02/durante-bombardeos-conjuntos-de-eeuu-e-israel-contra-irak-murio-el-lider-supremo-irani-said-yalili/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-02T04:14:50Z",
+   "id": "bb022f60d9f5"
+  },
+  {
+   "titulo": "Shakira, Thalía y Chayanne: los deseos que compartieron los artistas latinos para 2027",
+   "resumen": "El 2027 ya comenzó y varias figuras de la música latina aprovecharon la llegada del Año Nuevo para compartir con sus seguidores los deseos, aprendizajes y propósitos que esperan llevar consigo durante esta nueva etapa…",
+   "imagen": "https://caracol.com.co/resizer/v2/YPW7P6SGEZHR7BNJC37GHU7CK4.jpg?auth=b9483d5a9b7b264297198eccf015340b54867b9248f8c2c47ddb03dcd295cd4f&smart=true&width=1024&height=683",
+   "enlace": "https://caracol.com.co/2027/01/02/shakira-thalia-y-chayanne-los-deseos-que-compartieron-los-artistas-latinos-para-2027/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-02T03:30:28Z",
+   "id": "dd7f8e6ed2fd"
+  },
+  {
+   "titulo": "¿Qué ciudad tiene la gasolina más cara de Colombia? Así quedaron los precios desde enero 1 de 2027",
+   "resumen": "Desde este jueves 1 de enero, se aplica el nuevo incremento en los precios de los combustibles en Colombia: a partir de ahora, los conductores deben pagar $1.770 más por galón de gasolina corriente y $329 adicionales…",
+   "imagen": "https://caracol.com.co/resizer/v2/227S6ZNCYJECZLJ3ME5IYXDZOM.jpg?auth=a2d3be4a1d78692a6105d717a0e1f05bb98b984f674ad18191ace4b612d1fd36&smart=true&width=2500&height=1666",
+   "enlace": "https://caracol.com.co/2027/01/02/que-ciudad-tiene-la-gasolina-mas-cara-de-colombia-asi-quedaron-los-precios-desde-enero-1-de-2027/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-02T02:59:16Z",
+   "id": "625584c734d0"
+  },
+  {
+   "titulo": "Dos explosivistas de ‘Iván ‘Mordisco’ murieron al activarse carro bomba en Puerto Gaitán, Meta",
+   "resumen": "El carro explotó en un sector despoblado este primero de enero cuando era trasladado a un lugar aún no determinado por las autoridades.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2027/01/01/6b3862db68d62.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/dos-explosivistas-de-ivan-mordisco-murieron-al-activarse-carro-bomba-en-puerto-gaitan-meta-3613196",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2027-01-02T02:42:48Z",
+   "id": "4ca543c278e3"
+  },
+  {
+   "titulo": "Irán lanza los primeros ataques con misiles y drones en respuesta a los ataques de EE.UU. e Israel",
+   "resumen": "La Guardia Revolucionaria iraní anunció este sábado el lanzamiento de una primera oleada de ataques con misiles y drones contra objetivos estadounidenses e israelíes , en represalia por los bombardeos de esta madrugada…",
+   "imagen": "https://caracol.com.co/resizer/v2/VM5I456L6FDJLPPN3PKATKDA3Y.jpeg?auth=1fdf2055ee92f074ebdef91360536be5aace24c9f09ad1cf4dd8ab85c1a5a35e&smart=true&width=880&height=690",
+   "enlace": "https://caracol.com.co/2027/01/02/iran-lanza-la-primeros-ataques-con-misiles-y-drones-en-respuesta-a-los-ataques-de-eeuu-e-israel/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-02T02:32:09Z",
+   "id": "81d7dabcb2d7"
+  },
+  {
+   "titulo": "El preocupante perfil de los 101 quemados con pólvora en Nariño: casi todos son hombres y 40 estaban ebrios; las medidas de las autoridades",
+   "resumen": "El informe del Instituto Departamental de Salud ubica a Tumaco e Ipiales después de la capital en número de afectados.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/22/6b2a82322c0bc.png",
+   "enlace": "https://www.eltiempo.com/colombia/cali/el-preocupante-perfil-de-los-101-quemados-con-polvora-en-narino-casi-todos-son-hombres-y-40-estaban-ebrios-las-medidas-de-las-autoridades-3613177",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2027-01-02T00:03:51Z",
+   "id": "c1df06ba9301"
+  },
+  {
+   "titulo": "Festival de Verano 2027 en Monterrey, Casanare",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcG41QVd1djlDNFU5OWVUNlViakRKQWc2MEpzUGhnWFVMVWhnR3VIWHo3bFdYZ2k0OGVjRDFJcUhOQ29DUC1WaEJVVi12MUt3LTRKYTZLN2JYaXJlSGd3a1JZVV8zUDkxX2UzTVZFS0t0alBGbXpFOGFxR1k2ZnJobk0tQ05ZMFJjRmVkWFVIRF8xeGhn?oc=5",
+   "medio": "Viaja por Colombia",
+   "fuente": "provincia",
+   "region": "Santander",
+   "fecha": "2027-01-01T23:45:24Z",
+   "id": "f0395d8ccaf2"
+  },
+  {
+   "titulo": "Antioquia sumó 129 quemados por pólvora en la temporada decembrina del 2026: 37 son menores de edad y nueve personas sufrieron amputaciones",
+   "resumen": "De acuerdo con el Boletín # 36 de la Gobernación, se registró una caída del 34,5 % frente al año 2025.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38336208a10.r_d.318-549-1.jpeg",
+   "enlace": "https://www.eltiempo.com/colombia/medellin/antioquia-sumo-129-quemados-por-polvora-en-la-temporada-decembrina-del-2026-37-son-menores-de-edad-y-nueve-personas-sufrieron-amputaciones-3613171",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2027-01-01T23:43:42Z",
+   "id": "60f2eddeb6c0"
+  },
+  {
+   "titulo": "Bombardeo contra Autodefensas de la Sierra deja 31 muertos en La Guajira",
+   "resumen": "A través de su cuenta de X, el presidente Abelardo de la Espriella actualizó el balance de la operación “Elías” , que incluyó un bombardeo en La Guajira. Se trata del primer operativo de este tipo en 2027, año que…",
+   "imagen": "https://caracol.com.co/resizer/v2/UO4JV55AVNGRPOT5IGXB2YYLBI.jpeg?auth=53167c0b75e7c7ab26deba223ae59e1390418630f06e7001a0c0af4ccf1d0f53&smart=true&width=1600&height=1068",
+   "enlace": "https://caracol.com.co/2027/01/01/bombardeo-contra-autodefensas-de-la-sierra-deja-31-muertos-en-la-guajira/",
+   "medio": "Caracol Radio",
+   "fuente": "caracol",
+   "region": "Colombia",
+   "fecha": "2027-01-01T23:39:18Z",
+   "id": "b47ca4284b0e"
+  },
+  {
+   "titulo": "Frustran atentado en Villavicencio, confirma el presidente De La Espriella; falleció presunto responsable de ataque contra la Gobernación del Meta",
+   "resumen": "Además, hay dos personas fallecidas, pertenecientes a la Estructura 39, y una herida.",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2027/01/01/6b38355070005.r_d.280-383-0.png",
+   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/frustran-atentado-en-villavicencio-confirma-el-presidente-de-la-espriella-fallecio-presunto-responsable-de-ataque-contra-la-gobernacion-del-meta-3613170",
+   "medio": "El Tiempo",
+   "fuente": "eltiempo",
+   "region": "Colombia",
+   "fecha": "2027-01-01T23:26:34Z",
+   "id": "8135a7d5915f"
   },
   {
    "titulo": "Ferias y Fiestas 2027 en Oiba, Santander",
@@ -73,30 +348,8 @@
    "medio": "Viaja por Colombia",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2027-01-01T23:20:31Z",
+   "fecha": "2027-01-01T23:20:24Z",
    "id": "ceaba3b2013b"
-  },
-  {
-   "titulo": "Machado convoca a nuevas marchas en Venezuela: exige fecha para elecciones presidenciales en 2027",
-   "resumen": "Desde su regreso a Venezuela, Maria Corina Machado ha buscado concentrar todos sus esfuerzos en reorganizar su movimiento político y exigir un proceso electoral lo más pronto posible. La idea de adelantar las elecciones…",
-   "imagen": "https://caracol.com.co/resizer/v2/3HNFH3M5IRCMHHLI4DVL27GBDI.png?auth=37ff2ae4a6f5dd31c97afb1c03a66ec552773e01ddb855074bd3d22f4d3983ce&smart=true&width=768&height=576",
-   "enlace": "https://caracol.com.co/2027/01/01/machado-convoca-a-nuevas-marchas-en-venezuela-exige-fecha-para-elecciones-presidenciales-en-2027/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T23:19:12Z",
-   "id": "d73b23e7e7ea"
-  },
-  {
-   "titulo": "Gobierno asegura que frustró atentado terrorista en Villavicencio: dos presuntos integrantes de las disidencias murieron",
-   "resumen": "Una operación militar evitó un ataque con explosivos en Villavicencio, Meta. Dos presuntos integrantes de la Estructura 39 murieron y otra persona resultó herida.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/B3KOS5M3ONFYVOJTQUSZ3WSWMQ.png?auth=36d8d1e0f611e2cabb7072866d9e69ea11f5f6114e82d0e2c64539cff9d175a8&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/gobierno-asegura-que-frustro-atentado-terrorista-en-villavicencio-dos-presuntos-integrantes-de-las-disidencias-murieron/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T23:14:23Z",
-   "id": "f557abf07a29"
   },
   {
    "titulo": "El drama de la madre de soldado muerto un día después de cumplir 21 años: 'Él me decía que allá andaba con cuidado porque había muchas minas'",
@@ -110,17 +363,6 @@
    "id": "2ae99f000df4"
   },
   {
-   "titulo": "Empresas Públicas de Armenia advirtió sobre el consumo desproporcionado de agua",
-   "resumen": "En efecto Empresas Públicas de Armenia informó que el miércoles 30 de diciembre registraron el consumo más alto de agua por parte de los ciudadanos. Precisamente David Salazar coordinador de comunicaciones de la entidad…",
-   "imagen": "https://caracol.com.co/resizer/v2/LEXMHZKP5NGYXJKXVPWAE7L5X4.jfif?auth=a7ece7f00980c8f68d4a7459a8b00d1325a07724bdba5b9343f28d407788974f&smart=true&width=1600&height=1200",
-   "enlace": "https://caracol.com.co/2027/01/01/empresas-publicas-de-armenia-advirtio-sobre-el-consumo-desproporcionado-de-agua/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T22:51:16Z",
-   "id": "4cc63cba8fe0"
-  },
-  {
    "titulo": "El Servicio Geológico Colombiano registró actividad sísmica de 4.2 en la Mesa de los Santos, Santander, este primero de enero",
    "resumen": "Esta meseta en la cordillera Oriental de los Andes colombianos es uno de los puntos de mayor actividad sísmica en el planeta.",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/08/29/68b1e2e043283.jpeg",
@@ -132,17 +374,6 @@
    "id": "272c5f5183d6"
   },
   {
-   "titulo": "Cayó en Guaviare alias Orejas, señalado responsable del atentado al peaje de Villanueva y explosivos en Casanare",
-   "resumen": "El hombre haría parte del Frente 28 de las disidencias de las Farc, bajo el mando de alias Iván Mordisco. También es señalado de preparar acciones contra entidades gubernamentales y sectores económicos del departamento.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/MASTC4SYFFEKJC43RTIACDIIKQ.png?auth=c079e3a8e18ba90642f20513a1bdd75f05510ccc2de8c28a641c4e4427e81b97&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/cayo-en-guaviare-alias-orejas-senalado-responsable-del-atentado-al-peaje-de-villanueva-y-explosivos-en-casanare/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T22:44:12Z",
-   "id": "5e065bbd691c"
-  },
-  {
    "titulo": "Dos temblores en Colombia sacudieron Santander en menos de 10 minutos este 1.º de enero: reporte del Servicio Geológico",
    "resumen": "Los sismos se registraron en un lapso de 6 minutos, con epicentro en Los Santos, Santander.",
    "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2027/01/01/6b3827879ec1a.png",
@@ -152,39 +383,6 @@
    "region": "Colombia",
    "fecha": "2027-01-01T22:29:34Z",
    "id": "e3408c1d4abd"
-  },
-  {
-   "titulo": "Ibagué registró su primera víctima mortal del 2027 por accidente de tránsito",
-   "resumen": "El inicio de 2027 quedó marcado por una nueva tragedia en las vías de Ibagué. Juan Pablo Sánchez Arango, de 35 años , falleció luego de sufrir un accidente de tránsito en el que el vehículo que conducía terminó chocando…",
-   "imagen": "https://caracol.com.co/resizer/v2/VSBMPVWGIRB7FCVDAKFFC6LE2A.webp?auth=c0a2864cb68dbd9f9c6ff46df2617671c2ebd35cc68ca7da8fb27c91a22ba4ea&smart=true&width=1080&height=540",
-   "enlace": "https://caracol.com.co/2027/01/01/ibague-registro-su-primera-victima-mortal-del-2027-por-accidente-de-transito/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T22:14:06Z",
-   "id": "b52dd7be2fe4"
-  },
-  {
-   "titulo": "Dos temblores sacudieron a Santander durante este 1 de enero",
-   "resumen": "Los sismos que sacudieron en la tarde de este 1 de enero a santander se registraron a pocos kilómetros de Los Santos.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/D2KHVIKHIRDLVIKI5A27XG6E7A.jpg?auth=ccdad265cab4ced7b99fd0ab8ee7dbf0060addd4edc7ed66d8b44f135274bf71&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/santander/2027/01/01/dos-temblores-sacudieron-a-santander-durante-este-1-de-enero/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T22:09:12Z",
-   "id": "240ec56cd77e"
-  },
-  {
-   "titulo": "Tabla de posiciones de la Premier League: así quedó con la victoria de Leeds Unites sobre Everton",
-   "resumen": "El 2027 inició con actividad en la Premier League . Este viernes primero de enero, Leeds United solucionó en la primera parte su segunda victoria consecutiva , la séptima en las últimas diez jornadas y la décima de la…",
-   "imagen": "https://caracol.com.co/resizer/v2/ABU4MFDDAJF3ZG63HZTZYZYSB4.jpg?auth=ed5bba3af63103369b818ad38b8f35a3baed440ba44b172b6f2ac0c20e891718&smart=true&width=7809&height=5206",
-   "enlace": "https://caracol.com.co/2027/01/01/tabla-de-posiciones-de-la-premier-league-asi-quedo-con-la-victoria-de-leeds-unites-sobre-everton/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T22:08:23Z",
-   "id": "2f5670324483"
   },
   {
    "titulo": "Feria de Manizales 2027: Artistas confirmados, programación de conciertos y precios de las entradas",
@@ -220,158 +418,26 @@
    "id": "9598faf15572"
   },
   {
-   "titulo": "Bebé de tres meses murió por una bala perdida en Soacha, Cundinamarca",
-   "resumen": "Un menor de edad murió tras recibir un impacto de bala en su vivienda durante la madrugada de este 1 de enero. Las autoridades buscan al responsable.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/XT4QCVZBX5B25LZFI6Q7FSSIJA.png?auth=7d593173021e7147f9703198b3fe56fbba00c50ac25ffca1f51b401243f65fcf&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/bebe-de-tres-meses-murio-por-una-bala-perdida-en-soacha-cundinamarca/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T21:41:17Z",
-   "id": "224319c4592a"
-  },
-  {
-   "titulo": "¿Quién era ‘La Nena’ Arrázola? Perfil y trayectoria de la periodista colombiana",
-   "resumen": "Este 1 de enero, murió la periodista cartagenera María del Rosario ‘La Nena’ Arrázola , quien ganó notoriedad como cronista del programa ‘Los Informantes’ de Caracol Televisión, tras permanecer en estado crítico por un…",
-   "imagen": "https://caracol.com.co/resizer/v2/UUNNWYU3IRAHFG6ZAWUGNVXFEA.jpg?auth=373f412344c985d660bf0ad7d484e6d45002d43798fd37b2e9cae2d644a37787&smart=true&width=1200&height=900",
-   "enlace": "https://caracol.com.co/2027/01/01/quien-era-la-nena-arrazola-perfil-y-trayectoria-de-la-periodista-colombiana/",
+   "titulo": "Qué requisitos necesita un colombiano para viajar a España: documentos y dinero",
+   "resumen": "Con la llegada de la temporada de vacaciones de fin de año, Europa es un destino de gran interés para los colombianos, pues se ha convertido en una opción aún más accesible gracias a la exención de visa para estancias…",
+   "imagen": "https://caracol.com.co/resizer/v2/6KXY7S37O5DTXIN6AN5LKXE3GA.png?auth=a83c92eeafb00187b73defa2eaacfffedd999215c36cb2c7bd5d55fafe91fa2e&smart=true&width=768&height=576",
+   "enlace": "https://caracol.com.co/2027/01/01/que-requisitos-necesita-un-colombiano-para-viajar-a-espana-documentos-y-dinero/",
    "medio": "Caracol Radio",
    "fuente": "caracol",
    "region": "Colombia",
-   "fecha": "2027-01-01T21:33:00Z",
-   "id": "e59df7bffed4"
+   "fecha": "2027-01-01T20:40:00Z",
+   "id": "29f7147f2528"
   },
   {
-   "titulo": "Carro bomba explotó en la vía Puerto Gaitán–Rubiales, Meta: reportan muertos y varios heridos",
-   "resumen": "Un atentado con carro bomba sacudió el inicio de 2027 en el Meta. Las primeras versiones hablan de cuatro fallecidos, pero las autoridades no confirman la cifra.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/BNBPXAOUJVFE5BM3DY2HCVH6SE.png?auth=69542c49d0c3f4a33130ce7809617baee205b8e8c753e3dcecece2ad640db041&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/carro-bomba-exploto-en-la-via-puerto-gaitanrubiales-meta-reportan-muertos-y-varios-heridos/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T21:10:11Z",
-   "id": "551a0eac8cbc"
-  },
-  {
-   "titulo": "Ataque de abejas dejó cuatro personas lesionadas en el cerro de las Tres Cruces de Medellín: los bomberos acudieron a la emergencia",
-   "resumen": "Como medida de prevención de riesgos, las autoridades restringieron temporalmente el ingreso de visitantes.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/04/6b12ccf787323.png",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/ataque-de-abejas-dejo-cuatro-personas-lesionadas-en-el-cerro-de-las-tres-cruces-de-medellin-los-bomberos-acudieron-a-la-emergencia-3613151",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
+   "titulo": "Player Page",
+   "resumen": "",
+   "imagen": "",
+   "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdk9OV05aMFZiRTJ5YkJPUGs0VGhZM0FWeHJlZTFFWDNFcXkxd3plNmZuOGZDbFcxWnN0VHZUYzhiNXR4Tmg1ekMzamhwb1o0NzZxa3lXejJRQkl6YzcyNW1IZjBWOEptbktQZDhEZjhQcEZRdU1ZVGVVR2NpWjhoVlFlM3M2VkxtcUZuakhoR2lqUEFtdU1ySVlhYTIyQQ?oc=5",
+   "medio": "RCN Radio",
+   "fuente": "rcn",
    "region": "Colombia",
-   "fecha": "2027-01-01T20:39:20Z",
-   "id": "425fe9c0a4fb"
-  },
-  {
-   "titulo": "“La intención de los bandidos era más grande”: alcalde de Pamplona reveló nuevos detalles del atentado con explosivos",
-   "resumen": "Dos personas murieron y seis fueron heridas tras el ataque contra el Batallón de Infantería García Rovira, en Pamplona. El alcalde Klaus Faber Mogollón aseguró que las explosiones pudieron anticiparse por un error de…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/SR5C27BBMFEH5OLAAQJSK5DQHE.jpeg?auth=280ea13dbd4111ec4e9541de332495a1fc9adb621e02bd4ea128dfb9a2d22903&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/la-intencion-de-los-bandidos-era-mas-grande-alcalde-de-pamplona-revelo-nuevos-detalles-del-atentado-con-explosivos/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T20:18:49Z",
-   "id": "498e8334832f"
-  },
-  {
-   "titulo": "Presidente De La Espriella confirmó al menos 29 muertos tras bombardeo en La Guajira",
-   "resumen": "Desde la presidencia se informó que se dispuso el blindaje de los departamentos de Magdalena y La Guajira, priorizando la vigilancia en la Troncal del Caribe.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/H22X274PMVB2ZCDDNVIRKCCZF4.jpg?auth=5abd91e9d522c7b98c1a7897762fa4a6b1835121e8b25d1c09efaa8fa8e5ba0b&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/presidente-de-la-espriella-confirmo-al-menos-29-muertos-tras-bombardeo-en-la-guajira/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T20:18:35Z",
-   "id": "6b4b5bea16f7"
-  },
-  {
-   "titulo": "Cuba reconoce fabricar drones en instalación atacada, pero asegura que son “defensivos”",
-   "resumen": "La Agencia Central de Inteligencia (CIA) de EE.UU. evaluó que los drones de fabricación cubana no tenían la capacidad para alcanzar el territorio continental de Estados Unidos, según publicó la prensa estadounidense…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/GPYIR7PTWBEIFOQEPJ476MWJNM.jpg?auth=80d02f6d3d59dc93fe209307690e6df1f811b79fddf0058ada4511d0dee6a20e&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/mundo/2027/01/01/cuba-reconoce-fabricar-drones-en-instalacion-atacada-pero-asegura-que-son-defensivos/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T19:15:10Z",
-   "id": "b7ba3b45450a"
-  },
-  {
-   "titulo": "Hombre murió tras manipular pólvora en zona rural de Santander durante el primero de enero",
-   "resumen": "Un hombre perdió la vida durante la madrugada del primero de enero, tras un hecho relacionado con la manipulación de pólvora en una zona rural de Santander.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/AJ6GGPWLQNDYNDIK7366IRHBSM.jpeg?auth=7c4a899b9b0b8bf366926a975c978f31adf63fb9e2914e81d97472fdca5c7c53&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2027/01/01/hombre-murio-tras-manipular-polvora-en-zona-rural-de-santander-durante-el-primero-de-enero/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T19:11:13Z",
-   "id": "3b5361bd9a5f"
-  },
-  {
-   "titulo": "Continúan las gestiones para liberar a los cuatro trabajadores secuestrados en Rioblanco",
-   "resumen": "Crece la preocupación por el secuestro de trabajadores de una empresa contratista de Celsia en zona rural de Rioblanco , al sur del Tolima. Mientras avanzan las gestiones para conseguir su liberación, se conocieron…",
-   "imagen": "https://caracol.com.co/resizer/v2/RC6EHFV6M5GPTEF7IB64NO5C4U.png?auth=b5efc7d3a6830e941951b5703e25729180564710f62c382b137e51d8e79142d3&smart=true&width=1672&height=941",
-   "enlace": "https://caracol.com.co/2027/01/01/continuan-las-gestiones-para-liberar-a-los-cuatro-trabajadores-de-celsia-secuestrados-en-rioblanco/",
-   "medio": "Caracol Radio",
-   "fuente": "caracol",
-   "region": "Colombia",
-   "fecha": "2027-01-01T18:49:46Z",
-   "id": "35af64a47e21"
-  },
-  {
-   "titulo": "Defensoria del Pueblo pide a grupos armados respetar el DIH tras ataque en Pamplona",
-   "resumen": "La Defensoría del Pueblo pidió este viernes 1 de enero a los grupos armados ilegales colombianos respetar el Derecho Internacional Humanitario (DIH) tras el atentado en el que murieron dos civiles en Pamplona, Norte de…",
-   "imagen": "https://www.vanguardia.com/resizer/v2/DFRAY6EZM5B7RAVDCTD2FDEZ3Y.png?auth=44eba86f30f3cbb5e247dbf4df57c03da7f78d95242e59b002db6011c0cf2f8c&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/defensoria-del-pueblo-pide-a-grupos-armados-respetar-el-dih-tras-ataque-en-pamplona/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T18:37:52Z",
-   "id": "2563cb367eba"
-  },
-  {
-   "titulo": "Medellín registró 180 capturados, 837 intervenciones de control y 5.150 armas blancas incautadas en 2026: 500 llamadas de emergencia en fin de año",
-   "resumen": "Entretanto, la Policía Metropolitana atendió cerca de 500 reportes ciudadanos durante las celebraciones de cierre del año pasado.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2027/01/01/6b37e1ab66d6b.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/medellin/medellin-registro-180-capturados-837-intervenciones-de-control-y-5-150-armas-blancas-incautadas-en-2026-500-llamadas-de-emergencia-en-fin-de-ano-3613133",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2027-01-01T17:41:42Z",
-   "id": "caff7fc873c5"
-  },
-  {
-   "titulo": "Gestión del Riesgo mantiene restricciones tras atentado con explosivos en Pamplona",
-   "resumen": "Las autoridades mantienen acordonada la zona debido a la presencia de elementos explosivos que serán detonados de manera controlada.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/S4KFR62V5VB5RPNNZIY6DAJCLE.jpeg?auth=4fb145dd6b208cf9267b82e889b9dbc7123baa69c5ef113c84bd93a92c87b144&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/gestion-del-riesgo-mantiene-restricciones-tras-atentado-con-explosivos-en-pamplona/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T17:40:18Z",
-   "id": "c7353c004f9d"
-  },
-  {
-   "titulo": "En medio de pleitos judiciales y disputa por 158.000 millones de pesos en Valle, el Área Metropolitana del Suroccidente asume funciones: así operará",
-   "resumen": "Desde este primero de enero de 2027, la entidad asume el control ambiental en las zonas urbanas de Cali, Jamundí y Puerto Tejada, según el Dagma.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/10/28/6ae2844b6d938.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/cali/en-medio-de-pleitos-judiciales-y-disputa-por-158-000-millones-de-pesos-en-valle-el-area-metropolitana-del-suroccidente-asume-funciones-asi-operara-3613122",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2027-01-01T17:11:36Z",
-   "id": "2688ea07b930"
-  },
-  {
-   "titulo": "Accidente de tránsito en Santander dejó un hombre muerto y un menor herido",
-   "resumen": "Las autoridades investigan las circunstancias en las que ocurrió el siniestro.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/USFENQA2HRCWVPVMUZHJSDRI4Y.png?auth=1c654f8ac7b275e6b6d0544290eeb03cdca742b02dd231290f2c1538491997da&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/judicial/2027/01/01/accidente-de-transito-en-santander-dejo-un-hombre-muerto-y-un-menor-herido/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T17:06:24Z",
-   "id": "847515b754b8"
+   "fecha": "2027-01-01T19:12:44Z",
+   "id": "e66bf6683d4a"
   },
   {
    "titulo": "Gobierno Nacional activa 9.302 cupos para acceder al subsidio de mejoramiento de vivienda para los damnificados por el terremoto: Estos son los requisitos",
@@ -385,50 +451,6 @@
    "id": "37c68d191149"
   },
   {
-   "titulo": "Atentado en Pamplona: la población civil no puede seguir pagando el precio de la guerra",
-   "resumen": "La muerte de una adulta mayor y una niña de 10 años en el atentado con explosivos en Pamplona, Norte de Santander, vuelve a poner en evidencia el impacto de la violencia sobre la población civil.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/VDLFH4KHMREJRBMIV3JTJ7NFUM.jpeg?auth=dc6891720fb1b95c51e9b51af27b224b089ebea0e9abfb0d52a6119b35087f34&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/opinion/editorial/2027/01/01/atentado-en-pamplona-la-poblacion-civil-no-puede-seguir-pagando-el-precio-de-la-guerra/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T17:03:02Z",
-   "id": "b08239739ec2"
-  },
-  {
-   "titulo": "De La Espriella ordenó reforzar la seguridad tras atentado al Batallón en Pamplona, Norte de Santander",
-   "resumen": "El presidente rechazó el ataque contra el Batallón García Rovira, atribuido al Eln, y ordenó desplegar capacidades de inteligencia para localizar a los responsables.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/IVDB5OFQNVG2NPBK5S6EKRT36I.jpeg?auth=57fe26e2544da2187ade9af9fa60879bf35ca8a1f7e0d7cff1ad7fb501811af7&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/de-la-espriella-ordeno-reforzar-la-seguridad-tras-atentado-al-batallon-en-pamplona-norte-de-santander/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T16:51:09Z",
-   "id": "81a4500cdd12"
-  },
-  {
-   "titulo": "Luto en el periodismo: adiós a María del Rosario ‘la Nena’ Arrázola, la voz cartagenera que retrató el alma de Colombia",
-   "resumen": "Este viernes primero de enero, en un centro hospitalario de su natal Cartagena de Indias, falleció la inolvidable reportera de 'Los Informantes'.",
-   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2024/09/18/66eaf38ab7a31.jpeg",
-   "enlace": "https://www.eltiempo.com/colombia/otras-ciudades/luto-en-el-periodismo-adios-a-maria-del-rosario-la-nena-arrazola-la-voz-cartagenera-que-retrato-el-alma-de-colombia-3613127",
-   "medio": "El Tiempo",
-   "fuente": "eltiempo",
-   "region": "Colombia",
-   "fecha": "2027-01-01T16:44:41Z",
-   "id": "de04df2eaf7d"
-  },
-  {
-   "titulo": "Ataque con explosivos contra batallón en Pamplona deja al menos dos muertos y cuatro heridos",
-   "resumen": "Al menos 20 artefactos explosivos habrían sido lanzados contra el Batallón García Rovira durante la madrugada del 1 de enero. Entre las víctimas mortales hay una adulta mayor y una menor de edad.",
-   "imagen": "https://www.vanguardia.com/resizer/v2/EZ6UZQN73JGXJLDPBMTR67FNAA.jpg?auth=dcc6b2c353f730405727ce37b50864f497bcc132a474029bf48cb040460ffdd1&smart=true&width=900&height=600",
-   "enlace": "https://www.vanguardia.com/colombia/2027/01/01/ataque-con-explosivos-contra-batallon-en-pamplona-deja-al-menos-dos-muertos-y-cuatro-heridos/",
-   "medio": "Vanguardia",
-   "fuente": "vanguardia",
-   "region": "Santander",
-   "fecha": "2027-01-01T14:41:29Z",
-   "id": "e5c4414e9056"
-  },
-  {
    "titulo": "Horarios de ingreso a Monserrate durante este viernes 1 de enero del 2027: Recomendaciones para su visita",
    "resumen": "",
    "imagen": "",
@@ -438,17 +460,6 @@
    "region": "Colombia",
    "fecha": "2027-01-01T12:02:10Z",
    "id": "78551b7e63ed"
-  },
-  {
-   "titulo": "Newsroom RCN Radio | Noticias en vivo y última hora",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9SRk9HTl91RkpGLU5BZ084Snl6b3VVdEZsTkRIel9EdHVMem9EV0RXWGcwd0p0Ym8zYmQ4WmYyZ2FBd25D?oc=5",
-   "medio": "RCN Radio",
-   "fuente": "rcn",
-   "region": "Colombia",
-   "fecha": "2027-01-01T11:47:56Z",
-   "id": "9f3b3d900d2c"
   },
   {
    "titulo": "Alerta en Santander por incremento del 45 % en quemados con pólvora en la temporada de fin de año",
@@ -473,15 +484,15 @@
    "id": "aac576cf7843"
   },
   {
-   "titulo": "Joven fue encontrado muerto tras casi un mes desaparecido en Bucaramanga: su mamá confirmó la noticia con triste video",
+   "titulo": "Volcamiento de una chiva en Cauca dejó víctimas mortales y decenas de heridos",
    "resumen": "",
    "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFpEUnhiZ1E2Y2NvOWNDdVpnRVUtVUEzT0o3Y2lORzl2b3FhLXpILVlFX0RMT0FkVWRHWjZHNFBSWXVHMzBLOG5xaUFTek9ac0x0Y1duV2NJQUdpM3VCV0FIamdqTE1FUnF4czgtR1IyZ2d4bE9Jc0JhSjhUeWg5blZ1Vi1ET0RleDhiTGMySmNnbWZwY1BuODl6M0oybDlyUU5xOWlIdHN6NFpNVEM2NnZfTEcwWjRDcHB1MW1EM3U1X0poSVdBd2s0YmVfWUVMU2VpMUxWYkNud3UzYVBWNURXc1Rmazh5alZyaHlrV2FtbHRSYzdOREp2dmRSQU5hcmViSEEwYw?oc=5",
-   "medio": "Revista Semana",
+   "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNnEtcUNxUEZlQkVwRTFaTXFYTE5FM3FKdFhqN0lfOW5MWHFxZmF3cHNkMWdRbGhZSi11VzRFT3EwWENURGNEWTRaV0FaU1doa05wdHd6ckl1bWxVSm1PSnU0M1R2T1RZdUc5ODZaLV9KQk1IV3FLdjAtei1pRGRndzNEQlpqS1E0YlN3NUZxNjA4YzZzNmVQSGwyR3JaVktkRHVaOHlvSlIyV3I2ZmtyN3J3NHdRNUtDTS1Jdg?oc=5",
+   "medio": "Diario del Cauca",
    "fuente": "provincia",
    "region": "Santander",
-   "fecha": "2026-12-30T17:51:26Z",
-   "id": "5c8b2eeef9cf"
+   "fecha": "2026-12-30T13:06:26Z",
+   "id": "579411135a37"
   },
   {
    "titulo": "Santander suma 10.603 casos de dengue en 2026",
@@ -537,17 +548,6 @@
    "region": "Santander",
    "fecha": "2026-12-30T07:12:16Z",
    "id": "725c520a10fa"
-  },
-  {
-   "titulo": "Sismo sentido en Santander: 353 reportes en 48 municipios y 10 departamentos",
-   "resumen": "",
-   "imagen": "",
-   "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcmg2NTlTMHZiUTlDX2R0Mlo4NHQwd3ZYUENXTVBTVk44UmlXcjd5NXJyaEtPcU9nNEcyekIzRUV5Z3lOQkFhaGpzd2tiNTVTRWJpWXZDZ0dlRlAwaldxMGN6VlNQaXdKQmNMVEVPZmlQM2JXODVZSEZWbmNYVHpvZl9rbUlSclp5SWV3MFF4cHhnRFdtOWpwcmFHdUNQcThNaF9V?oc=5",
-   "medio": "Minuto30",
-   "fuente": "provincia",
-   "region": "Santander",
-   "fecha": "2026-12-30T04:59:14Z",
-   "id": "7609939b9f80"
   }
  ]
 }
